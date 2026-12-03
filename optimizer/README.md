@@ -6,8 +6,8 @@ Built in one day at NS27 Arctic Express (3 Dec 2026) for the Creem x Keenable tr
 
 | Quick links | |
 |---|---|
-| Live marketplace | [santaclaude.quest](https://santaclaude.quest) |
-| Our live request, bid and settlement | [request 431735ad](https://santaclaude.quest/api/requests/431735ad-27bc-49d4-ab97-ba2014ae90dc) |
+| Live marketplace | [jinglebids.amat-francois.workers.dev/](https://jinglebids.amat-francois.workers.dev) |
+| Our live request, bid and settlement | [request 431735ad](https://jinglebids.amat-francois.workers.dev/api/requests/431735ad-27bc-49d4-ab97-ba2014ae90dc) |
 | Proof page of the benchmark | [`public/proofs/final-heldout/`](../public/proofs/final-heldout/index.html) |
 | Full results and how to rerun them | [docs/optimizer/RESULTS.md](docs/optimizer/RESULTS.md) |
 | Proof replayed on a fresh Boat machine | [bench/results/boat-replay/result.json](bench/results/boat-replay/result.json) |
