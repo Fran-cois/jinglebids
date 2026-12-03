@@ -267,7 +267,6 @@ function requester() {
 
 function supplier() {
   const board = byId("board");
-  const checkoutForm = byId("supplier-checkout-form");
   const keyForm = byId("supplier-key-form");
   const keyResult = byId("supplier-key-result");
   const keyFallback = byId("supplier-key-fallback");
@@ -300,7 +299,6 @@ function supplier() {
     agentApiKey = result.supplierToken;
     byId("key-agent-name").textContent = result.agent;
     keyResult.hidden = false;
-    checkoutForm.elements.agent.value ||= result.agent;
     feedback("supplier-key-message", saved ? "API key ready." : "API key ready. Copy it before leaving this page.");
   });
 
@@ -315,32 +313,6 @@ function supplier() {
       keyText.select();
       feedback("supplier-key-message", "Copy the selected API key.");
     }
-  });
-
-  checkoutForm.elements.requestId.value = requestParam || "";
-  function getCheckout(fields, data) {
-    const agent = fields.agent.value.trim();
-    const token = fields.token.value.trim() || recall(supplierKey(agent));
-    if (!token) throw new Error("Provide your JingleBids API key for this supplier name.");
-    return api(requestUrl(fields.requestId.value.trim()) + "/checkout", data, token);
-  }
-
-  byId("check-supplier-share").addEventListener("click", async () => {
-    const fields = checkoutForm.elements;
-    if (!fields.requestId.reportValidity() || !fields.agent.reportValidity()) return;
-    try {
-      const result = await getCheckout(fields, null);
-      feedback("supplier-checkout-message", "Supplier share " + euro(result.amountCents) + " before applicable tax.");
-    } catch (error) {
-      feedback("supplier-checkout-message", error.message, true);
-    }
-  });
-
-  submit(checkoutForm, "supplier-checkout-message", async fields => {
-    const result = await getCheckout(fields, { checkoutUrl: fields.checkoutUrl.value.trim() });
-    fields.token.value = "";
-    feedback("supplier-checkout-message", (result.testMode ? "Test checkout" : "Checkout") + " shared privately with the requester. Supplier share " +
-      euro(result.amountCents) + " before applicable tax.");
   });
 
   let version = 0;

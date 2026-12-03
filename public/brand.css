@@ -1,5 +1,11 @@
-/* Shared brand colors for the marketplace and both role pages. */
+/* Shared colors for the marketplace and both role pages. */
 :root {
+  color-scheme: light;
+  --paper: #f4f3ee;
+  --ink: #26221f;
+  --muted: #675a53;
+  --line: #e2d5ce;
+  --field-border: #97877d;
   --primary: #a94312;
   --orange: var(--primary);
   --primary-hover: #82320e;
@@ -8,54 +14,16 @@
   --tint: #faeadd;
   --tint-hover: #f3dbc9;
   --backdrop: #381b10a6;
+  --error: #a5382d;
+}
+
+.wordmark,
+.brand {
+  color: var(--primary);
 }
 
 .wordmark img,
 .brand img {
   border-radius: 22%;
   filter: none;
-}
-
-.brand,
-.code-symbol,
-.intro h1 em,
-button.skill-link {
-  color: var(--primary);
-}
-
-.masthead nav a[aria-current]::after,
-.switch button[aria-pressed="true"] {
-  background: var(--primary);
-}
-
-.market {
-  border-top-color: var(--primary);
-}
-
-.action.primary,
-body:has(.brand) button[type="submit"]:not(.secondary),
-.agent-actions button:not(.secondary),
-.skill-copy-dialog button,
-.install .agent-actions button:first-child {
-  color: white;
-  border-color: var(--primary);
-  background: var(--primary);
-}
-
-.action.primary:hover,
-body:has(.brand) button[type="submit"]:not(.secondary):hover,
-.agent-actions button:not(.secondary):hover,
-.skill-copy-dialog button:hover,
-.install .agent-actions button:first-child:hover {
-  border-color: var(--primary-hover);
-  background: var(--primary-hover);
-}
-
-button.skill-link:hover {
-  background: var(--tint);
-}
-
-:focus-visible,
-:is(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
-  outline-color: var(--primary);
 }

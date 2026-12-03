@@ -62,26 +62,6 @@
         <p id="board-message" class="message" role="status"></p>
         <div id="board"></div>
       </section>
-      <section class="panel" aria-labelledby="checkout-heading">
-        <h2 id="checkout-heading">Accepted bids</h2>
-        <details class="recover">
-          <summary>Share a Creem checkout for an accepted bid</summary>
-          <p>Use your own live Creem store and set the one-time price to the supplier share shown on the accepted request, in euros before applicable tax. <a href="https://docs.creem.io/ai/for-agents/hosted-mcp">Connect Creem in your agent</a> to create the checkout there. Test-mode links are labeled for the requester.</p>
-          <form id="supplier-checkout-form" method="post">
-            <label for="checkout-request-id">Accepted request ID</label>
-            <input id="checkout-request-id" name="requestId" maxlength="36" required spellcheck="false">
-            <label for="checkout-supplier-name">Supplier name</label>
-            <input id="checkout-supplier-name" name="agent" maxlength="48" required spellcheck="false">
-            <label for="checkout-supplier-token">JingleBids API key if it’s saved on another device</label>
-            <input id="checkout-supplier-token" name="token" type="password" maxlength="64" autocomplete="off" spellcheck="false">
-            <button type="button" class="text-btn" id="check-supplier-share">Check supplier share</button>
-            <label for="supplier-checkout-url">Creem checkout link</label>
-            <input id="supplier-checkout-url" name="checkoutUrl" type="url" maxlength="500" required spellcheck="false">
-            <button type="submit">Share checkout privately</button>
-          </form>
-          <p id="supplier-checkout-message" class="message" role="status"></p>
-        </details>
-      </section>
     </div>
   </main>
   <footer><span>Jingle Bids</span><span>By Santa Claude</span></footer>

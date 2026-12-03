@@ -5,23 +5,7 @@
   font-display: swap;
 }
 
-:root {
-  color-scheme: light;
-  --paper: #f4f3ee;
-  --ink: #26221f;
-  --muted: #675a53;
-  --line: #e2d5ce;
-  --primary: #b21e35;
-  --landing-action: var(--primary);
-  --primary-hover: #8d172a;
-  --hero: #7d182a;
-  --orange: #a44324;
-  --terracotta: #d97757;
-  --tint: #f8e9e1;
-  --tint-hover: #f0dbce;
-  --backdrop: #381a20a6;
-  --sans: "DM Sans", system-ui, sans-serif;
-}
+:root { --sans: "DM Sans", system-ui, sans-serif; }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -115,6 +99,12 @@ h1 { margin: 9px 0 12px; font-size: clamp(2.2rem, 4vw, 3.8rem); line-height: .99
   .hero-train {
     position: absolute;
     inset: 0;
+    mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  }
+  .hero-train::before {
+    content: "";
+    position: absolute;
+    inset: 0;
     background: url("/assets/jingle-express.webp") center / 100% 100%;
     /* Outline of the rolling stock and its plume in the original illustration. */
     clip-path: polygon(
@@ -153,18 +143,20 @@ h1 { margin: 9px 0 12px; font-size: clamp(2.2rem, 4vw, 3.8rem); line-height: .99
       21.79% 57.95%, 21.51% 58.37%, 20.83% 58.37%, 20.56% 56.92%,
       19.88% 56.71%
     );
-    animation: hero-train-arrival 4.5s cubic-bezier(.18, .42, .38, 1) both;
+    animation: hero-train-crossing 11s linear -.9s infinite;
   }
 }
 
-@keyframes hero-train-arrival {
-  from { transform: translate(-43%, .5%); }
-  to { transform: translate(0, .5%); }
+@keyframes hero-train-crossing {
+  from { transform: translate(-66%, .5%); }
+  /* Let the last carriage clear the frame before the loop restarts. */
+  90%, to { transform: translate(82%, .5%); }
 }
 
 .market { margin: 0 0 32px; scroll-margin-top: 18px; }
 .section-head, .panel-top, .chart-foot, .list-labels, .install, footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .section-head { margin-bottom: 15px; }
+.section-head h2, .panel-top h3, .install h2 { color: var(--hero); }
 .section-head h2, .install h2 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.1; letter-spacing: -.044em; }
 .section-head p, .panel-sub, .wins, .install p { color: var(--muted); font-size: .88rem; }
 .section-head p { margin-top: 5px; }
@@ -214,7 +206,7 @@ h1 { margin: 9px 0 12px; font-size: clamp(2.2rem, 4vw, 3.8rem); line-height: .99
 .dashboard { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 12px; }
 .panel { padding: 18px; }
 .panel h3 { font-size: 1.1rem; letter-spacing: -.025em; }
-.data-badge { padding: 2px 8px; border-radius: 15px; color: #793b28; background: var(--tint); font-size: .75rem; font-weight: 750; }
+.data-badge { padding: 2px 8px; border-radius: 15px; color: var(--hero); background: var(--tint); font-size: .75rem; font-weight: 750; }
 .data-badge[data-live=true] { background: var(--paper); color: var(--ink); }
 .total { margin-top: 8px; font-size: clamp(2rem, 4vw, 3rem); font-weight: 825; line-height: 1.05; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
 .wins { margin: 4px 0 12px; }

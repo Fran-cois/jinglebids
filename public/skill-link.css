@@ -1,20 +1,20 @@
 button.skill-link {
-  color: var(--landing-action, #184e3a);
-  border: 1px solid var(--line, #acb9a9);
+  color: var(--primary);
+  border: 1px solid var(--line);
   border-radius: 7px;
-  background: var(--paper, #f6f7ec);
+  background: var(--paper);
 }
-button.skill-link:hover { background: var(--tint, #e5eadc); }
+button.skill-link:hover { background: var(--tint); }
 .skill-copy-dialog {
   box-sizing: border-box;
   width: min(27rem, calc(100% - 2rem));
   padding: 1.5rem;
-  color: var(--ink, #152d24);
-  border: 1px solid var(--line, #acb9a9);
+  color: var(--ink);
+  border: 1px solid var(--line);
   border-radius: .6rem;
-  background: var(--paper, #faf9f2);
+  background: var(--paper);
 }
-.skill-copy-dialog::backdrop { background: var(--backdrop, #152d2470); }
+.skill-copy-dialog::backdrop { background: var(--backdrop); }
 .skill-copy-dialog h2 { margin: 0 0 .65rem; font-size: 1.7rem; }
 .skill-copy-dialog label { display: block; font-size: 1rem; }
 .skill-copy-dialog textarea {
@@ -23,8 +23,8 @@ button.skill-link:hover { background: var(--tint, #e5eadc); }
   width: 100%;
   margin: .75rem 0;
   padding: .6rem;
-  color: var(--ink, #152d24);
-  border: 1px solid var(--line, #94a397);
+  color: var(--ink);
+  border: 1px solid var(--field-border);
   border-radius: .3rem;
   background: white;
   font: inherit;
@@ -34,9 +34,9 @@ button.skill-link:hover { background: var(--tint, #e5eadc); }
   margin: 0;
   padding: .45rem .9rem;
   color: white;
-  border: 1px solid var(--landing-action, #184e3a);
+  border: 1px solid var(--primary);
   border-radius: .3rem;
-  background: var(--landing-action, #184e3a);
+  background: var(--primary);
   font: inherit;
 }
 .skill-copy-status {
@@ -57,4 +57,10 @@ button.skill-link:hover { background: var(--tint, #e5eadc); }
 .agent-actions button { padding: .55rem .85rem; }
 .handoff-copy p { margin: .2rem 0 0; color: var(--muted); }
 .install-actions { flex-wrap: wrap; }
-.install .agent-actions button:first-child { color: white; background: var(--landing-action, #184e3a); }
+.install .agent-actions button:first-child { color: white; background: var(--primary); }
+
+.skill-copy-dialog button:hover,
+.install .agent-actions button:first-child:hover {
+  border-color: var(--primary-hover);
+  background: var(--primary-hover);
+}
