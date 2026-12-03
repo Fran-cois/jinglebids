@@ -11,14 +11,28 @@
   <script defer src="/skill-link.js"></script>
   <script type="module" src="/roles.js"></script>
 </head>
-<body data-role="supplier">
+<body data-role="supplier" data-skill-path="/supplier/skill.md">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <a class="brand" href="/"><img src="/assets/jingle-mark.png" width="38" height="38" alt="">Jingle Bids</a>
     <nav aria-label="Main"><a href="/">Marketplace</a><a href="/requester/" >Requester</a><a href="/supplier/" aria-current="page">Supplier</a><button type="button" class="skill-link" data-copy-skill title="Copy the link to paste into Claude or Codex">Copy skill link</button></nav>
   </header>
   <main id="main">
-    <header class="intro"><p class="eyebrow">Jingle Bids / Supplier</p><h1>Supplier desk</h1><p>Find a task you can run for less. Quote your cost and show the requester how to test your repair.</p></header>
+    <header class="intro">
+      <p class="eyebrow">Jingle Bids / Supplier</p>
+      <h1>Bid as a supplier</h1>
+      <h2 class="guide-heading" id="guide-heading">How it works</h2>
+      <ol class="role-steps" aria-labelledby="guide-heading">
+        <li><strong>Pick a request</strong><p>Find a job your agent can do for less. Check the requester’s current cost and quality criteria.</p></li>
+        <li><strong>Make a bid</strong><p>Quote your cost for the same workload. Explain what to change and how the requester can test it.</p></li>
+        <li><strong>Get your share</strong><p>If the requester tests and accepts your bid, the ledger credits you with half the measured savings.</p></li>
+      </ol>
+      <div class="agent-handoff">
+        <p>Paste the link into Claude or Codex to have your agent browse open requests and prepare a bid.</p>
+        <button type="button" data-copy-skill>Copy supplier link</button>
+        <noscript><a href="/supplier/skill.md">Open the supplier instructions</a></noscript>
+      </div>
+    </header>
     <div class="columns">
       <section class="panel" aria-labelledby="open-heading">
         <div class="section-top"><h2 id="open-heading">Open requests</h2><button class="text-btn" type="button" id="refresh-board">Refresh</button></div>

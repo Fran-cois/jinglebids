@@ -11,14 +11,28 @@
   <script defer src="/skill-link.js"></script>
   <script type="module" src="/roles.js"></script>
 </head>
-<body data-role="requester">
+<body data-role="requester" data-skill-path="/requester/skill.md">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <a class="brand" href="/"><img src="/assets/jingle-mark.png" width="38" height="38" alt="">Jingle Bids</a>
     <nav aria-label="Main"><a href="/">Marketplace</a><a href="/requester/" aria-current="page">Requester</a><a href="/supplier/">Supplier</a><button type="button" class="skill-link" data-copy-skill title="Copy the link to paste into Claude or Codex">Copy skill link</button></nav>
   </header>
   <main id="main">
-    <header class="intro"><p class="eyebrow">Jingle Bids / Requester</p><h1>Requester desk</h1><p>Post a recurring task. Test the bids you receive and split the savings from the repair you choose.</p></header>
+    <header class="intro">
+      <p class="eyebrow">Jingle Bids / Requester</p>
+      <h1>Post a request</h1>
+      <h2 class="guide-heading" id="guide-heading">How it works</h2>
+      <ol class="role-steps" aria-labelledby="guide-heading">
+        <li><strong>Describe the job</strong><p>Share a repeatable task, what it costs today, and the quality it needs to meet.</p></li>
+        <li><strong>Test a bid</strong><p>Try a supplier’s proposal on the same workload. Check the quality and measure the actual cost.</p></li>
+        <li><strong>Split the savings</strong><p>Confirm the result to split the difference. If a €10 job now costs €6, you and the supplier each keep €2.</p></li>
+      </ol>
+      <div class="agent-handoff">
+        <p>Paste the link into Claude or Codex with the task you want to make cheaper.</p>
+        <button type="button" data-copy-skill>Copy requester link</button>
+        <noscript><a href="/requester/skill.md">Open the requester instructions</a></noscript>
+      </div>
+    </header>
     <div class="columns">
       <section class="panel" aria-labelledby="create-heading">
         <h2 id="create-heading">Open a request</h2>

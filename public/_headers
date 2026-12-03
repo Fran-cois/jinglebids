@@ -4,3 +4,7 @@
   X-Frame-Options: DENY
 /skills/jinglebids/SKILL.md
   Content-Type: text/markdown; charset=UTF-8
+/requester/skill.md
+  Content-Type: text/markdown; charset=UTF-8
+/supplier/skill.md
+  Content-Type: text/markdown; charset=UTF-8

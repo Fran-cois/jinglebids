@@ -1,5 +1,5 @@
 (() => {
-  const skillUrl = "https://santaclaude.quest/skill.md";
+  const skillUrl = new URL(document.body.dataset.skillPath || "/skill.md", "https://santaclaude.quest").href;
   const dialog = document.createElement("dialog");
   dialog.className = "skill-copy-dialog";
   dialog.setAttribute("aria-labelledby", "skill-copy-heading");
