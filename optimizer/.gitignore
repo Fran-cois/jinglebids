@@ -1,0 +1,13 @@
+review/data/snapshots/
+forge/out/
+marketplace/out/
+.data/
+.env
+.env.*
+!.env.example
+video/remotion/node_modules/
+video/remotion/out/
+video/media/
+__pycache__/
+*.pyc
+.venv*/

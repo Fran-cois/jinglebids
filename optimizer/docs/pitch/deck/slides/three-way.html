@@ -1,0 +1,16 @@
+<section id="three-way">
+<p class="eyebrow">Three versions of the same review</p>
+<h2>Keenable research closes the gap</h2>
+<table class="compare">
+<tr><th style="width:28%"></th><th style="width:24%">Today: big model</th><th style="width:24%">Our version, without Keenable research</th><th style="width:24%">Our version, with Keenable research</th></tr>
+<tr><td>Accuracy</td><td>92.6%</td><td>89.7%</td><td class="win">92.6%</td></tr>
+<tr><td>Prohibited stores caught</td><td>2 of 2</td><td>1 of 2</td><td class="win">2 of 2</td></tr>
+<tr><td>Model cost per store</td><td>$0.0275</td><td>$0</td><td class="win">$0.00036</td></tr>
+<tr><td>Median time per store</td><td>12.9 s</td><td>under 0.01 s</td><td class="win">1.8 s</td></tr>
+<tr><td>Models used</td><td>big model, 1 call</td><td>none, rules only</td><td class="win">light model, 1.6 calls</td></tr>
+<tr><td>Our gate</td><td>reference</td><td>below 90.6%</td><td class="win">passed</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="foot">10 stores never seen while designing. Models on Verda. Run ID final-heldout.</p>
+<aside>Here are the three versions side by side. Today’s version uses a big model. Our version without Keenable research is free and instant, but it stays below the gate and misses one prohibited store. Our version with Keenable research matches today’s accuracy, catches every prohibited store, and costs 75 times less in model calls.</aside>
+</section>

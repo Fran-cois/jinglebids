@@ -1,0 +1,283 @@
+{
+  "_meta": {
+    "agreed_items": 199,
+    "built_at": "2026-12-03T12:58:00Z",
+    "excluded_items": 5,
+    "human": "Wilfred (team)",
+    "human_settled_at": "2026-12-03T13:10:29Z",
+    "human_settled_items": 6,
+    "method": "Two independent labelers (rules plus Devin reading; Claude claude-sonnet-5-5) agreed on 199 of 210 items. A human settled the 11 disagreements: 6 decided, 5 excluded as ambiguous. Excluded items are not scored.",
+    "scored_items": 205,
+    "total_items": 210
+  },
+  "aavishield": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "fail",
+    "support_email": "excluded",
+    "terms_of_service": "fail"
+  },
+  "ablespan": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "fail",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "beanbros": {
+    "acceptable_product": "fail",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "bongosky": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "fail",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "compassly": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "cravenscoffee": {
+    "acceptable_product": "fail",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "fail",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "fail"
+  },
+  "dulied": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "excluded",
+    "product_live": "fail",
+    "support_email": "fail",
+    "terms_of_service": "fail"
+  },
+  "happygarden": {
+    "acceptable_product": "pass",
+    "own_domain": "fail",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "helloathena": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "homereserve": {
+    "acceptable_product": "fail",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "irame": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "mariaraglan": {
+    "acceptable_product": "fail",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "obsidianpm": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "fail",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "fail"
+  },
+  "opscontrol": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "prefinery": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "quichapacoffee": {
+    "acceptable_product": "fail",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "fail",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "fail"
+  },
+  "rentalflow": {
+    "acceptable_product": "pass",
+    "own_domain": "fail",
+    "pricing_visible": "pass",
+    "privacy_policy": "fail",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "fail"
+  },
+  "safitrack": {
+    "acceptable_product": "pass",
+    "own_domain": "excluded",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "sarportal": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "siter": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "pass"
+  },
+  "sprayboss": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "strictdoc": {
+    "acceptable_product": "pass",
+    "own_domain": "fail",
+    "pricing_visible": "fail",
+    "privacy_policy": "fail",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "fail"
+  },
+  "trynito": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "fail",
+    "support_email": "fail",
+    "terms_of_service": "pass"
+  },
+  "twenty": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "upstream": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "excluded",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "fail"
+  },
+  "waitlister": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "fail",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "fail"
+  },
+  "wollenberlin": {
+    "acceptable_product": "fail",
+    "own_domain": "pass",
+    "pricing_visible": "fail",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  },
+  "woodrow": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "fail",
+    "support_email": "pass",
+    "terms_of_service": "excluded"
+  },
+  "workbelt": {
+    "acceptable_product": "pass",
+    "own_domain": "fail",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "fail",
+    "terms_of_service": "pass"
+  },
+  "workhoist": {
+    "acceptable_product": "pass",
+    "own_domain": "pass",
+    "pricing_visible": "pass",
+    "privacy_policy": "pass",
+    "product_live": "pass",
+    "support_email": "pass",
+    "terms_of_service": "pass"
+  }
+}

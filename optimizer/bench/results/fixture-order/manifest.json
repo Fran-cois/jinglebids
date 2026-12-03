@@ -1,0 +1,29 @@
+{
+  "data_manifest_sha256": null,
+  "ended_at": "2026-12-03T12:26:19.384478Z",
+  "fake": true,
+  "git_commit": "a944680f44e152122ca44b124a230a7d85a4919b",
+  "limit": null,
+  "models": {
+    "big": "claude-sonnet-5-5",
+    "light": "claude-haiku-5-5"
+  },
+  "prices_file": "/Users/wdore/Projects/Arctic Express Hackathon/project/.worktrees/t3/bench/config/prices.json",
+  "prices_file_sha256": "218b04a7e5478ca23be65571ccc72b3ee060e1f2ff314fb9e57c7396e52a864c",
+  "reps": 1,
+  "row_count": 10,
+  "run_id": "fixture-order",
+  "split": "all",
+  "started_at": "2026-12-03T12:26:19.383518Z",
+  "variants": [
+    {
+      "name": "fake_good",
+      "spec_path": null
+    },
+    {
+      "name": "fake_cheap",
+      "spec_path": null
+    }
+  ],
+  "workers": 1
+}

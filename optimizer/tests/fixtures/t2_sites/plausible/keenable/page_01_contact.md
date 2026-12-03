@@ -1,0 +1,127 @@
+# Contact us
+
+ Most common questions are answered below. If you're experiencing a service issue, check the [status page](https://status.plausible.io) first.
+
+[Billing, invoices & VAT
+Invoice routing, VAT numbers, plan upgrades and more](https://plausible.io/docs/billing) [Goals, events & conversions
+Set up custom events, funnels, form tracking and revenue goals](https://plausible.io/docs/goal-conversions) [Bot filtering & traffic accuracy
+How Plausible filters bots and what you can control](https://plausible.io/docs/bot-traffic-filtering) [Pricing, plans & discounts
+Plan tiers, nonprofit discounts and how billing works](https://plausible.io/docs/subscription-plans) [Installation & script setup
+Run our automated testing tool from your site settings](https://plausible.io/docs/troubleshoot-integration) [GDPR, DPA & compliance
+Data policy, DPA, security questionnaires and data processing](https://plausible.io/compliance) [API & data exports
+Stats API, exports and which option fits your use case](https://plausible.io/docs/data-access) [Teams, access & site transfers
+Team roles, guests, shared links and moving sites between accounts](https://plausible.io/docs/users-roles)
+
+Looking for an enterprise plan?
+
+Custom limits on pageviews, sites, team members and API calls, plus SSO, managed proxy, Sites API and priority support. [See what's included](https://plausible.io/enterprise-web-analytics) or email us with your expected monthly pageviews and custom events, number of sites, team size and API requirements.
+
+Still need help? Select what your question is about for a direct answer, or email us at [hello@plausible.io](mailto:hello@plausible.io). We typically reply within one business day. Please write from the email address you use to log in to Plausible and include your site's domain, so we can find your account straight away.
+
+Reporting a security issue? See our [vulnerability disclosure program](https://plausible.io/vulnerability-disclosure-program). Running the self-hosted Community Edition? Ask in the [community forum](https://github.com/plausible/analytics/discussions/categories/self-hosted-support).
+
+Most billing questions are answered in our [billing FAQ](https://plausible.io/docs/billing), covering VAT numbers, invoice email routing, address changes and overage handling. If your question isn't there, include your current Paddle billing email when you write to us so we can locate your account quickly.
+
+For vendor details, payment-recipient information and purchasing documents, see our [procurement page](https://plausible.io/procurement).
+
+Still stuck? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+Our [goal setup guide](https://plausible.io/docs/goal-conversions) covers all goal types including pageview goals, custom events, form submissions, link clicks, file downloads and ecommerce revenue. If a custom event isn't firing, the most likely cause is incorrect tagging. See the [debugging guide](https://plausible.io/docs/custom-event-goals).
+
+Still stuck? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+See [how our bot filtering works](https://plausible.io/docs/bot-traffic-filtering) and what you can control via the [Shields feature](https://plausible.io/docs/excluding). If you think you're seeing unfiltered bot traffic, email us with the dates and source details and we'll investigate.
+
+Still stuck? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+View [plans and pricing](https://plausible.io/#pricing) on our website, or see the [subscription plans doc](https://plausible.io/docs/subscription-plans) for a full breakdown of tiers and features.
+
+Still stuck? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+We offer a 15% discount for nonprofits, educational institutions and open-source projects on Business plans with annual billing. [Full details](https://plausible.io/docs/nonprofit-and-education-pricing).
+
+Meet the eligibility requirements? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+Run our [automated testing tool](https://plausible.io/docs/troubleshoot-integration) from your site settings to diagnose most integration issues. For proxy setup, see the [proxy guide](https://plausible.io/docs/proxy/introduction). If you're still stuck, include your site URL and what you've already tried when you email us.
+
+Still stuck? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+Our [DPA](https://plausible.io/dpa) applies to all customers and covers GDPR obligations. For vendor security reviews and compliance questionnaires, our [compliance docs](https://plausible.io/docs/compliance) and [security overview](https://plausible.io/security) answer most questions without needing to contact us.
+
+For vendor details, payment-recipient information and purchasing documents, see our [procurement page](https://plausible.io/procurement).
+
+Still stuck? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+[Our enterprise plan](https://plausible.io/enterprise-web-analytics) includes custom limits on pageviews, sites, team members and API calls, plus SSO, managed proxy, Sites API and priority support. Email us with your expected monthly pageviews and custom events, number of sites, team size and API requirements.
+
+Ready to talk? Email [hello@plausible.io](mailto:hello@plausible.io)
+
+## Frequently asked questions
+
+### Billing, invoices & VAT
+
+- Within our standard plans, billing is based on the total pageviews and custom events across all sites in your team, not the number of sites. Standard plans include up to 10 sites: one on Starter, up to 3 on Growth and up to 10 on Business. If you need more than 10, an Enterprise plan combines your monthly usage tier with a site allowance from one of our preset tiers. If you have multiple teams, each is billed separately. You can check your current usage in the Subscription section of your account settings.
+- Yes. Your subscription tier is based on the total pageviews plus custom events across all sites in your team, and each tracked event counts the same as a pageview. Custom events include outbound link clicks, file downloads, form submissions, 404 error tracking and any events you track manually. These are enabled by default on new sites, so review the Tracking area of your site settings if you want to turn any off. Pageview goals don't add anything to your usage. [How usage is calculated](https://plausible.io/docs/subscription-plans#how-usage-is-calculated) | [Managing optional measurements](https://plausible.io/docs/script-extensions).
+- Your Plausible login email and your Paddle billing email are separate. To change where invoices are sent, email us with your current Paddle email and the new address you'd like to use. An invoice recipient does not count toward your team member limit. You can also give someone direct billing access by adding them as a team member with the Billing role, which does count toward the limit. [Learn more about invoice email and billing access](https://plausible.io/docs/invoice-email).
+- No. The prices on our pricing page exclude VAT. Paddle, our payment processor, adds VAT at checkout where it applies, based on your country. Businesses can add their VAT number at checkout (see the next question). [See which countries Paddle charges VAT for](https://paddle.com/support/which-countries-does-paddle-charge-vat-for/).
+- On the second step of checkout, click "Add VAT number" alongside your payment details. Paddle handles all tax calculations and applies the correct rate based on your details. If you missed this step, open your most recent Paddle invoice and click "Add address & VAT Number". Once Paddle accepts a valid VAT number, no VAT is charged on future payments and your details appear on invoices from then on. Invoices already issued stay as they were. UK businesses are the exception: Paddle still charges UK VAT, which you can reclaim on your VAT return. [See which countries Paddle charges VAT for](https://paddle.com/support/which-countries-does-paddle-charge-vat-for/).
+- Open any invoice and click "Edit business address" to update your company name or address. The billing country and VAT number can't be changed on a running subscription. That's Paddle's rule, since tax is worked out from both at checkout. To change either, cancel your subscription in your account settings a day or two before your next renewal, then subscribe again right away from the same Plausible account with the new details. All your sites, stats and settings stay as they are. [More on changing billing details](https://plausible.io/docs/billing#how-do-i-change-the-country-on-my-subscription).
+- Paddle (our payment processor) emails an invoice to your billing address automatically after each payment. You can also [open past invoices](https://plausible.io/docs/download-invoices) in your account settings. Each invoice opens in a browser tab. Use your browser's Print command and select Save as PDF to save a copy. If invoices aren't reaching the right address, see the question above about changing your invoice email.
+- Credit card, PayPal, Apple Pay and Google Pay are supported. All processing is handled by Paddle. Larger annual plans can also be paid by invoice and bank transfer on request. We can't accept cryptocurrency. Paddle automatically emails you an invoice after every payment. See [purchasing and vendor information](https://plausible.io/procurement) for company and purchasing details.
+- No surprise fees. An occasional spike won't trigger extra charges or stop your stats from being counted. A single month over your limit requires no action. A notice in Account Settings may flag higher usage earlier so you can plan ahead, but it doesn't require an upgrade for a single month over your limit. If usage exceeds your plan for two consecutive months, we'll ask you to upgrade. If you don't within a week, dashboards are temporarily locked but stats continue being collected in the background. You can unlock them at any time by upgrading, or they unlock automatically at the start of the next billing cycle if usage drops back within your tier. [Full details on overages and upgrades](https://plausible.io/docs/billing).
+- You don't need to size your plan for a single peak month. Pick a plan that fits your typical usage. One month over your limit requires no action and triggers no extra charges. If usage exceeds your plan for two consecutive months, we'll ask you to upgrade. If your traffic later settles back down, you can downgrade and the unused portion is applied as credit to future payments. [How overages work](https://plausible.io/docs/billing) | [Changing your plan](https://plausible.io/docs/change-plan).
+- You can cancel at any time from the Subscription section in your account settings. Your stats continue being collected and you have full access until the end of your billing period. After that, your dashboard is locked and we may later delete your sites and stats. We'll email you before that happens. You can export your data from your site settings at any time, even after your subscription has ended. Resubscribe from the same account before the deletion date to unlock your dashboards with all your history. [Full cancellation details](https://plausible.io/docs/cancel-subscription).
+- When upgrading, Paddle calculates a pro-rated charge based on what you've already paid and the time remaining in your current billing period. When downgrading, the unused portion is added as credit applied to future payments. [Learn more about changing your plan](https://plausible.io/docs/change-plan).
+- Paddle retries the payment automatically 3, 5 and 7 days after it first fails, and you keep full access to your stats in the meantime. To pay right away, click Billing details in the Subscription section of your account settings and update your card. Paddle then charges it again. If all the retries fail, your subscription is paused and your dashboards are locked until you update your payment details. [Common reasons a payment fails](https://plausible.io/docs/billing#why-did-my-payment-fail).
+
+### Goals, events & conversions
+
+- Custom events don't appear until they fire at least once. If yours isn't showing up, the most likely cause is incorrect tagging: either the event attribute isn't set correctly, or it isn't applied to the right element on your site. [See the custom event setup and debugging guide](https://plausible.io/docs/custom-event-goals).
+- Yes. Pageview goals trigger when a visitor lands on a URL you specify. They work without any code changes and support wildcards to match URL patterns like /blog/*. [See how pageview goals work](https://plausible.io/docs/pageview-goals).
+- Plausible supports revenue tracking by attaching a monetary value to any custom event. You can track in any currency and see total revenue, average revenue and conversion metrics in your dashboard, filtered by source, campaign, page or location. [See how ecommerce revenue tracking works](https://plausible.io/docs/ecommerce-revenue-tracking).
+- Yes. Use **Export stats** from the dashboard menu to export the current view, including goal and conversion data. To export all native Plausible stats to date, use **Export data** under **Imports & exports** in site settings. If your trial or subscription has ended, use the site settings export before your dashboards and stats are deleted. Both options export aggregated statistics. Individual event records are available through scheduled raw event data exports on Enterprise plans. [Learn about exporting your stats](https://plausible.io/docs/export-stats).
+
+### Bot filtering & traffic accuracy
+
+- Plausible filters bots automatically using multiple layers: User-Agent blocking of known crawlers, referrer spam filtering, data center IP filtering and traffic pattern detection. We block approximately 4 billion bot visits per month across our network, on top of bots that don't run JavaScript at all. [See the full bot filtering overview](https://plausible.io/docs/bot-traffic-filtering).
+- You can use the [Shields feature](https://plausible.io/docs/excluding) to stop visits from specific IP addresses, countries or pages from being recorded, or to only record visits on your own hostnames. Blocked traffic doesn't count towards your usage. For referral sources that look like spam, you can filter them out in your dashboard view. If you're seeing bot traffic that our filters should be catching, email us with the dates and source details and we'll investigate.
+- Our filters are aggressive by design and false positives do happen occasionally. If you suspect legitimate traffic is being excluded, email us with specifics and we'll investigate.
+- If someone clicks through to your site from ChatGPT or Perplexity, that visit is tracked normally and those tools appear in your dashboard as referral sources. AI crawler traffic is a different thing: bots that crawl your site automatically. Most crawlers don't execute JavaScript and never trigger the Plausible script. Those that do are caught by our User-Agent blocking.
+
+### Pricing, plans & discounts
+
+- The free trial is 30 days and no credit card is required. If you haven't subscribed when it ends, your dashboard is locked. If you don't subscribe, we'll stop collecting new stats and eventually delete your dashboards and all their stats permanently. We'll email you before deletion so you have time to subscribe or export your stats. Subscribe before deletion to keep your historical stats. Deleted stats cannot be recovered. [How the free trial works](https://plausible.io/docs/trial).
+- All plans cover the same pageview tiers. The difference is features and team size. Starter is for solo use on a single site. Growth adds multiple sites, team members and dashboard sharing. Business adds funnels, revenue tracking, custom properties and Stats API access. Our MCP server for AI assistants is included on all plans. Enterprise covers large-scale needs with custom limits on pageviews, sites, team members and API calls, plus SSO, managed proxy and Sites API. [Choose the right plan](https://plausible.io/docs/subscription-plans).
+- We don't have a free plan. Plausible is independent and funded solely by the fees our subscribers pay. We're not monetizing the data we collect, so a subscription fee is needed to cover our costs and salaries.
+- The jump from 10K to 100K is intentional. You get ten times more pageviews for roughly double the price, which gives you a lot of room to grow without paying proportionally more. If you're currently between those tiers, the 10K plan covers you and a single month over the limit won't trigger an upgrade or extra charges. You'd only need to move up if your traffic consistently exceeds 10K for two consecutive months. [How overages work](https://plausible.io/docs/billing).
+- This means your usage has exceeded your plan tier for two consecutive months. If your traffic has already dropped back to normal, no action is needed: your dashboard will automatically unlock at the start of your next billing cycle. If you need access restored now, you can upgrade from your account settings and the charge is pro-rated so you only pay the difference. Either way, stats continue being collected in the background while any lock is in place. If you think bot or spam traffic pushed you over your limit, email us with the dates and traffic sources. If we confirm it was bot traffic, you may not need to upgrade. [More details on overages and upgrades](https://plausible.io/docs/billing).
+
+### Getting started & tracking issues
+
+- Run the testing tool directly from your [site settings](https://plausible.io/docs/website-settings). It sends traffic to your site and checks that everything is working. If there's a problem with your integration, it'll tell you what to fix. [Learn more](https://plausible.io/docs/troubleshoot-integration).
+- Plausible is built so your whole team can use it without training. There's one dashboard and no reports to build. Our [documentation](https://plausible.io/docs) walks you through setup and every feature. For anything it doesn't answer, every plan includes email support from our team.
+- A few things to check. Our [official WordPress plugin](https://plausible.io/wordpress-analytics-plugin) excludes logged-in admin visits by default. The [Shields feature](https://plausible.io/docs/excluding) may also be blocking your visits based on IP address, hostname or country. And browser extensions or network-level adblockers can block the Plausible script. Consider setting up [a proxy](https://plausible.io/docs/proxy/introduction) to avoid that. If the testing tool confirms tracking is working, everything is fine on our end. See our full [troubleshooting guide](https://plausible.io/docs/troubleshoot-integration) for more details.
+- We're not blocked to the same extent as Google Analytics (neither Firefox, Chrome nor Safari blocks Plausible out of the box) but we're blocked by some adblock browser extensions. You can use [a proxy](https://plausible.io/docs/proxy/introduction) if you want to count visitors that use adblockers too.
+- This usually means the domain is still on an older Plausible account, such as an expired trial. If you can log in to that account, delete the site from its site settings or transfer it to your new account. If you can't, email us from the login address of your new account with the domain and we'll sort it out. [How site transfers work](https://plausible.io/docs/transfer-ownership).
+- Email us from your account's login address. We'll verify the account and remove two-factor authentication so you can log in with your password and turn it on again. [More about two-factor authentication](https://plausible.io/docs/2fa).
+- Yes. You can import your historical Google Analytics stats into your Plausible dashboard. [See how the GA importer works](https://plausible.io/docs/google-analytics-import).
+- Most proxy issues come down to one thing: your proxy needs to forward the visitor's real IP address, not the IP of the server running the proxy. If Plausible receives the proxy server's IP, it will likely be blocked by our data center bot filtering and no data will be recorded. You can check which IP Plausible is receiving using the [X-Debug-Request header in the Events API](https://plausible.io/docs/events-api#debugging). Then double-check your setup against the [proxy setup guide](https://plausible.io/docs/proxy/introduction).
+- Some difference is normal. Each tool measures traffic differently, with different bot filters, different counting methods and different definitions of what a visit or pageview is. Plausible doesn't use cookies and doesn't require consent banners, so it often captures visitors that cookie-based tools miss. At the same time, Plausible filters non-human traffic aggressively, so its numbers can be lower than server logs or ad platforms that count every request. [See detailed explanations for each tool comparison](https://plausible.io/docs/dashboard-faq).
+
+### Sharing, teams & agency use
+
+- If another team owner is available, they can manage the team, sites and subscription using their own login. If your only owner is unavailable, see [how to recover access](https://plausible.io/docs/transfer-account-ownership) for the available recovery paths and when to contact support. We recommend keeping at least two team owners, each using their own Plausible account, to prevent this situation.
+- Yes. Invite someone as a team member to give them access across your team's sites, or as a site guest to limit their login to specific sites. You can also use a [private shared link](https://plausible.io/docs/shared-links) for read-only access without a Plausible account. Shared links can be password protected and limited to a specific audience segment. [Compare team members and site guests](https://plausible.io/docs/users-roles).
+- A [shared link](https://plausible.io/docs/shared-links) gives read-only access to one dashboard without requiring a Plausible account. An [embedded dashboard](https://plausible.io/docs/embed-dashboard) displays that shared view inside your website or app. A site guest gets their own login as a Viewer or Editor for specific sites only. A [team member](https://plausible.io/docs/users-roles) gets a role across all sites owned by the team. Team members and site guests count toward your team member limit. Shared-link and embedded-dashboard viewers do not.
+- Each team member and site guest counts toward your team member limit. Pending invitations count too. Each email address counts once, even if that person has access to several sites. Email report recipients and people who view shared links or embedded dashboards do not count. [See how the team member limit is calculated](https://plausible.io/docs/users-roles#how-the-team-member-limit-is-counted).
+- API keys are scoped to the team selected when they are created. A key created under your own team cannot query a site owned by another team, even if you are a Guest Viewer or Guest Editor for that site. Create the key under the team that owns the site. [See the API key access rules](https://plausible.io/docs/stats-api#authentication).
+- Go to site settings, click "Danger Zone" and use the Transfer Site Ownership option. The recipient needs a Plausible account and an active subscription that covers the transferred site. Subscriptions are not transferred with the site. [See the full transfer ownership guide](https://plausible.io/docs/transfer-ownership).
+- There are three common approaches: one team per client (each client has separate billing), one agency team for all sites (you manage billing centrally), or managing a site during the project and transferring it to the client on handoff. Most agencies use a mix depending on the client relationship. [See the full agency and freelancer guide](https://plausible.io/docs/agencies-and-freelancers).
+- Yes. We have [several features](https://plausible.io/white-label-web-analytics) designed for this: embed Plausible-powered analytics into your UI without our branding.
+
+### GDPR, DPA & compliance
+
+- The DPA is available at [plausible.io/dpa](https://plausible.io/dpa). It covers our GDPR obligations and processor responsibilities and applies to all Plausible customers.
+- Our [security page](https://plausible.io/security) and [compliance documentation](https://plausible.io/docs/compliance) cover the questions typically asked in vendor security reviews. We recommend going through those first. Because Plausible doesn't process personal data or track individual users, we're typically classified as low-risk in these assessments. If specific questions aren't covered, email us the outstanding items and we'll answer them in our reply.
+- We exclusively use EU-owned cloud infrastructure. Our main servers are in Falkenstein, Germany and owned by Hetzner, a European company. We use UpCloud (a European provider from Finland) for database hosting and storage of data exports. Your site data [never leaves the EU and EU-owned infrastructure](https://plausible.io/eu-hosted-web-analytics).
+- To delete an individual site and all its stats, go to your site settings and use the Delete option in the Danger Zone section. To delete your entire account and all associated data, go to Account Settings and use Delete Account in the Danger Zone section. [Deleting a site](https://plausible.io/docs/delete-site-data) | [Deleting your account](https://plausible.io/docs/delete-account).

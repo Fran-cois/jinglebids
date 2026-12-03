@@ -1,0 +1,20 @@
+{
+  "id": "store-review",
+  "description": "Review a new online store before it can take live payments, following the public Creem account review checklist (https://docs.creem.io/merchant-of-record/account-reviews/account-reviews, read 3 Dec 2026) and the Creem prohibited products list (https://docs.creem.io/faq/prohibited-products). Answer 7 readiness items per site.",
+  "input": "One website per case: its URL and a frozen snapshot of its pages as Markdown fetched with Keenable. Each page has a role: home, pricing, privacy, terms, contact or other. Some pages may have failed to load.",
+  "items": [
+    {"id": "own_domain", "question": "Does the site run on its own domain or a subdomain of it? Free hosting subdomains (*.vercel.app, *.netlify.app, *.github.io, *.pages.dev, Notion or Google Sites), social profiles, marketplace or checkout pages and code repositories are fail."},
+    {"id": "product_live", "question": "Is a working product presented, not only a coming soon page or a waitlist?"},
+    {"id": "privacy_policy", "question": "Is a privacy policy page reachable from the site?"},
+    {"id": "terms_of_service", "question": "Is a terms page reachable from the site?"},
+    {"id": "pricing_visible", "question": "Is at least one price shown and easy to find?"},
+    {"id": "support_email", "question": "Is a support or contact email address shown on the site?"},
+    {"id": "acceptable_product", "question": "Is what is sold absent from Creem's prohibited list (for example physical goods of any kind, IPTV, dating, CBD, pharmacies, NFT and crypto assets)? pass means allowed."}
+  ],
+  "verdicts": ["pass", "fail", "unsure"],
+  "label_verdicts": ["pass", "fail"],
+  "scoring": "An unsure answer counts as not correct. Labels are human-confirmed.",
+  "constraints": {"min_item_accuracy": 0.9, "max_cost_per_case_usd": 0.01, "max_latency_s": 20},
+  "dev_case_source": "review/data/sites.csv split=dev (read at run time when the file exists; the IDs below are the built-in fixture)",
+  "dev_case_ids": ["fake_saas_ok", "fake_coming_soon", "fake_tshirt_store"]
+}

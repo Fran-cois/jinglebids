@@ -1,0 +1,1322 @@
+{
+  "aavishield": {
+    "acceptable_product": {
+      "evidence_url": "https://website.aavishield.com/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Secure today. Enable tomorrow.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://website.aavishield.com/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host website.aavishield.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://website.aavishield.com/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://website.aavishield.com/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "and/mark-192.png) Secure today. Enable tomorrow. Skip to content # Privacy PolicyPrivacy Policy This policy explains what personal data Aavishield collects, why, how long we keep it and the",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://website.aavishield.com/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "itlist # Prelaunch \u00b7 Early access program: Security for every laptop.Opening soon. Aavishield enforces web, data and app policy on every device, on any network, and shows you everything it b",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence_url": "https://website.aavishield.com/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://website.aavishield.com/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "ablespan": {
+    "acceptable_product": {
+      "evidence_url": "https://ablespan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Span Every Detail.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://ablespan.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host ablespan.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://ablespan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://ablespan.com/privacy/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "By accessing or using the Service, you agree to this Privacy Policy. If you do not agree with the terms of this Privacy Policy, please do not access the Service. ## 1. Informat",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://ablespan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "eep your margin. Powered by AI. From first call to final invoice. Launching soon.",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence_url": "https://ablespan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "directly through the Service. For additional requests, contact us at [support@ablespan.com](mailto:support@ablespan.com). ### 5.2 Deletion You may request deletion of your account and associated per",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://ablespan.com/terms/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "These Terms of Service (\"Terms\") govern your access to and use of AbleSpan (\"we,\" \"us,\" or \"our\"), a construction management platfor",
+      "verdict": "pass"
+    }
+  },
+  "beanbros": {
+    "acceptable_product": {
+      "evidence_url": "https://beanbros.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Varia \u00b7 Single-dose grinder ## Varia VS4 Single-dose precision with variable RPM, machined from aerospace-grade aluminium. ## Upcoming",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence_url": "https://beanbros.co",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host beanbros.co is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://beanbros.co/pages/black-friday",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "ee Varia SIP glasses** (2 \u00d7 185 ml) with every order of 2+ items over \u20ac80. Ends in **--**days **--**hrs **--**min **--**sec [![Varia VS4- Precision Coffee Grinder with Conical Bu",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://beanbros.co/policies/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy policy *Last updated: 2 November 2026* This policy explains what personal data Bean Bros collects when you visit b",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://beanbros.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Varia \u00b7 Single-dose grinder",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://beanbros.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "CVR: 39803992 Amaliegade 6, 2. tv., 1256 K\u00f8benhavn K, Denmark Email: [support@beanbros.co](mailto:support@beanbros.co) Phone: +45 31 88 64 20 Write to us at the address above whenever you have a que",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://beanbros.co/pages/shipping-terms-and-conditions",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Shipping Terms and Conditions These terms explain how we ship your order and what happens if something goes wrong on the way. They apply t",
+      "verdict": "pass"
+    }
+  },
+  "bongosky": {
+    "acceptable_product": {
+      "evidence_url": "https://bongosky.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "[Skip to content](https://bongosky.com/#main)",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://bongosky.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host bongosky.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://bongosky.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "/services.html) * [Contact](https://bongosky.com/contact.html) * [Request a Demo](https://bongosky.com/contact.html) ![Image 2: Software engineering floor with city views and product workst",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://bongosky.com/privacy.html",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Legal # Privacy Policy Placeholder policy for BongX, a United States computer software company operating bongosky.com. Replace with",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://bongosky.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "[Skip to content](https://bongosky.com/#main)",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://bongosky.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Contact * [Talk to Sales](https://bongosky.com/contact.html) * [sales@bongosky.com](mailto:sales@bongosky.com) * [(214) 851-1777](tel:+12148511777) ## Legal * [Privacy Policy](https://bo",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://bongosky.com/terms.html",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Legal # Terms of Use Placeholder terms for visitors to bongosky.com. Software licenses and statements of work are separate",
+      "verdict": "pass"
+    }
+  },
+  "compassly": {
+    "acceptable_product": {
+      "evidence_url": "https://compassly.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# One platform for care deliveryand the operations behind it.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://compassly.io",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host compassly.io is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://compassly.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://compassly.io/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy Policy. How Compassly handles website and lead information, and how customer PHI is separated under a BAA. Effecti",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://compassly.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# One platform for care deliveryand the operations behind it.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://compassly.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Controller for marketing-site and lead data: Compassly, LLC. Contact: support@compassly.io. A registered mailing address is available on request. For PHI processed on behalf of a customer after a BAA",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://compassly.io/legal",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "rs, customers, and counsel review\u2014not a certification wall. * ### [Terms of Service Accounts, customer data, subscriptions, confidentiality, liability, and Delaware governing law.](https://comp",
+      "verdict": "pass"
+    }
+  },
+  "cravenscoffee": {
+    "acceptable_product": {
+      "evidence_url": "https://cravenscoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Abundant joy.",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence_url": "https://cravenscoffee.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host cravenscoffee.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://cravenscoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://cravenscoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No privacy page or link was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence_url": "https://cravenscoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Abundant joy.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://cravenscoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://cravenscoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "dulied": {
+    "acceptable_product": {
+      "evidence_url": "https://dulied.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "In development",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://dulied.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host dulied.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://dulied.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://dulied.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "In development # AI-native Privacy Compliance for teams from One and Up! We\u2019re building one place for you or your team to manage your privacy n",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://dulied.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "In development # AI-native Privacy Compliance for teams from One and Up! We\u2019re building one place for you or your team to",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence_url": "https://dulied.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://dulied.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "happygarden": {
+    "acceptable_product": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Childcare software for daycares",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host happy-gardener-blue.vercel.app is on a free hosting subdomain.",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "to copy and edit ## Sprout For home daycares just getting started $49/mo Up to 12 children [Start 14-day trial](https://happy-gardener-blue.vercel.app/signup) Free during beta",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy Policy Last updated December 2, 2026 HappyGarden is childcare software for daycare centers, home daycares, and nan",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Childcare software for daycares",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "in minutes \u00b7 Cancel anytime Want a walkthrough first? [Book a demo](mailto:demo@happygarden.app?subject=Book%20a%20HappyGarden%20demo). ![HappyGarden director dashboard on a lived-in morning, with childre",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://happy-gardener-blue.vercel.app/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of Service Last updated December 2, 2026 These terms govern use of HappyGarden (happygarden.app), childcare software f",
+      "verdict": "pass"
+    }
+  },
+  "helloathena": {
+    "acceptable_product": {
+      "evidence_url": "https://www.helloathena.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Shoot more.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://helloathena.io",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.helloathena.io is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.helloathena.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "oot more. Work less. You didn\u2019t pick up a camera to be a secretary. $35/mo after a 14-day free trial. One Plan. Every Feature. Watch it work ## All the tasks eating up your time.",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.helloathena.io/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy Policy Last updated: October 14, 2026 ## 1. Introduction Hello Athena, LLC (\"Hello, Athena,\" \"Athena,\" \"we,\" \"us,",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.helloathena.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Shoot more.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.helloathena.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "e rights, use the controls in your account settings or contact us at [privacy@helloathena.io](mailto:privacy@helloathena.io). ## 8. Data Security We implement reasonable technical and organizational m",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.helloathena.io/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of Service Last updated: October 26, 2026 ## 1. Agreement to Terms These Terms of Service (\"Terms\") constitute a lega",
+      "verdict": "pass"
+    }
+  },
+  "homereserve": {
+    "acceptable_product": {
+      "evidence_url": "https://www.homereserve.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Sectionals Made Right Here in the USA Machine Washable. Stain-Resistant. Free Built-In Storage. Made in the USA. Ships",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence_url": "https://homereserve.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.homereserve.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.homereserve.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "days! [ Shop Now ](https://homereserve.com/pages/no-risk-trial) ## $1 Swatches Shop swatches from our three curated collections. [ Find Your Color ](https://homereserve.com/coll",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.homereserve.com/policies/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy policy ## Our Commitment to You At Home Reserve, putting the customer first is at the heart of everything we do. W",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.homereserve.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Sectionals Made Right Here in the USA",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.homereserve.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "our account or orders. To exercise any of these rights, email us at [support@homereserve.com](mailto:support@homereserve.com). If your request involves data stored by Shopify, we will coordinate that pr",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.homereserve.com/policies/terms-of-service",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of service **OVERVIEW** This website is operated by Home Reserve. Throughout the site, the terms \u201cwe\u201d, \u201cus\u201d and \u201cour\u201d r",
+      "verdict": "pass"
+    }
+  },
+  "irame": {
+    "acceptable_product": {
+      "evidence_url": "https://www.irame.ai/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Meet IRA, IRAME\u2019s AI auditor",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://irame.ai",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.irame.ai is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.irame.ai/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.irame.ai/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "**PRIVACY POLICY** **Last updated November 9, 2026** This Privacy Notice for Irame Labs Private Ltd (doing business as Irame",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.irame.ai/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Meet IRA, IRAME\u2019s AI auditor",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.irame.ai/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "act) Contact # Talk to the IRAME team Book a demo below, or email [sales@irame.ai](mailto:sales@irame.ai). Bring one process, and we will show you the controls and the exceptions they find.",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.irame.ai/terms-of-use",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "**TERMS AND CONDITIONS** **Last updated** **January 31, 2024** **AGREEMENT TO OUR LEGAL TERMS** We are Irame Labs Private Ltd , d",
+      "verdict": "pass"
+    }
+  },
+  "mariaraglan": {
+    "acceptable_product": {
+      "evidence_url": "https://mariaraglan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "ng our stock to launch our new Christmas collections. **Up to 70% off dresses, then an extra 15% off 2 and 20% off 3 or more.** It comes off in your cart. **Ends Sunday 6 December at midn",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence_url": "https://mariaraglan.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host mariaraglan.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://mariaraglan.com/products/costa-brava-halterneck-maxi-dress-black",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "567393&width=120) Costa Brava Halterneck Maxi Dress Black / NZ 8 $116.95 NZD $233.95 NZD Skip to product information # Costa Brava Halterneck Maxi Dress $116.95 NZD $233.95 NZD",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://mariaraglan.com/policies/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy policy Last updated: November 6, 2026 Maria Raglan operates this store and website, including all related informat",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://mariaraglan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Making room for Christmas",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://mariaraglan.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "on every piece Measurements in cm on each product - Questions? info@mariaraglan.com \u221232% Add to cart ### [Sofia Elegant Open-Toe Heels](https://mariaraglan.com/products/sofia-laurent-elegant",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://mariaraglan.com/policies/terms-of-service",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of service *Last updated: 18 October 2026* These Terms of Service (\"Terms\") apply to your use of mariaraglan.com and t",
+      "verdict": "pass"
+    }
+  },
+  "obsidianpm": {
+    "acceptable_product": {
+      "evidence_url": "https://obsidianpm.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Medical billing platform",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://obsidianpm.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host obsidianpm.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://obsidianpm.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "ation Replacing legacy billing software or consolidating RCM tools? Request a demo \u2014 we\u2019ll map the platform to your claim mix and team size.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://obsidianpm.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No privacy page or link was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence_url": "https://obsidianpm.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Medical billing platform",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://obsidianpm.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "our practice and users. Submitting sends your details securely to **sales@obsidianpm.com**. Our team follows up by email or phone. ## Contact sales All fields marked * are required.",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://obsidianpm.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "opscontrol": {
+    "acceptable_product": {
+      "evidence_url": "https://opscontrol.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "FOR SALES AND PRODUCT MARKETING",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://opscontrol.co",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host opscontrol.co is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://opscontrol.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "ert \u00b7 email and Slack Corvana cut the price of its Team plan. Before$59 Now$49 per seat, per month corvana.com/pricingConfirmed ### Your battlecard Without OpsControl: The battle",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://opscontrol.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Pick the competitor you meet most. The card is ready the same day. # Privacy & Terms Last updated: 17 November 2026 \u00b7 OpsControl Ltd ## 1. Who we are In these terms, \"we\", \"us\" and \"O",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://opscontrol.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "FOR SALES AND PRODUCT MARKETING",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://opscontrol.co/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "nding pricing never goes to two direct competitors. Something else? [hello@opscontrol.co](mailto:hello@opscontrol.co) ## See your first card today. Pick the competitor you meet most. The card is r",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://opscontrol.co/legal.html",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy & Terms Last updated: 17 November 2026 \u00b7 OpsControl Ltd ## 1. Who we are In these terms, \"we\", \"us\" and \"OpsContro",
+      "verdict": "pass"
+    }
+  },
+  "prefinery": {
+    "acceptable_product": {
+      "evidence_url": "https://www.prefinery.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Proven Waitlist Software for Serious Product Launches",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://prefinery.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.prefinery.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.prefinery.com/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "167438bdaa4bb.svg) ##### Lite 14-day free trial. Then, starts at $39 USD/month Billed every 6 months. Cancel any time. --- A starter plan for a first campaign (1 campaign, no",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.prefinery.com/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Prefinery Privacy Policy Last revised on October 12, 2023 Your privacy is extremely important to us and we are committed to fair pra",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.prefinery.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Proven Waitlist Software for Serious Product Launches",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.prefinery.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "complaints regarding this privacy policy should first contact us at [support@prefinery.com](mailto:support@prefinery.com). Additionally, Prefinery commits to refer unresolved complaints concerning our",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://051ec4zy7j.execute-api.us-east-1.amazonaws.com/ProdStage",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "message: [34.31.229.240] Thanks for the visit.",
+      "verdict": "pass"
+    }
+  },
+  "quichapacoffee": {
+    "acceptable_product": {
+      "evidence_url": "https://quichapacoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Quichapa Coffee",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence_url": "https://quichapacoffee.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host quichapacoffee.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://quichapacoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://quichapacoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No privacy page or link was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence_url": "https://quichapacoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Quichapa Coffee",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://quichapacoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "te and we'll get back to you. Name Email Subject Message Email [office@quichapacoffee.com](mailto:office@quichapacoffee.com) Roastery 101 West 400 South, Cedar City, Utah 84720 Visits by appointme",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://quichapacoffee.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "rentalflow": {
+    "acceptable_product": {
+      "evidence_url": "https://rentalflow.netlify.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "QR-Based Vehicle Rental Platform",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://rentalflow.netlify.app",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host rentalflow.netlify.app is on a free hosting subdomain.",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://rentalflow.netlify.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "ntalFlow for your bike or car rental business. Starter ### 1 Month \u20b9499 / plan Best for trying RentalFlow for your rental business. * QR-based booking system * Customer docu",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://rentalflow.netlify.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No privacy page or link was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence_url": "https://rentalflow.netlify.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "QR-Based Vehicle Rental Platform",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://rentalflow.netlify.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://rentalflow.netlify.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "safitrack": {
+    "acceptable_product": {
+      "evidence_url": "https://safitrack.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# The CRM for teams in the field.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://safitrack.netlify.app",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host safitrack.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://safitrack.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://safitrack.com/pages/legal/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Legal # Privacy Policy Last updated: January 15, 2026 SafiTrack (\"we\", \"our\", \"us\") is committed to protecting your privacy. This",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://safitrack.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# The CRM for teams in the field.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://safitrack.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "provide services. You may request deletion at any time by contacting [privacy@safitrack.com](mailto:privacy@safitrack.com). ## 5. Security We implement industry-standard security measures including T",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://safitrack.com/pages/legal/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Legal # Terms of Service Last updated: January 15, 2026 Please read these Terms of Service (\"Terms\") carefully before using SafiTrac",
+      "verdict": "pass"
+    }
+  },
+  "sarportal": {
+    "acceptable_product": {
+      "evidence_url": "https://sarportal.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "GDPR Compliance Platform for Growing Businesses",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://sarportal.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host sarportal.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://sarportal.com/pricing/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "**Ongoing workload** \u2192 Pro \u2022 **Large datasets** \u2192 Enterprise Basic \u20ac29 per month, ex VAT \u20ac199/year ex VAT Save \u20ac149 - About 125 scanned pages/month **What counts as a scanned pa",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://sarportal.com/received-gdpr-request/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Received a GDPR Data Access Request?",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://sarportal.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "GDPR Compliance Platform for Growing Businesses",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://sarportal.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Questions about pricing, enterprise plans, or custom requirements? [info@sarportal.com](mailto:info@sarportal.com) \ud83d\udedf ### Technical Support Already a customer? Our support team is ready to help.",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://sarportal.com/terms/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of Service Last Updated: 5 November 2026 ## 1. Agreement to Terms By accessing or using SAR Portal (\u201cService\u201d), you a",
+      "verdict": "pass"
+    }
+  },
+  "siter": {
+    "acceptable_product": {
+      "evidence_url": "https://siter.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "---",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://siter.io",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host siter.io is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://siter.io/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "during the trial costs nothing. Billing period ## Plans ### Solo $7 per month, billed yearly per month, billed monthly or $8 month to month or $7 a month, billed yearly [Start",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://siter.io/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "--- title: Privacy - Siter.io description: How Siter.io collects, uses and shares personal data, the cookies and processors in",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://siter.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "---",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://siter.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "questions about this Privacy Policy, You can contact us: - By email: info@siter.io --- title: Terms and Conditions - Siter.io description: 'The terms for using Siter.io: subscriptions, fair",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://siter.io/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "--- title: Terms and Conditions - Siter.io description: 'The terms for using Siter.io: subscriptions, fair use, user accounts, content, int",
+      "verdict": "pass"
+    }
+  },
+  "sprayboss": {
+    "acceptable_product": {
+      "evidence_url": "https://www.spraybosspro.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "## CRM & Scheduling Software for Lawn Care & Pest Control",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://sprayboss-website.vercel.app",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.spraybosspro.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.spraybosspro.com/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Simple, Honest Pricing # From $59/Month. Every Feature Included. Pick the plan that fits your operation. Unlimited clients and properties on e",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.spraybosspro.com/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy Policy SprayBossPro by BossPro Enterprises \u00b7 Last updated November 23, 2026 ## Our promise, in plain English Spra",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.spraybosspro.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "## CRM & Scheduling Software for Lawn Care & Pest Control",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.spraybosspro.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "tionist for only **49\u00a2 a minute** Answering 100+ calls a day? Email [Support@bossprohq.com](mailto:Support@bossprohq.com) for our 29\u00a2 volume rate. The most real, human-sounding AI on the market \u2014 and",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.spraybosspro.com/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of Service SprayBossPro by BossPro Enterprises \u00b7 Last updated November 29, 2026 ## 1. Agreement These Terms are an ag",
+      "verdict": "pass"
+    }
+  },
+  "strictdoc": {
+    "acceptable_product": {
+      "evidence_url": "https://strictdoc-project.github.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Open-source requirements management and structured documentation",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://strictdoc-project.github.io",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host strictdoc-project.github.io is on a free hosting subdomain.",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://strictdoc-project.github.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://strictdoc-project.github.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No privacy page or link was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence_url": "https://strictdoc-project.github.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Open-source requirements management and structured documentation",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://strictdoc-project.github.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://strictdoc-project.github.io/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "trynito": {
+    "acceptable_product": {
+      "evidence_url": "https://trynito.ai/assistant",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Coming soon",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://trynito.ai/assistant",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host trynito.ai is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://trynito.ai/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "sted teams. 3 seats minimum ### Free A first taste of private AI. $0/mo - 10 prompts a day in the web app - Select models - API access with pre-paid credits [Start free](https:",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://trynito.ai/privacy-architecture",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Private by design, not by promise. Every chat runs in privacy-preserving hardware, so your chats stay between you and your model. Don\u2019t take our word for it. Check the pro",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://trynito.ai/assistant",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Coming soon # Personal AI for your eyes only. AI that gets you, gets things done, and guards your secrets Nito starts",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence_url": "https://trynito.ai/assistant",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://trynito.ai/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of Service Last updated: August 21, 2026 Welcome to Nito AI! Before you access our Services, please read these Terms o",
+      "verdict": "pass"
+    }
+  },
+  "twenty": {
+    "acceptable_product": {
+      "evidence_url": "https://twenty.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Build your Enterprise CRM at AI Speed",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://twenty.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host twenty.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://twenty.com/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "2Forganization.webp&w=3840&q=75&dpl=dpl-a54da4eb-46952939262-1) #### $39 /user/month Everything in Pro, plus - Control who does whatCustom roles, permissions and usage limits - Re",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://twenty.com/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy Policy **Effective Date:** October 13, 2025 ## Introduction Welcome to Twenty.com PBC (\u201c**Twenty**\u201d, \u201c**Company**",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://twenty.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Build your Enterprise CRM at AI Speed",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://twenty.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "cise any of your privacy rights, please contact us: - **By Email:** [privacy@twenty.com](mailto:privacy@twenty.com) You may also write to us at our business address if one is provided on our websi",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://twenty.com/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of Service **Effective Date:** August 7, 2026 ## The short version This summary is here for convenience. It is not it",
+      "verdict": "pass"
+    }
+  },
+  "upstream": {
+    "acceptable_product": {
+      "evidence_url": "https://www.upstream.do/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Used by thousands of professionals and teams at:",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://www.upstream.do",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.upstream.do is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.upstream.do/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No visible price was found in the fetched commercial pages.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://framerusercontent.com/images/qNlD3fNR8DeG9nXesOS79GYm7CU.webp?width=387&height=386",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Logo for General Data Protection Regulation (GDPR)",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.upstream.do/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Used by thousands of professionals and teams at:",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.upstream.do/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.upstream.do/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "waitlister": {
+    "acceptable_product": {
+      "evidence_url": "https://waitlister.me/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Get Started",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://waitlister.me",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host waitlister.me is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://waitlister.me/pricing",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "| | [Email Campaigns](https://waitlister.me/docs/email-broadcasts)\u2605 | $19/mo plan | $250/mo plan | From $9/mo | $49/mo plan | | Email Campaign Volume | 2,500/mo ($19 plan) | Custom ($",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://waitlister.me/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No privacy page or link was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence_url": "https://waitlister.me/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Get Started",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://waitlister.me/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://waitlister.me/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No terms page or link was found in the fetched pages.",
+      "verdict": "fail"
+    }
+  },
+  "wollenberlin": {
+    "acceptable_product": {
+      "evidence_url": "https://wollenberlin.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "**Furniture for Every Corner of Home** Discover thoughtfully designed furniture that combines style, comfort, and everyd",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence_url": "https://wollenberlin.com",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host wollenberlin.com is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://wollenberlin.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "mentary Shipping Complimentary standard shipping for all orders over $150 within the United States. Hassle-Free Returns Simple and easy returns available within 30 days of delivery.",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://wollenberlin.com/policies/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy policy **Last Updated: October 20, 2026** **1. Introduction** Welcome to Wollenberlin. We value your privacy and",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://wollenberlin.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "**Furniture for Every Corner of Home**",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://wollenberlin.com/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "oducts Carefully selected products made for everyday comfort. Email: info@wollenberlin.com Phone: +1 (402) 640-0036 Address: 1901 Hillview Dr, Norfolk, NE 68701-2175, United States Business Hours:",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://wollenberlin.com/policies/terms-of-service",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms of service **Last Updated: October 20, 2026** **1. Overview** Welcome to Wollenberlin. These Terms of Service govern",
+      "verdict": "pass"
+    }
+  },
+  "woodrow": {
+    "acceptable_product": {
+      "evidence_url": "https://www.woodrow.ai/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Waitlist open",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://woodrow.ai/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.woodrow.ai is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://www.woodrow.ai/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "row with confidence. No labs see your data. Planned price at launch: $100/month. The waitlist is free. We wanted an AI agent we could trust. So we built it. Other AI agents ask you",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.woodrow.ai/privacy-policy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Privacy Policy Last updated September 14, 2026 Protecting your private information is our priority. This Statement of Priv",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.woodrow.ai/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "e. Delegate work to Woodrow with confidence. No labs see your data. Planned price at launch: $100/month. The waitlist is free. We wanted an AI agent we could trust. So we built it. Other AI agents as",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence_url": "https://www.woodrow.ai/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "mail from Woodrow, you may opt out of such communications by emailing help@woodrow.ai. ## Google User Data When you connect a Gmail account, Woodrow accesses your email messages, attachments, l",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.woodrow.ai/waitlist",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "saction for which the personal information was collected, fulfill the terms of a written warranty or product recall conducted in accordance with federal law, provide a good or service r",
+      "verdict": "pass"
+    }
+  },
+  "workbelt": {
+    "acceptable_product": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "FREE CRMUnlimited contacts \u00b7 Unlimited users \u00b7 Card required",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host contractor-one-stop-shop.pages.dev is on a free hosting subdomain.",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev/pricing/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "icing-team.webp) ### Starter For any contractor getting organized. $0forever - Unlimited contacts & users - Lead pipeline & tags - Jobs & scheduling basics - Easy square-foot quo",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev/privacy/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "[Skip to content](https://contractor-one-stop-shop.pages.dev/privacy/#main) **New:** reviews, campaigns and booking forms are live. [See the marketing platform \u2192](https://contra",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "FREE CRMUnlimited contacts \u00b7 Unlimited users \u00b7 Card required",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "No support or contact email address was found in the fetched pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://contractor-one-stop-shop.pages.dev/terms/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# Terms & the *free CRM offer.* The free CRM offer, data ownership, acceptable use, paid features and early-access l",
+      "verdict": "pass"
+    }
+  },
+  "workhoist": {
+    "acceptable_product": {
+      "evidence_url": "https://www.workhoist.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "14-day free trial \u00b7 No credit card \u00b7 Field crew free",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence_url": "https://workhoist.app",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "Host www.workhoist.app is not one of the listed free hosting domains.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence_url": "https://workhoist.app/plans",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "our data exports with you 123 rows | Billed monthly | Crew 1\u20135 seats$199/month Billed monthly[Start free trial](https://www.workhoist.app/signup) | Most popular Team 6\u201315 seats$399/m",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence_url": "https://www.workhoist.app/privacy",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# WorkHoist \u2014 Privacy Policy Last updated: 27 November 2026 ## Who we are WorkHoist is operated by **TekConnected LLC**, a Wyoming limi",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence_url": "https://www.workhoist.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "14-day free trial \u00b7 No credit card \u00b7 Field crew free",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence_url": "https://www.workhoist.app/",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "l data described here. Questions, or to exercise any right below: **[mike@workhoist.app](mailto:mike@workhoist.app)** ## What this covers Two different kinds of data, and it matters which is whic",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence_url": "https://www.workhoist.app/terms",
+      "proposed_by": "t1-rules-2026-12-03",
+      "quote": "# WorkHoist \u2014 Terms of Service Last updated: 3 November 2026 ## 1. Who we are WorkHoist is construction management software operated by *",
+      "verdict": "pass"
+    }
+  }
+}

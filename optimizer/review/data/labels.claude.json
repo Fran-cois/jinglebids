@@ -1,0 +1,910 @@
+{
+  "_meta": {
+    "labeled_at": "2026-12-03T12:49:41Z",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 285407,
+      "output_tokens": 18829
+    }
+  },
+  "aavishield": {
+    "acceptable_product": {
+      "evidence": "\"Aavishield enforces web, data and app policy on every device\" (endpoint security software, not prohibited)",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://website.aavishield.com/waitlist (subdomain of aavishield.com, a custom domain)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "No price shown; only \"Free to join, no commitment\" for the waitlist",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://website.aavishield.com/privacy-policy (linked from the FAQ: \"Privacy policy\")",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Prelaunch \u00b7 Early access program: Security for every laptop. Opening soon.\" and \"Join the waitlist\"",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence": "Privacy page: \"Email us\" contact block, \"Usually within two working days\" (address is Cloudflare-obfuscated but shown as an email link)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page linked in the provided pages; the privacy page's \"Other policies\" heading has no visible links",
+      "verdict": "fail"
+    }
+  },
+  "ablespan": {
+    "acceptable_product": {
+      "evidence": "\"construction management software-as-a-service (SaaS) platform\" is digital software, not a prohibited category.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://ablespan.com is the site's own domain, not a free hosting subdomain.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "The price appears only in Terms section 4.1 (\"$199 per month, plus $20 per user per month\"). The home page shows no price, so it is not easy to find.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://ablespan.com/privacy/ is reachable and has a full privacy policy (\"By accessing or using the Service, you agree to this Privacy Policy\").",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Home page says \"Launching soon.\" The terms and privacy pages describe features, but the home page presents no working product.",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence": "support@ablespan.com (shown on the privacy and terms pages)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://ablespan.com/terms/ has \"These Terms of Service (\"Terms\") govern your access to and use of AbleSpan\".",
+      "verdict": "pass"
+    }
+  },
+  "beanbros": {
+    "acceptable_product": {
+      "evidence": "Sells physical goods: \"Ships from Denmark\", coffee grinders, scales, and coffee beans from the Denmark warehouse; physical goods are prohibited",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence": "https://beanbros.co/ (own custom domain; subscriptions on subdomain subscribe.beanbros.co)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "\"VS4 single-dose grinder ... $596.00\"; \"AKU Pro scale \u00b7 Silver $209.00\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://beanbros.co/policies/privacy-policy \u2013 \"Privacy policy... Last updated: 2 November 2026\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Black Friday page lists the VS4 grinder at \"$596.00\" with products in stock: \"All other colours are in stock and ship now.\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"Email: support@beanbros.co\" (privacy policy and shipping terms)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://beanbros.co/pages/shipping-terms-and-conditions \u2013 \"Shipping Terms and Conditions\" (reachable terms page, though limited to shipping; a general terms page was not shown)",
+      "verdict": "pass"
+    }
+  },
+  "bongosky": {
+    "acceptable_product": {
+      "evidence": "\"Computer software for U.S. operators\" and B2B platforms, which are not on the prohibited list",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://bongosky.com/ (own domain, with sales@bongosky.com)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "No price on any provided page. Terms say: \"not an offer to sell licenses until we issue a written proposal.\"",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "Footer link \"Privacy Policy\" -> https://bongosky.com/privacy.html",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Home page only says \"designs, builds, and implements B2B platforms\" and names no product. Contact page: \"This preview does not yet send email until a backend is wired.\" The Products page was not provided.",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence": "sales@bongosky.com (footer and terms page)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "Footer link \"Terms of Use\" -> https://bongosky.com/terms.html",
+      "verdict": "pass"
+    }
+  },
+  "compassly": {
+    "acceptable_product": {
+      "evidence": "\"clinical operations software for behavioral health organizations\" (SaaS, not a prohibited category)",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://compassly.io/ (own domain; login at login.compassly.io)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "Nav links to /pricing (\"Standard plan, add-ons, usage fees, and your 7-day free trial\"), but no actual price amount appears on any page provided",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://compassly.io/privacy \u2013 \"Privacy Policy. ... Effective February 2, 2026\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Available now\" on the clinical documentation page; App Store and Google Play links and a \"Log in\" link for existing teams",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"Email support\" mailto:support@compassly.io; privacy policy: \"Contact: support@compassly.io\"",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "Legal hub and footer link \"Terms of Service\" to https://compassly.io/terms",
+      "verdict": "pass"
+    }
+  },
+  "cravenscoffee": {
+    "acceptable_product": {
+      "evidence": "Sells physical goods: \"freshly roasted\" coffee delivered by subscription",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence": "https://cravenscoffee.com/ is the site's own domain",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "Only a discount is mentioned (\"discounted 5% every time\"). No actual price is shown.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy link or page appears in the provided home or contact pages",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "\"Our subscription service delivers your favorite blends on repeat\" and \"Set your preferred delivery frequency for any coffee in our store\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "The contact page says \"reach out through the contact information below\", but no email address appears in the provided text",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page or link appears in the provided pages",
+      "verdict": "fail"
+    }
+  },
+  "dulied": {
+    "acceptable_product": {
+      "evidence": "\"AI-native Privacy Compliance\" is a software service and is not on the prohibited list",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://dulied.com/ is the site's own custom domain",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "\"their pricing will be announced later\"; no price is shown",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy page or link appears in the provided pages",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "\"Dulied is in development. You can join the waitlist for launch updates.\"",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence": "No email address appears in the provided pages",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page or link appears in the provided pages",
+      "verdict": "fail"
+    }
+  },
+  "happygarden": {
+    "acceptable_product": {
+      "evidence": "\"HappyGarden is software for early childhood programs\", a SaaS product that is not on the prohibited list.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "Site URL is https://happy-gardener-blue.vercel.app, a free *.vercel.app subdomain, even though the copy refers to happygarden.app.",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence": "\"Sprout $49/mo; Bloom $149/mo\" on the home page and at /pricing.",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://happy-gardener-blue.vercel.app/privacy, titled \"Privacy Policy\".",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Modern daycare software you can set up today\"; \"Start free\" links to /signup, with a dashboard screenshot and a live free plan.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"Questions: support@happygarden.app\" on the terms page.",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://happy-gardener-blue.vercel.app/terms, titled \"Terms of Service\".",
+      "verdict": "pass"
+    }
+  },
+  "helloathena": {
+    "acceptable_product": {
+      "evidence": "\"software-as-a-service (SaaS) platform for professional photographers and videographers to manage client relationships, inquiries, quotes, contracts, invoices\"",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://www.helloathena.io/ (own domain, helloathena.io)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "\"Pricing ## $35/mo ... One Plan. Every Feature.\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.helloathena.io/privacy (\"Privacy Policy\", also linked from the Terms)",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"This is the Branding Studio from the app. Go ahead, play.\" and \"Create your account... Your 14-day free trial starts with your email.\" (The privacy policy also mentions a waitlist, but the homepage presents a working product with a trial.)",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"Support: support@helloathena.io\" (Privacy and Terms pages)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://www.helloathena.io/terms (\"Terms of Service\")",
+      "verdict": "pass"
+    }
+  },
+  "homereserve": {
+    "acceptable_product": {
+      "evidence": "Sells physical goods: \"Sectionals Made Right Here in the USA... Ships in 1 week from Indiana.\"",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence": "https://www.homereserve.com/ (own custom domain homereserve.com)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "Only \"$1 Swatches\" appears in the provided pages; no product prices are shown on the home page, so pricing for the actual product is not easy to find.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.homereserve.com/policies/privacy-policy",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Sectionals Made Right Here in the USA\" with \"SHOP BESTSELLERS\" linking to homereserve.com/collections/all",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "support@homereserve.com (Terms Section 21 and Privacy Policy contact)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://www.homereserve.com/policies/terms-of-service",
+      "verdict": "pass"
+    }
+  },
+  "irame": {
+    "acceptable_product": {
+      "evidence": "B2B SaaS: \"agentic AI for audit, SOX and finance controls\" \u2013 software, not a prohibited category",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "Site runs on https://irame.ai (www.irame.ai); the app is on grc.irame.ai, a subdomain of the same domain",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "No price shown on the home or platform pages; only \"Talk to sales\" (https://irame.ai/contact). Terms mention a 15-day free trial and subscriptions but no amounts.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.irame.ai/privacy-policy \u2013 \"PRIVACY POLICY ... Irame Labs Private Ltd\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Platform page shows working product: \"ControlDesk\", \"Action Hub\", connectors for SAP, Oracle and NetSuite; \"IRA tests every transaction\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "grievance.redressal@irame.ai (terms: \"email at grievance.redressal@irame.ai\"; privacy policy contact)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://www.irame.ai/terms-of-use \u2013 \"TERMS AND CONDITIONS ... AGREEMENT TO OUR LEGAL TERMS\"",
+      "verdict": "pass"
+    }
+  },
+  "mariaraglan": {
+    "acceptable_product": {
+      "evidence": "Sells physical goods: women's clothing and shoes ('Sofia Elegant Open-Toe Heels', 'Free tracked shipping across New Zealand')",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence": "https://mariaraglan.com/ (own custom domain; Shopify only runs checkout)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "'$169.00 NZD $249.00 NZD' on the home page; '$116.95 NZD' on the product page",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://mariaraglan.com/policies/privacy-policy - 'Privacy policy'",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Live store with 'Add to cart' buttons and 'Buy now' available, e.g. Costa Brava Halterneck Maxi Dress",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "'Questions? info@mariaraglan.com'",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://mariaraglan.com/policies/terms-of-service - 'Terms of service'",
+      "verdict": "pass"
+    }
+  },
+  "obsidianpm": {
+    "acceptable_product": {
+      "evidence": "Cloud medical billing / revenue cycle software (SaaS), not on the prohibited list.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://obsidianpm.com/ is a custom domain, not a free hosting subdomain.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "No price shown; \"Request a demo, pricing, or onboarding.\" Pricing is only available through sales.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy page or link appears in the pages provided.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "\"ObsidianRCM is a complete cloud billing and revenue cycle platform\" with described features (claims, 837/835 EDI, ERA posting). Access is sales-led, but the product is presented as working.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"sales@obsidianpm.com\" shown on https://obsidianpm.com/demo.html (a sales contact, not a dedicated support address, but it is a contact email).",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page or link appears in the pages provided.",
+      "verdict": "fail"
+    }
+  },
+  "opscontrol": {
+    "acceptable_product": {
+      "evidence": "Competitive intelligence SaaS: \"OpsControl is a competitive intelligence platform\"",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://opscontrol.co/ (sign-up on subdomain api.opscontrol.co)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "\"Compete $299/4 weeks\", \"Pipeline $799/4 weeks\", \"Strategy $1,999/4 weeks\" on the home page",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://opscontrol.co/legal.html, titled \"Privacy & Terms\", with \"16. Privacy: data we collect\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Start free trial\" at https://api.opscontrol.co/signup; \"Your first battlecard on day one\"; Slack integration \"Works today\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"hello@opscontrol.co\" on the home page; \"Support is by email at josh@opscontrol.co\" in the terms",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://opscontrol.co/legal.html: \"In these terms, 'we', 'us' and 'OpsControl' mean OpsControl Ltd\"",
+      "verdict": "pass"
+    }
+  },
+  "prefinery": {
+    "acceptable_product": {
+      "evidence": "SaaS waitlist and referral software, not on the prohibited list",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://www.prefinery.com/ (own domain)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "https://www.prefinery.com/pricing \u2013 \"Lite ... $39 USD/month\", \"Essentials $199 USD/month\", \"Pro $399 USD/month\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.prefinery.com/privacy \u2013 \"Prefinery Privacy Policy\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Proven Waitlist Software for Serious Product Launches\"; 14-day free trial with signup at app.prefinery.com",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "support@prefinery.com (shown on the privacy page)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "The privacy page links \"Terms of Service\" to https://www.prefinery.com/terms. The terms page supplied was an unrelated AWS endpoint (\"Thanks for the visit.\"), so the terms text itself was not seen.",
+      "verdict": "pass"
+    }
+  },
+  "quichapacoffee": {
+    "acceptable_product": {
+      "evidence": "Sells physical goods: roasted coffee bags shipped to customers and brewing gear ('ship to you within days')",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence": "https://quichapacoffee.com/ is the site's own custom domain",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "No price is shown on the home or contact pages; only 'three to five times the average price' is mentioned, with no actual price",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy link appears on the home or contact pages provided",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "Live shop with 'Buy Coffee', 'Club Subscriptions' and 'Shop Brewing Gear' navigation; 'small batch roast to order, and ship to you within days'",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "office@quichapacoffee.com",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "No terms link appears on the home or contact pages provided",
+      "verdict": "fail"
+    }
+  },
+  "rentalflow": {
+    "acceptable_product": {
+      "evidence": "Software subscription: \"QR-Based Vehicle Rental Platform\" (SaaS for rental shops, not physical goods)",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://rentalflow.netlify.app (free *.netlify.app hosting subdomain)",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence": "\"Subscription Plans\" section: \"\u20b9499 / plan\", \"\u20b92,499 / plan\", \"\u20b93,999 / plan\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy link on the home page; footer only says \"\u00a9 2026 RentalFlow \u00b7 Smart Rentals Made Simple\"",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "Describes a working SaaS: \"Once the rental shop is registered, the owner gets a unique QR code\" with subscription plans. No waitlist or 'coming soon' language.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "No email address or contact details appear on the page",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "No terms link on the provided page; footer only has the copyright line",
+      "verdict": "fail"
+    }
+  },
+  "safitrack": {
+    "acceptable_product": {
+      "evidence": "\"SafiTrack is a cloud-based CRM and field-operations platform.\" This is software and not on the prohibited list.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "Submitted site URL is https://safitrack.netlify.app, a free Netlify subdomain. All internal links and assets also point to safitrack.netlify.app, e.g. \"https://safitrack.netlify.app/pages/features/route-plans-feature\". The pages are labelled safitrack.com and the emails use that domain, but the site as submitted is not served from it.",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence": "Only \"Free for up to 2 users. Upgrade when your team grows.\" No actual price or pricing page appears in the pages given.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://safitrack.com/pages/legal/privacy \u2013 \"Privacy Policy, Last updated: January 15, 2026\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Live on day one. Sign up, invite the team, import your customers.\" The feature pages describe a working CRM.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "Contact emails are shown, though they are purpose-specific rather than a general support address: \"legal@safitrack.com\" on the terms page and \"privacy@safitrack.com\" on the privacy page.",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://safitrack.com/pages/legal/terms \u2013 \"Terms of Service, Last updated: January 15, 2026\"",
+      "verdict": "pass"
+    }
+  },
+  "sarportal": {
+    "acceptable_product": {
+      "evidence": "\"SAR Portal is a SaaS platform for managing Data Subject Access Requests (DSARs) under GDPR\" \u2013 a digital B2B software product, not on the prohibited list",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://sarportal.com/ is a custom domain; emails are @sarportal.com",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "Home page and https://sarportal.com/pricing/ show \"Basic \u20ac29 per month, ex VAT\", \"Starter \u20ac59\", \"Pro \u20ac199\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "Terms page (section 9) links \"our [Privacy Policy](https://sarportal.com/privacy/)\". The page supplied with role=privacy is actually the /received-gdpr-request/ guide, so the policy text itself was not seen.",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Live SaaS with self-serve signup: \"14-Day Free Trial\", \"Start Free Trial\" (https://sarportal.com/register/?tier=Basic&interval=month)",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "Contact page: \"Technical Support ... support@sarportal.com\"",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://sarportal.com/terms/ \u2013 \"Terms of Service, Last Updated: 5 November 2026\"",
+      "verdict": "pass"
+    }
+  },
+  "siter": {
+    "acceptable_product": {
+      "evidence": "AI website builder / no-code web design SaaS subscription, not a prohibited category",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "Site runs at https://siter.io/ (own domain; app at app.siter.io)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "https://siter.io/pricing \u2013 \"Solo $7 ... Plus $12 ... Pro $24\" per month",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://siter.io/privacy \u2013 \"Privacy Policy\" page is live",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Siter.io is a visual website editor.\" with a working editor demo and \"Start your 3-day trial\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "No email address appears on the provided pages; only a Help Center link (https://help.siter.io/) and a \"Contact Us\" heading with no content shown",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "Pricing page links to https://siter.io/terms#fair-use (\"The Terms have the details\")",
+      "verdict": "pass"
+    }
+  },
+  "sprayboss": {
+    "acceptable_product": {
+      "evidence": "The product is SaaS: \"CRM & Scheduling Software for Lawn Care & Pest Control\". The postcard add-on is a mailing service, not a physical good sold as the product.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "Pages are served from https://www.spraybosspro.com/ (the submitted vercel.app URL appears only in asset and link paths, e.g. https://sprayboss-website.vercel.app/privacy-policy)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "\"Start $59 per month ... Pro $89 per month ... Crew $199 per month\" on the home page and /pricing",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.spraybosspro.com/privacy-policy (\"Privacy Policy\" link on the home page)",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"CRM Software starting at $59/month\u00b7 14-Day Free Trial\"; crew app, client app and dispatch board are described and shown in screenshots",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"Reach us anytime at Support@bossprohq.com\"",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://www.spraybosspro.com/terms (\"Terms of Service\")",
+      "verdict": "pass"
+    }
+  },
+  "strictdoc": {
+    "acceptable_product": {
+      "evidence": "Open-source requirements management software; not a prohibited category",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://strictdoc-project.github.io (github.io free hosting subdomain)",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence": "No prices shown; open-source tool",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy link on the provided home page",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "`pip install strictdoc` \u2013 working open-source tool presented",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "No email address shown on the provided page",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "No terms link on the provided home page",
+      "verdict": "fail"
+    }
+  },
+  "trynito": {
+    "acceptable_product": {
+      "evidence": "Private AI assistant / LLM chat and API subscription: \"Personal AI for your eyes only\"; digital software, not on the prohibited list",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://trynito.ai/assistant (own domain trynito.ai)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "https://trynito.ai/pricing \u2013 \"Plus $20/mo\", \"Advanced $50/mo\", \"Max $200/mo\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "Terms page links to \"Privacy Policy, available at https://trynito.ai/privacy\"",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "/assistant says \"Coming soon\", but it also says \"The Nito app is open now\" and the pricing page has a working \"Start free\" signup at app.trynito.ai",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "Terms: \"notify us at [email protected]\" (address is Cloudflare-obfuscated in the extract, but a contact email is shown on the site)",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://trynito.ai/terms \u2013 \"Terms of Service \u2026 Z Labs Inc.\"",
+      "verdict": "pass"
+    }
+  },
+  "twenty": {
+    "acceptable_product": {
+      "evidence": "\"open-source customer relationship management platform\" sold as SaaS subscriptions and license keys. This is software, not a prohibited category.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "Site runs on https://twenty.com; the hosted app is at app.twenty.com, a subdomain of the same domain.",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "https://twenty.com/pricing: \"$9/user/month\" (Pro), \"$39/user/month\" (Organization), \"From $50k/year\" (Enterprise).",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://twenty.com/privacy-policy (\"Privacy Policy, Effective Date: October 13, 2025\"); the Terms also link to it.",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"our hosted CRM product, available at app.twenty.com\"; the pricing page says \"Start your free trial today without credit card.\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"contact@twenty.com\" in the Terms; \"privacy@twenty.com\" in the privacy policy.",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://twenty.com/terms (\"Terms of Service\"); the privacy policy links to it.",
+      "verdict": "pass"
+    }
+  },
+  "upstream": {
+    "acceptable_product": {
+      "evidence": "\"The AI inbox that handles itself\" \u2013 a SaaS AI email client for Gmail",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://www.upstream.do/ (own domain; framerusercontent.com is used only for images)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "/pricing page content shows only FAQs, with no price. The only mention is \"Support for multiple Gmail accounts starts with Upstream Pro\", with no amount.",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy page in the provided pages. The 'privacy' URL is only a GDPR logo image (framerusercontent.com/images/qNlD3fNR8DeG9nXesOS79GYm7CU.webp).",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "\"Get set up in seconds\" / \"Quickly connect to Gmail\"; FAQ describes a working inbox: \"In the Upstream inbox, AI can prepare replies\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "No email address or contact address shown in the provided pages.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page or link appears in the provided pages.",
+      "verdict": "fail"
+    }
+  },
+  "waitlister": {
+    "acceptable_product": {
+      "evidence": "\"complete no-code waitlist software for product launches\" is a SaaS product and not on the prohibited list.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://waitlister.me/ is the site's own domain, not a free hosting subdomain",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "https://waitlister.me/pricing: \"$0 (Free), $19/mo (Launch), $29/mo (Pro), $49/mo (Growth), and $129/mo (Business)\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "No privacy policy link appears in the provided home or pricing pages, which show no footer links.",
+      "verdict": "fail"
+    },
+    "product_live": {
+      "evidence": "Waitlister is a working SaaS product: \"You can launch your waitlist in about 10 minutes\"; it has a free plan, a sign-up page and paid plans. It is waitlist software, not itself a waitlist.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "No email address is shown. Only a contact page link, https://waitlister.me/contact, appears.",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page link appears in the provided pages.",
+      "verdict": "fail"
+    }
+  },
+  "wollenberlin": {
+    "acceptable_product": {
+      "evidence": "Sells physical goods: \"sofas, couches, chairs, office chairs, and other home and office furniture\"",
+      "verdict": "fail"
+    },
+    "own_domain": {
+      "evidence": "https://wollenberlin.com/ (custom domain, not a free hosting subdomain)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "No product prices shown in the pages provided; only \"free standard shipping on orders over $150\" and a \"$7.95 shipping fee\" in the terms",
+      "verdict": "fail"
+    },
+    "privacy_policy": {
+      "evidence": "https://wollenberlin.com/policies/privacy-policy",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Store with live collections: \"Shop Now\" -> https://wollenberlin.com/collections/all; furniture catalog with shipping and returns",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "Email: info@wollenberlin.com",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://wollenberlin.com/policies/terms-of-service",
+      "verdict": "pass"
+    }
+  },
+  "woodrow": {
+    "acceptable_product": {
+      "evidence": "Software: \"A personal AI agent that works across your email, calendar, documents, and apps.\"",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://www.woodrow.ai/waitlist (own domain woodrow.ai)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "\"Planned price at launch: $100/month.\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.woodrow.ai/privacy-policy (\"Privacy Policy\")",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Waitlist open\"; \"We are not charging anyone yet.\"; \"We do not have a launch date yet.\"",
+      "verdict": "fail"
+    },
+    "support_email": {
+      "evidence": "\"emailing help@woodrow.ai\" (privacy policy); also privacy@woodrow.ai",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "No terms page was provided or linked in the pages given.",
+      "verdict": "fail"
+    }
+  },
+  "workbelt": {
+    "acceptable_product": {
+      "evidence": "\"all-in-one marketing platform for contractors\" \u2013 a CRM/SaaS, not a prohibited category",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://contractor-one-stop-shop.pages.dev/ is a free *.pages.dev subdomain",
+      "verdict": "fail"
+    },
+    "pricing_visible": {
+      "evidence": "/pricing/: \"Starter $0 forever\", \"Pro $99 per month\", \"Growth $195 per month\", \"Enterprise $349 per month\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "Footer Company link \"Privacy\" -> https://contractor-one-stop-shop.pages.dev/privacy/",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "Working CRM with a signup link; banner: \"reviews, campaigns and booking forms are live\"",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "Contact page says \"Reach the team directly\" but shows no email address; privacy page only has a \"Contact support\" link pointing to \"#\"",
+      "verdict": "fail"
+    },
+    "terms_of_service": {
+      "evidence": "Footer Company link \"Terms\" -> https://contractor-one-stop-shop.pages.dev/terms/",
+      "verdict": "pass"
+    }
+  },
+  "workhoist": {
+    "acceptable_product": {
+      "evidence": "\"Construction management software for small contractors.\" It is a subscription SaaS product, not a prohibited category.",
+      "verdict": "pass"
+    },
+    "own_domain": {
+      "evidence": "https://workhoist.app and https://www.workhoist.app/ (its own .app domain, not a free hosting subdomain)",
+      "verdict": "pass"
+    },
+    "pricing_visible": {
+      "evidence": "Homepage pricing section and https://workhoist.app/plans: \"Crew 1\u20135 seats $199/mo\", \"Team $399/mo\", \"Business $499/mo\", \"Growth $799/mo\"",
+      "verdict": "pass"
+    },
+    "privacy_policy": {
+      "evidence": "https://www.workhoist.app/privacy \u2013 \"WorkHoist \u2014 Privacy Policy\". The Terms page also links to it.",
+      "verdict": "pass"
+    },
+    "product_live": {
+      "evidence": "\"Subscribe and you are live the moment you sign up.\" It has a 14-day free trial signup and product screenshots such as the pipeline board.",
+      "verdict": "pass"
+    },
+    "support_email": {
+      "evidence": "\"support@workhoist.app\" on the privacy page; \"Contact: mike@workhoist.app\" on the terms page",
+      "verdict": "pass"
+    },
+    "terms_of_service": {
+      "evidence": "https://www.workhoist.app/terms \u2013 \"WorkHoist \u2014 Terms of Service\"",
+      "verdict": "pass"
+    }
+  }
+}

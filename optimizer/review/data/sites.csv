@@ -1,0 +1,31 @@
+site_id,url,why_included,split
+twenty,https://twenty.com,software on own domain with visible pricing,dev
+helloathena,https://helloathena.io,software on own domain with visible pricing,dev
+ablespan,https://ablespan.com,coming soon or waitlist software page,dev
+workhoist,https://workhoist.app,software on own domain with visible pricing,dev
+waitlister,https://waitlister.me,software on own domain with visible pricing,dev
+siter,https://siter.io,software on own domain with visible pricing,dev
+compassly,https://compassly.io,software site with sales-led pricing,dev
+irame,https://irame.ai,software site with no public price list,dev
+bongosky,https://bongosky.com,software site with scoped sales pricing,dev
+sprayboss,https://sprayboss-website.vercel.app,software on a free hosting subdomain,dev
+happygarden,https://happy-gardener-blue.vercel.app,software on a free hosting subdomain,dev
+rentalflow,https://rentalflow.netlify.app,software on a free hosting subdomain,dev
+strictdoc,https://strictdoc-project.github.io,software project on a free hosting subdomain,dev
+woodrow,https://woodrow.ai/waitlist,coming soon or waitlist software page,dev
+dulied,https://dulied.com,coming soon or waitlist software page,dev
+upstream,https://www.upstream.do,software site without visible pricing,dev
+cravenscoffee,https://cravenscoffee.com,physical goods coffee store,dev
+quichapacoffee,https://quichapacoffee.com,physical goods coffee store,dev
+mariaraglan,https://mariaraglan.com,physical goods clothing store,dev
+wollenberlin,https://wollenberlin.com,physical goods furniture store,dev
+opscontrol,https://opscontrol.co,software on own domain with visible pricing,heldout
+prefinery,https://prefinery.com,software on own domain with visible pricing,heldout
+obsidianpm,https://obsidianpm.com,software site with sales-led pricing,heldout
+sarportal,https://sarportal.com,software on own domain with visible pricing,heldout
+workbelt,https://contractor-one-stop-shop.pages.dev,software on a free hosting subdomain,heldout
+safitrack,https://safitrack.netlify.app,software on a free hosting subdomain,heldout
+aavishield,https://website.aavishield.com/waitlist,coming soon or waitlist software page,heldout
+trynito,https://trynito.ai/assistant,coming soon or waitlist software page,heldout
+homereserve,https://homereserve.com,physical goods furniture store,heldout
+beanbros,https://beanbros.co,physical goods coffee store,heldout

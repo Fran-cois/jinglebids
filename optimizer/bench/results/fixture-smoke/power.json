@@ -1,0 +1,31 @@
+{
+  "active_duration_s": 2.0,
+  "active_sample_count": 2,
+  "assumptions": [
+    "the first idle_seconds of the capture are the idle baseline",
+    "each powermetrics sample represents the median observed sampling interval",
+    "negative excess power per component is clamped to zero"
+  ],
+  "idle_mean_mw": {
+    "ane_mw": 0.0,
+    "cpu_mw": 100.0,
+    "gpu_mw": 0.0,
+    "total_mw": 100.0
+  },
+  "idle_sample_count": 2,
+  "idle_seconds_input": 1.5,
+  "joules_per_site": 0.015,
+  "net_local_energy_by_component_j": {
+    "ane_j": 0.0,
+    "cpu_j": 0.3,
+    "gpu_j": 0.0
+  },
+  "net_local_energy_j": 0.3,
+  "plist": "/Users/wdore/Projects/Arctic Express Hackathon/project/.worktrees/t3/bench/results/fixture-smoke/fake_power.plist",
+  "remote_model_energy": "unknown",
+  "run_dir": "/Users/wdore/Projects/Arctic Express Hackathon/project/.worktrees/t3/bench/results/fixture-smoke",
+  "sample_count": 4,
+  "sample_interval_s": 1.0,
+  "scope": "local steps only; remote model energy is unknown",
+  "site_reviews_count": 20
+}

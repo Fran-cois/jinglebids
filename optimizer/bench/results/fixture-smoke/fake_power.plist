@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>processor</key>
+		<dict>
+			<key>ane_power</key>
+			<integer>0</integer>
+			<key>cpu_power</key>
+			<integer>100</integer>
+			<key>gpu_power</key>
+			<integer>0</integer>
+		</dict>
+		<key>timestamp</key>
+		<date>2026-12-03T12:00:00Z</date>
+	</dict>
+	<dict>
+		<key>processor</key>
+		<dict>
+			<key>ane_power</key>
+			<integer>0</integer>
+			<key>cpu_power</key>
+			<integer>100</integer>
+			<key>gpu_power</key>
+			<integer>0</integer>
+		</dict>
+		<key>timestamp</key>
+		<date>2026-12-03T12:00:01Z</date>
+	</dict>
+	<dict>
+		<key>processor</key>
+		<dict>
+			<key>ane_power</key>
+			<integer>0</integer>
+			<key>cpu_power</key>
+			<integer>250</integer>
+			<key>gpu_power</key>
+			<integer>0</integer>
+		</dict>
+		<key>timestamp</key>
+		<date>2026-12-03T12:00:02Z</date>
+	</dict>
+	<dict>
+		<key>processor</key>
+		<dict>
+			<key>ane_power</key>
+			<integer>0</integer>
+			<key>cpu_power</key>
+			<integer>250</integer>
+			<key>gpu_power</key>
+			<integer>0</integer>
+		</dict>
+		<key>timestamp</key>
+		<date>2026-12-03T12:00:03Z</date>
+	</dict>
+</array>
+</plist>

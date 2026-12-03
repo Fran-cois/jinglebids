@@ -1,0 +1,101 @@
+[
+  {
+    "site_id": "aavishield",
+    "item": "support_email",
+    "first": "fail",
+    "second": "pass",
+    "first_evidence": "No support or contact email address was found in the fetched pages.",
+    "first_url": "https://website.aavishield.com/waitlist",
+    "second_evidence": "Privacy page: \"Email us\" contact block, \"Usually within two working days\" (address is Cloudflare-obfuscated but shown as an email link)"
+  },
+  {
+    "site_id": "bongosky",
+    "item": "product_live",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "[Skip to content](https://bongosky.com/#main)",
+    "first_url": "https://bongosky.com/",
+    "second_evidence": "Home page only says \"designs, builds, and implements B2B platforms\" and names no product. Contact page: \"This preview does not yet send email until a backend is wired.\" The Products page was not provided."
+  },
+  {
+    "site_id": "dulied",
+    "item": "privacy_policy",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "In development # AI-native Privacy Compliance for teams from One and Up! We\u2019re building one place for you or your team to manage your privacy n",
+    "first_url": "https://dulied.com/",
+    "second_evidence": "No privacy policy page or link appears in the provided pages"
+  },
+  {
+    "site_id": "homereserve",
+    "item": "pricing_visible",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "days! [ Shop Now ](https://homereserve.com/pages/no-risk-trial) ## $1 Swatches Shop swatches from our three curated collections. [ Find Your Color ](https://homereserve.com/coll",
+    "first_url": "https://www.homereserve.com/",
+    "second_evidence": "Only \"$1 Swatches\" appears in the provided pages; no product prices are shown on the home page, so pricing for the actual product is not easy to find."
+  },
+  {
+    "site_id": "safitrack",
+    "item": "own_domain",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "Host safitrack.com is not one of the listed free hosting domains.",
+    "first_url": "https://safitrack.netlify.app",
+    "second_evidence": "Submitted site URL is https://safitrack.netlify.app, a free Netlify subdomain. All internal links and assets also point to safitrack.netlify.app, e.g. \"https://safitrack.netlify.app/pages/features/route-plans-feature\". The pages are labelled safitrack.com and the emails use that domain, but the site as submitted is not served from it."
+  },
+  {
+    "site_id": "siter",
+    "item": "support_email",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "questions about this Privacy Policy, You can contact us: - By email: info@siter.io --- title: Terms and Conditions - Siter.io description: 'The terms for using Siter.io: subscriptions, fair",
+    "first_url": "https://siter.io/",
+    "second_evidence": "No email address appears on the provided pages; only a Help Center link (https://help.siter.io/) and a \"Contact Us\" heading with no content shown"
+  },
+  {
+    "site_id": "trynito",
+    "item": "product_live",
+    "first": "fail",
+    "second": "pass",
+    "first_evidence": "Coming soon # Personal AI for your eyes only. AI that gets you, gets things done, and guards your secrets Nito starts",
+    "first_url": "https://trynito.ai/assistant",
+    "second_evidence": "/assistant says \"Coming soon\", but it also says \"The Nito app is open now\" and the pricing page has a working \"Start free\" signup at app.trynito.ai"
+  },
+  {
+    "site_id": "trynito",
+    "item": "support_email",
+    "first": "fail",
+    "second": "pass",
+    "first_evidence": "No support or contact email address was found in the fetched pages.",
+    "first_url": "https://trynito.ai/assistant",
+    "second_evidence": "Terms: \"notify us at [email protected]\" (address is Cloudflare-obfuscated in the extract, but a contact email is shown on the site)"
+  },
+  {
+    "site_id": "upstream",
+    "item": "privacy_policy",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "Logo for General Data Protection Regulation (GDPR)",
+    "first_url": "https://framerusercontent.com/images/qNlD3fNR8DeG9nXesOS79GYm7CU.webp?width=387&height=386",
+    "second_evidence": "No privacy policy page in the provided pages. The 'privacy' URL is only a GDPR logo image (framerusercontent.com/images/qNlD3fNR8DeG9nXesOS79GYm7CU.webp)."
+  },
+  {
+    "site_id": "wollenberlin",
+    "item": "pricing_visible",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "mentary Shipping Complimentary standard shipping for all orders over $150 within the United States. Hassle-Free Returns Simple and easy returns available within 30 days of delivery.",
+    "first_url": "https://wollenberlin.com/",
+    "second_evidence": "No product prices shown in the pages provided; only \"free standard shipping on orders over $150\" and a \"$7.95 shipping fee\" in the terms"
+  },
+  {
+    "site_id": "woodrow",
+    "item": "terms_of_service",
+    "first": "pass",
+    "second": "fail",
+    "first_evidence": "saction for which the personal information was collected, fulfill the terms of a written warranty or product recall conducted in accordance with federal law, provide a good or service r",
+    "first_url": "https://www.woodrow.ai/waitlist",
+    "second_evidence": "No terms page was provided or linked in the pages given."
+  }
+]

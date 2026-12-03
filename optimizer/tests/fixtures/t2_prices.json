@@ -1,0 +1,39 @@
+{
+  "source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md",
+  "read_at": "2026-12-03",
+  "note": "Base input and output prices in USD per million tokens, standard (non-batch) global routing; Haiku 5.5 row for prompts up to 100,000 tokens. Verda rows: base input and output, cached input listed but not used for cost (upper bound).",
+  "models": {
+    "claude-sonnet-5-5": {
+      "input_per_mtok": 2.0,
+      "output_per_mtok": 10.0,
+      "source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md"
+    },
+    "claude-haiku-5-5": {
+      "input_per_mtok": 0.1,
+      "output_per_mtok": 0.5,
+      "source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md"
+    },
+    "kimi-k3-1-pro": {
+      "provider": "verda",
+      "input_per_mtok": 2.0,
+      "output_per_mtok": 10.0,
+      "cached_input_per_mtok": 0.2,
+      "source_url": "https://verda.com/models/kimi-k3-1-pro",
+      "read_at": "2026-12-03"
+    },
+    "deepseek-4-1-flash-1017": {
+      "provider": "verda",
+      "input_per_mtok": 0.15,
+      "output_per_mtok": 0.6,
+      "cached_input_per_mtok": 0.006,
+      "source_url": "https://verda.com/blog/deepseek-v4-1-flash",
+      "read_at": "2026-12-03"
+    },
+    "glm-5-4": {
+      "provider": "verda",
+      "input_per_mtok": null,
+      "output_per_mtok": null,
+      "note": "no verified price on 2026-12-03: cost is null"
+    }
+  }
+}

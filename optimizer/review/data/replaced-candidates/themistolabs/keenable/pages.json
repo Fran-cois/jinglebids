@@ -1,0 +1,16 @@
+[
+  {
+    "fetched_at": "2026-12-03T12:10:18Z",
+    "role": "home",
+    "sha256": "002af69523be56a0a13f5265fa271043c49faaa717d272221c15b98f6ad2b2e7",
+    "text_file": "texts/00_home.txt",
+    "url": "https://www.themistolabs.com/"
+  },
+  {
+    "fetched_at": "2026-12-03T12:14:43Z",
+    "role": "pricing",
+    "sha256": "f42582dd911c870d69e2324ba42ca19942c9f3faf6be5ed4b47bab898bc9194c",
+    "text_file": "texts/01_pricing.txt",
+    "url": "https://www.themistolabs.com/blog/ai-spend-start-with-usage"
+  }
+]

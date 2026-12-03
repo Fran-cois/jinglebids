@@ -1,0 +1,58 @@
+{
+  "baseline": "A",
+  "break_even": {
+    "basis": "converted break-even is unavailable because savings are unknown or not positive, or no scenario FX rate was supplied",
+    "months_by_volume": {
+      "100": null,
+      "1000": null,
+      "10000": null
+    },
+    "months_by_volume_unconverted_numeric": {
+      "100": 3.6861895250658123,
+      "1000": 0.3686189525065812,
+      "10000": 0.036861895250658125
+    },
+    "sites": null,
+    "sites_unconverted_numeric": 368.6189525065812,
+    "unconverted_numeric_warning": "these numbers compare EUR and USD without conversion and are not financial figures"
+  },
+  "candidate": "F",
+  "currency_note": "Break-even is null unless a scenario USD per EUR rate is supplied. The benchmark does not invent a foreign exchange rate.",
+  "measured": {
+    "baseline_cost_per_site_usd": 0.0274928,
+    "candidate_cost_per_site_usd": 0.000364515,
+    "savings_per_site_usd": 0.027128285000000002
+  },
+  "offer_price": {
+    "price_eur": 10.0,
+    "price_label": "scenario",
+    "usd_per_eur": null,
+    "usd_per_eur_label": "not provided"
+  },
+  "volume_scenarios": [
+    {
+      "baseline_monthly_cost_usd": 2.74928,
+      "candidate_monthly_cost_usd": 0.0364515,
+      "label": "scenario",
+      "monthly_savings_usd": 2.7128285,
+      "stores_per_month": 100,
+      "stores_per_month_label": "scenario"
+    },
+    {
+      "baseline_monthly_cost_usd": 27.492800000000003,
+      "candidate_monthly_cost_usd": 0.364515,
+      "label": "scenario",
+      "monthly_savings_usd": 27.128285,
+      "stores_per_month": 1000,
+      "stores_per_month_label": "scenario"
+    },
+    {
+      "baseline_monthly_cost_usd": 274.928,
+      "candidate_monthly_cost_usd": 3.6451499999999997,
+      "label": "scenario",
+      "monthly_savings_usd": 271.28285,
+      "stores_per_month": 10000,
+      "stores_per_month_label": "scenario"
+    }
+  ]
+}

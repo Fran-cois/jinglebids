@@ -1,0 +1,23 @@
+{
+  "acceptable_product_misses": [],
+  "baseline": "fake_good",
+  "candidate": "fake_cheap",
+  "conditions": [
+    {
+      "explanation": "Candidate item accuracy is 1. Baseline item accuracy is 1, so the allowed floor is 0.98.",
+      "id": "item_accuracy",
+      "passed": true
+    },
+    {
+      "explanation": "The baseline correctly marked 2 acceptable_product failures. The candidate missed 0 of them.",
+      "id": "acceptable_product_recall",
+      "passed": true
+    },
+    {
+      "explanation": "Candidate cost per site is 0.00015 USD. Baseline cost per site is 0.039 USD. The candidate must be lower.",
+      "id": "cost_per_site",
+      "passed": true
+    }
+  ],
+  "eligible": true
+}

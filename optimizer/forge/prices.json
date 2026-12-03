@@ -1,0 +1,43 @@
+{
+  "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "read_at": "2026-12-03",
+  "read_via": "Keenable POST /v1/fetch, raw page text, rows checked by text match",
+  "unit": "USD per million tokens, base input and output",
+  "models": {
+    "claude-sonnet-5-5": {
+      "input": 2.0,
+      "output": 10.0,
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "claude-haiku-5-5": {
+      "input": 0.1,
+      "output": 0.5,
+      "input_over_100k": 0.5,
+      "output_over_100k": 2.5,
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "kimi-k3-1-pro": {
+      "provider": "verda",
+      "input": 2.0,
+      "output": 10.0,
+      "cached_input": 0.2,
+      "source_url": "https://verda.com/models/kimi-k3-1-pro",
+      "read_at": "2026-12-03"
+    },
+    "deepseek-4-1-flash-1017": {
+      "provider": "verda",
+      "input": 0.15,
+      "output": 0.6,
+      "cached_input": 0.006,
+      "source_url": "https://verda.com/blog/deepseek-v4-1-flash",
+      "read_at": "2026-12-03"
+    },
+    "glm-5-4": {
+      "provider": "verda",
+      "input": null,
+      "output": null,
+      "note": "no verified price on 2026-12-03: cost is null"
+    }
+  },
+  "note": "Cached-input prices are listed but cost uses the base input price (upper bound)."
+}
