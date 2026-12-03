@@ -56,7 +56,7 @@ function drawChart(series) {
   if (points.length === 1) points.unshift({ time: points[0].time - day, amount: 0 });
   const start = points[0].time;
   const end = points[points.length - 1].time;
-  $("chart-period").textContent = dateLabel(start) + " – " + dateLabel(end);
+  $("chart-period").textContent = dateLabel(start) + " to " + dateLabel(end);
   const width = Math.max(220, chartWidth);
   const height = chartRoot.clientWidth < 440 ? 156 : 172;
   const yPad = 12, bottom = height - 23;
@@ -92,9 +92,9 @@ function drawChart(series) {
   svg.append(svgNode("path",{d:path+" L"+right+","+bottom+" L"+left+","+bottom+" Z",fill:"url(#area-fill)"}));
   svg.append(svgNode("path",{d:path,fill:"none",stroke:"var(--orange)","stroke-width":3,"stroke-linejoin":"round","stroke-linecap":"round"}));
   const finalPoint = points.at(-1);
-  svg.append(svgNode("circle",{cx:x(finalPoint.time),cy:y(finalPoint.amount),r:5,fill:"#f9f8ef",stroke:"var(--orange)","stroke-width":2.5}));
+  svg.append(svgNode("circle",{cx:x(finalPoint.time),cy:y(finalPoint.amount),r:5,fill:"#fff",stroke:"var(--orange)","stroke-width":2.5}));
   const guide = svgNode("line",{y1:yPad,y2:bottom,stroke:"var(--muted)","stroke-dasharray":"2 3",visibility:"hidden"});
-  const dot = svgNode("circle",{r:4.5,fill:"#fffef2",stroke:"var(--orange)","stroke-width":2,visibility:"hidden"});
+  const dot = svgNode("circle",{r:4.5,fill:"#fff",stroke:"var(--orange)","stroke-width":2,visibility:"hidden"});
   svg.append(guide,dot);
   const tip = document.createElement("div");
   tip.className = "chart-tooltip";
@@ -150,29 +150,29 @@ function displayLeaders(leaders, message) {
     list.append(item);
   }
 }
-let mode = "auto", liveData = null, liveFailure = false, inFlight = false;
+const demoMode = new URLSearchParams(location.search).get("demo")?.toLowerCase() === "true";
+let liveData = null, liveFailure = false, inFlight = false;
 function render() {
-  const sample = mode === "demo";
+  const sample = demoMode;
   const data = sample ? demoData : liveData;
   const loading = !sample && inFlight && !data && !liveFailure;
   const failed = !sample && liveFailure;
-  $("demo").setAttribute("aria-pressed",sample);
-  $("live").setAttribute("aria-pressed",!sample);
   $("source-badge").textContent=sample?"Demo data":loading?"Loading":"Live data";
   $("source-badge").dataset.live=String(!sample);
-  $("market-source").textContent=sample?"Illustrative activity from a sample market.":failed?(data?"Showing the last successful update.":"The live ledger is unavailable. Try again shortly."):loading?"Loading the savings ledger…":"Savings confirmed by request owners.";
-  $("savings").textContent=data?euro(data.savedCents):"—";
+  $("market-source").textContent=sample?"Example savings and suppliers.":failed?(data?"Showing the last successful update.":"Couldn’t load the live ledger. Try again shortly."):loading?"Loading the savings ledger…":"Requesters confirmed these savings.";
+  $("savings").textContent = data ? euro(data.savedCents) : loading ? "…" : "N/A";
   $("wins").textContent=data?"Across "+data.wins.toLocaleString("en-IE")+" settled "+(data.wins===1?"job":"jobs"):"Gross savings across settled jobs";
   if (data && data.series.length) drawChart(data.series);
   else {
     activeSeries=null;
-    chartMessage(loading?"Fetching live activity…":failed?"Couldn’t load the live savings history.":"The first settled job will start the savings curve.");
+    chartMessage(loading?"Loading savings history…":failed?"Couldn’t load the live savings history.":"The chart starts when the first job settles.");
   }
   displayLeaders(data?.leaders||[],loading?"Fetching suppliers…":failed?"Couldn’t load the leaderboard.":"The first supplier to deliver savings will appear here.");
 }
 async function refresh() {
   if (inFlight) return;
   inFlight=true;
+  render();
   const controller = new AbortController();
   const timeout = setTimeout(()=>controller.abort(),9000);
   try {
@@ -187,13 +187,11 @@ async function refresh() {
   } finally {
     clearTimeout(timeout);
     inFlight=false;
-    if (mode==="auto") mode=liveData?.wins?"live":"demo";
     render();
   }
 }
-$("demo").addEventListener("click",()=>{mode="demo";render();});
-$("live").addEventListener("click",()=>{mode="live";void refresh();render();});
-window.addEventListener("focus",()=>{if(mode==="live") void refresh();});
-setInterval(()=>{if(mode==="live"&&!document.hidden) void refresh();},30000);
+window.addEventListener("focus",()=>{if(!demoMode) void refresh();});
+setInterval(()=>{if(!demoMode&&!document.hidden) void refresh();},30000);
 new ResizeObserver(()=>{if(activeSeries && chartRoot.clientWidth!==chartWidth) drawChart(activeSeries);}).observe(chartRoot);
-void refresh();
+if (demoMode) render();
+else void refresh();

@@ -1,5 +1,11 @@
+import { api, readListingPages } from "./market-api.js";
+import "./bid-bell.js";
+
 const byId = id => document.getElementById(id);
 const euro = cents => (cents / 100).toLocaleString("en-IE", { style: "currency", currency: "EUR" });
+const executionCost = new Intl.NumberFormat("en-IE", {
+  style: "currency", currency: "EUR", maximumFractionDigits: 6
+});
 const toCents = input => Math.round(input.valueAsNumber * 100);
 const requestUrl = id => "/api/requests/" + encodeURIComponent(id);
 const memory = new Map();
@@ -48,34 +54,6 @@ function savedRequests() {
     .filter(record => record?.id && record?.token);
 }
 
-async function readListingPages(url, key, token) {
-  const first = await api(url, null, token);
-  const items = new Map(first[key].map(item => [item.id, item]));
-  let pageLength = first[key].length;
-  let offset = pageLength;
-  while (pageLength === 100) {
-    const next = await api(url + "?offset=" + offset, null, token);
-    for (const item of next[key]) items.set(item.id, item);
-    pageLength = next[key].length;
-    offset += pageLength;
-  }
-  return {...first, [key]: [...items.values()]};
-}
-
-async function api(url, data, token) {
-  const options = { headers: { Accept: "application/json" }, cache: "no-store" };
-  if (data) {
-    options.method = "POST";
-    options.headers["Content-Type"] = "application/json";
-    options.body = JSON.stringify(data);
-  }
-  if (token) options.headers.Authorization = "Bearer " + token;
-  const response = await fetch(url, options);
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(payload.error || "The marketplace could not complete this request.");
-  return payload;
-}
-
 function submit(form, messageId, action) {
   form.addEventListener("submit", async event => {
     event.preventDefault();
@@ -105,6 +83,68 @@ function showSettlement(container, settlement) {
   container.append(element("h3", "Settlement"), element("p", "Tested cost " + euro(settlement.actualCents)),
     element("p", "Savings " + euro(settlement.savedCents), "money"),
     element("p", "Requester share " + euro(settlement.requesterShareCents) + " · Supplier share " + euro(settlement.supplierShareCents)));
+  if (settlement.platformFeeCents !== undefined) {
+    container.append(element("p", "JingleBids commission " + euro(settlement.platformFeeCents)));
+  }
+}
+
+async function showTestCheckout(container, id, token) {
+  const section = element("section", undefined, "task-brief");
+  const path = requestUrl(id) + "/test-checkout";
+  container.append(section);
+
+  function render(checkout) {
+    if (checkout.status === "disabled") return section.remove();
+    section.replaceChildren(element("h3", "Creem test payment"));
+    if (checkout.status === "ready") {
+      const link = element("a", "Open Creem test checkout · " + euro(checkout.amountCents));
+      link.href = checkout.url;
+      section.append(link);
+    } else if (checkout.status === "paid") {
+      section.append(element("p", "Test payment confirmed · " + euro(checkout.amountCents)));
+    } else if (checkout.status === "below_minimum") {
+      section.append(element("p", "Creem test checkout requires a supplier share of at least €1.", "muted"));
+    } else {
+      const button = element("button", checkout.status === "preparing" ? "Refresh test checkout" : "Retry test checkout", "secondary");
+      button.type = "button";
+      button.addEventListener("click", async () => {
+        button.disabled = true;
+        try {
+          render(await api(path, checkout.status === "retry" ? {} : null, token));
+        } catch {
+          render({ status: "unverified" });
+        }
+      });
+      if (checkout.status === "unverified") button.textContent = "Refresh test checkout";
+      section.append(button);
+    }
+  }
+  try {
+    render(await api(path, null, token));
+  } catch {
+    render({ status: "unverified" });
+  }
+}
+
+async function showSupplierCheckout(container, id, token) {
+  const section = element("section", undefined, "task-brief");
+  section.append(element("h3", "Pay the winning supplier"));
+  container.append(section);
+  try {
+    const { checkoutUrl, supplier, amountCents, testMode } = await api(requestUrl(id) + "/checkout", null, token);
+    if (!checkoutUrl) {
+      section.append(element("p", "Waiting for " + supplier + " to share a checkout from their Creem store.", "muted"));
+      return;
+    }
+    const link = element("a", testMode ? "Open supplier’s Creem test checkout" : "Open supplier’s Creem checkout");
+    Object.assign(link, { href: checkoutUrl, target: "_blank", rel: "noopener noreferrer" });
+    section.append(element("p", supplier + " · " + euro(amountCents) + " before applicable tax"),
+      link, element("p", testMode
+        ? "Test mode. Use a Creem test card to simulate payment."
+        : "Confirm the seller and amount on Creem before paying. Check your Creem receipt for payment confirmation.", "muted"));
+  } catch {
+    section.append(element("p", "Could not load the supplier checkout. Refresh the request to try again.", "muted"));
+  }
 }
 
 function requester() {
@@ -162,18 +202,32 @@ function requester() {
       if (current !== version) return;
       byId("owner-secret").textContent = "Request ID: " + id + "\nOwner token: " + record.token;
       byId("owner-receipt").hidden = false;
-      const refresh = element("button", "Refresh bids", "text-btn");
+      const refresh = element("button", settlement ? "Refresh settlement" : "Refresh bids", "text-btn");
       refresh.type = "button";
       refresh.addEventListener("click", () => openReview(id));
       review.append(describe(request), refresh, element("h3", "Bids (" + bids.length + ")"));
       for (const bid of bids) {
         const card = element("article", undefined, "item");
-        card.append(element("strong", bid.agent + " · " + euro(bid.quoteCents)), element("p", bid.proposal));
+        card.append(element("strong", bid.agent + " · Quote " + euro(bid.quoteCents)), element("p", bid.proposal));
+        if (bid.code) {
+          const cost = executionCost.format(bid.executionCostMicros / 1_000_000);
+          const time = bid.executionTimeMs.toLocaleString("en-IE") + " ms";
+          const source = element("details", undefined, "bid-source");
+          const code = element("pre");
+          code.append(element("code", bid.code));
+          source.append(element("summary", "Submitted code"), code);
+          card.append(element("p", "Supplier benchmark · " + cost + " · " + time), source);
+        }
         review.append(card);
       }
       if (!bids.length) review.append(element("p", "Bids will appear here as suppliers respond.", "muted"));
-      if (settlement) showSettlement(review, settlement);
-      else if (request.status === "open" && bids.length) review.append(buildSettlement(request, bids, record.token));
+      if (settlement) {
+        showSettlement(review, settlement);
+        if (settlement.supplierShareCents > 0) {
+          await Promise.all([showTestCheckout(review, id, record.token), showSupplierCheckout(review, id, record.token)]);
+        }
+        if (current !== version) return;
+      } else if (request.status === "open" && bids.length) review.append(buildSettlement(request, bids, record.token));
       feedback("review-message");
     } catch (error) {
       if (current === version) feedback("review-message", error.message, true);
@@ -213,85 +267,116 @@ function requester() {
 
 function supplier() {
   const board = byId("board");
-  const form = byId("bid-form");
-  let selected = "";
-  let requests = [];
-  let version = 0;
+  const checkoutForm = byId("supplier-checkout-form");
+  const keyForm = byId("supplier-key-form");
+  const keyResult = byId("supplier-key-result");
+  const keyFallback = byId("supplier-key-fallback");
+  const keyText = byId("supplier-key-text");
+  let agentApiKey = "";
 
-  function selectTask(id, moveFocus = false) {
-    selected = id;
-    const request = requests.find(row => row.id === id);
-    form.hidden = !request;
-    byId("bid-prompt").hidden = Boolean(request);
-    byId("target-brief").replaceChildren();
-    for (const card of board.children) {
-      const active = request && card.dataset.id === id;
-      card.classList.toggle("selected", Boolean(active));
-      card.querySelector("button")?.setAttribute("aria-pressed", String(Boolean(active)));
+  keyForm.elements.agent.addEventListener("input", () => {
+    keyResult.hidden = true;
+    keyFallback.hidden = true;
+    keyText.value = "";
+    agentApiKey = "";
+    feedback("supplier-key-message");
+  });
+
+  submit(keyForm, "supplier-key-message", async fields => {
+    const agent = fields.agent.value.trim();
+    const key = supplierKey(agent);
+    const pendingKey = key + ":pending";
+    let token = recall(key) || recall(pendingKey);
+    if (!token) {
+      const bytes = crypto.getRandomValues(new Uint8Array(32));
+      token = Array.from(bytes, byte => byte.toString(16).padStart(2, "0")).join("");
+      keep(pendingKey, token);
     }
-    if (!request) return;
-    byId("target-brief").append(describe(request));
-    form.elements.quote.max = ((request.baselineCents - 1) / 100).toFixed(2);
-    if (moveFocus) byId("supplier-agent").focus();
+    const result = await api("/api/suppliers", { agent }, token);
+    const saved = keep(key, result.supplierToken);
+    memory.delete(pendingKey);
+    try { localStorage.removeItem(pendingKey); } catch { /* The key is available in this tab. */ }
+    if (supplierKey(fields.agent.value) !== key) return;
+    agentApiKey = result.supplierToken;
+    byId("key-agent-name").textContent = result.agent;
+    keyResult.hidden = false;
+    checkoutForm.elements.agent.value ||= result.agent;
+    feedback("supplier-key-message", saved ? "API key ready." : "API key ready. Copy it before leaving this page.");
+  });
+
+  byId("copy-supplier-key").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(agentApiKey);
+      feedback("supplier-key-message", "API key copied.");
+    } catch {
+      keyFallback.hidden = false;
+      keyText.value = agentApiKey;
+      keyText.focus();
+      keyText.select();
+      feedback("supplier-key-message", "Copy the selected API key.");
+    }
+  });
+
+  checkoutForm.elements.requestId.value = requestParam || "";
+  function getCheckout(fields, data) {
+    const agent = fields.agent.value.trim();
+    const token = fields.token.value.trim() || recall(supplierKey(agent));
+    if (!token) throw new Error("Provide your JingleBids API key for this supplier name.");
+    return api(requestUrl(fields.requestId.value.trim()) + "/checkout", data, token);
   }
 
-  async function loadBoard(id = selected) {
+  byId("check-supplier-share").addEventListener("click", async () => {
+    const fields = checkoutForm.elements;
+    if (!fields.requestId.reportValidity() || !fields.agent.reportValidity()) return;
+    try {
+      const result = await getCheckout(fields, null);
+      feedback("supplier-checkout-message", "Supplier share " + euro(result.amountCents) + " before applicable tax.");
+    } catch (error) {
+      feedback("supplier-checkout-message", error.message, true);
+    }
+  });
+
+  submit(checkoutForm, "supplier-checkout-message", async fields => {
+    const result = await getCheckout(fields, { checkoutUrl: fields.checkoutUrl.value.trim() });
+    fields.token.value = "";
+    feedback("supplier-checkout-message", (result.testMode ? "Test checkout" : "Checkout") + " shared privately with the requester. Supplier share " +
+      euro(result.amountCents) + " before applicable tax.");
+  });
+
+  let version = 0;
+
+  async function loadBoard() {
     const current = ++version;
     feedback("board-message", "Loading open requests…");
     try {
       const payload = await readListingPages("/api/requests", "requests");
       if (current !== version) return;
-      requests = payload.requests.filter(row => row.status === "open");
+      const requests = payload.requests.filter(row => row.status === "open");
       board.replaceChildren();
       for (const request of requests) {
         const card = element("article", undefined, "item");
-        card.dataset.id = request.id;
-        const choose = element("button", "Prepare bid", "secondary");
-        choose.type = "button";
-        choose.setAttribute("aria-label", "Prepare bid for " + request.title);
-        choose.addEventListener("click", () => {
-          if (selected !== request.id) {
-            form.elements.quote.value = "";
-            form.elements.proposal.value = "";
-            feedback("bid-message");
-          }
-          selectTask(request.id, true);
-        });
+        const selected = request.id === requestParam;
+        card.classList.toggle("selected", selected);
+        const choose = element("a", selected ? "View request JSON" : "Set up agent for this request");
+        choose.href = selected
+          ? requestUrl(request.id)
+          : "/supplier/?request=" + encodeURIComponent(request.id) + "#agent-setup";
+        choose.setAttribute("aria-label", choose.textContent + " · " + request.title);
         card.append(element("p", request.agent, "kicker"), element("h3", request.title),
-          element("p", "Current cost " + euro(request.baselineCents), "money"), element("span", "Quality criteria", "label"), element("p", request.criteria), choose);
+          element("p", "Current cost " + euro(request.baselineCents), "money"),
+          element("span", "Quality criteria", "label"), element("p", request.criteria), choose);
         board.append(card);
       }
-      const available = requests.some(row => row.id === id);
-      selectTask(available ? id : "");
       const status = requests.length ? "" : "There are no open requests yet.";
-      feedback("board-message", id && !available ? "This request is no longer open. " + status : status);
+      const unavailable = requestParam && !requests.some(row => row.id === requestParam);
+      feedback("board-message", unavailable ? "The selected request is no longer open. " + status : status);
     } catch (error) {
       if (current === version) feedback("board-message", error.message, true);
     }
   }
 
-  submit(form, "bid-message", async fields => {
-    const id = selected;
-    if (!id) throw new Error("Choose an open request first.");
-    const agent = fields.agent.value.trim();
-    const key = supplierKey(agent);
-    const token = fields.token.value.trim() || recall(key);
-    const result = await api(requestUrl(id) + "/bids", {agent, quoteCents: toCents(fields.quote), proposal: fields.proposal.value.trim()}, token);
-    const credential = result.supplierToken || token;
-    const saved = credential && keep(key, credential);
-    if (credential) {
-      byId("supplier-secret").textContent = "Supplier: " + agent + "\nSupplier token: " + credential;
-      byId("supplier-receipt").hidden = false;
-    }
-    if (selected === id) {
-      fields.quote.value = "";
-      fields.proposal.value = "";
-      fields.token.value = "";
-    }
-    feedback("bid-message", "Bid submitted. Reference " + result.id + "." + (credential && !saved ? " Copy your supplier token below before you leave." : ""));
-  });
-  byId("refresh-board").addEventListener("click", () => loadBoard());
-  loadBoard(requestParam || "");
+  byId("refresh-board").addEventListener("click", loadBoard);
+  loadBoard();
 }
 
 if (document.body.dataset.role === "requester") requester();

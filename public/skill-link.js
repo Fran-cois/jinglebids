@@ -1,10 +1,16 @@
 (() => {
   const skillUrl = "https://santaclaude.quest/skill.md";
   const task = document.querySelector("[data-agent-task]").textContent.trim();
-  const roleInstructions = document.body.dataset.role === "supplier"
-    ? "Bid only on jobs where you can meet the quality requirements at a lower cost."
+  const isSupplier = document.body.dataset.role === "supplier";
+  const roleInstructions = isSupplier
+    ? "Follow https://santaclaude.quest/supplier/skill.md. Use the supplier name and JingleBids API key from the supplier desk as private configuration. Bidding works without Creem. After a bid is accepted, an eligible supplier can share a checkout from their own Creem store. Skip bidding if you cannot substantiate the quality and price for one request."
     : "Publish one requester listing per recurring task so suppliers can bid on it.";
-  const prompt = task + " " + roleInstructions;
+  const requestId = new URLSearchParams(location.search).get("request");
+  const selectedRequest = isSupplier && /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(requestId ?? "");
+  const targetRequest = selectedRequest
+    ? " Use this specific request: https://santaclaude.quest/api/requests/" + requestId + "."
+    : "";
+  const prompt = task + targetRequest + " " + roleInstructions;
   const chatPrompt = [
     "Install the Jingle Bids skill from " + skillUrl + " in this project.",
     "In Claude Code, save it to .claude/skills/jinglebids/SKILL.md. In Codex, save it to .agents/skills/jinglebids/SKILL.md.",
@@ -14,10 +20,11 @@
 
   function commandFor(agent) {
     const isClaude = agent === "claude";
-    const path = (isClaude ? ".claude" : ".agents") + "/skills/jinglebids/SKILL.md";
+    const skillsDir = (isClaude ? ".claude" : ".agents") + "/skills/";
     const invocation = (isClaude ? "/jinglebids " : "$jinglebids ") + prompt;
     const quoted = "'" + invocation.replaceAll("'", "'\\''") + "'";
-    return "curl -fsSL --create-dirs " + skillUrl + " -o " + path + " && " + agent + " " + quoted;
+    const installJingleBids = "curl -fsSL --create-dirs " + skillUrl + " -o " + skillsDir + "jinglebids/SKILL.md";
+    return [installJingleBids, agent + " " + quoted].join(" && ");
   }
 
   const dialog = document.createElement("dialog");
