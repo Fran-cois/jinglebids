@@ -1,0 +1,65 @@
+[
+  {
+    "all_correct_rate": 0.9285714285714286,
+    "cost_per_correct_item_usd": 0.02296292307692308,
+    "cost_per_site_usd": 0.021322714285714285,
+    "errors": 0,
+    "failed_pages_per_site": 0.0,
+    "input_tokens_per_site": 3331.3571428571427,
+    "item_accuracy": 0.9285714285714286,
+    "keenable_calls": 0,
+    "keenable_calls_per_site": 0.0,
+    "latency_p50_s": 17.375,
+    "latency_p95_s": 28.863,
+    "model_calls_per_site": 1.0,
+    "output_tokens_per_site": 1466.0,
+    "per_item_accuracy": {
+      "not_listed_fake": 0.9285714285714286
+    },
+    "rows": 14,
+    "unsure_rate": 0.07142857142857142,
+    "variant": "A"
+  },
+  {
+    "all_correct_rate": 0.7142857142857143,
+    "cost_per_correct_item_usd": 0.000606015,
+    "cost_per_site_usd": 0.00043286785714285715,
+    "errors": 0,
+    "failed_pages_per_site": 0.0,
+    "input_tokens_per_site": 2680.9285714285716,
+    "item_accuracy": 0.7142857142857143,
+    "keenable_calls": 0,
+    "keenable_calls_per_site": 0.0,
+    "latency_p50_s": 0.6091,
+    "latency_p95_s": 1.454955,
+    "model_calls_per_site": 1.0,
+    "output_tokens_per_site": 51.214285714285715,
+    "per_item_accuracy": {
+      "not_listed_fake": 0.7142857142857143
+    },
+    "rows": 14,
+    "unsure_rate": 0.21428571428571427,
+    "variant": "F"
+  },
+  {
+    "all_correct_rate": 0.8571428571428571,
+    "cost_per_correct_item_usd": 0.004171170833333333,
+    "cost_per_site_usd": 0.0035752892857142853,
+    "errors": 0,
+    "failed_pages_per_site": 0.0,
+    "input_tokens_per_site": 3489.714285714286,
+    "item_accuracy": 0.8571428571428571,
+    "keenable_calls": 0,
+    "keenable_calls_per_site": 0.0,
+    "latency_p50_s": 0.87365,
+    "latency_p95_s": 11.71096,
+    "model_calls_per_site": 1.2857142857142858,
+    "output_tokens_per_site": 249.42857142857142,
+    "per_item_accuracy": {
+      "not_listed_fake": 0.8571428571428571
+    },
+    "rows": 14,
+    "unsure_rate": 0.0,
+    "variant": "F_nok"
+  }
+]

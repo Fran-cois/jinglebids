@@ -1,0 +1,11 @@
+{
+  "augmented_sites": 23,
+  "candidate_pages": 56,
+  "finalized_at": "2026-12-03T12:29:55Z",
+  "finished_at": "2026-12-03T12:15:27Z",
+  "heldout_raw_sites": 10,
+  "keenable_pages": 106,
+  "note": "Page counts after replacing two unsuitable candidates and collecting upstream and trynito.",
+  "raw_pages": 103,
+  "sites": 30
+}

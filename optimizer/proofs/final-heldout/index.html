@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proof page final-heldout</title>
+  <link rel="stylesheet" href="proof.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <div>
+        <p class="eyebrow">Store Review Optimizer</p>
+        <h1>Proof page</h1>
+        <p class="lede">One benchmark run, with every number labeled measured, estimated or unknown.</p>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    
+    
+<section class="panel verdict" aria-labelledby="verdict-title">
+  <h2 id="verdict-title">Verdict</h2>
+  <p class="verdict-line">Passes the gate: F is eligible against A, with same accuracy and lower cost per site. <span class="tag measured">measured</span></p>
+</section>
+<section class="panel" aria-labelledby="savings-title">
+  <h2 id="savings-title">Savings split</h2>
+  <p class="note">The split below uses the measured per-site saving in roi.json.</p>
+<div class="savings-grid">
+  <div><span class="label">Baseline cost per site (A)</span><span class="value">$0.0274928</span> <span class="tag measured">measured</span></div>
+  <div><span class="label">Candidate cost per site (F)</span><span class="value">$0.000364515</span> <span class="tag measured">measured</span></div>
+  <div><span class="label">Measured saving per site</span><span class="value">$0.0271283</span> <span class="tag measured">measured</span></div>
+  <div><span class="label">Requester share per site</span><span class="value">$0.0135641</span> <span class="tag measured">measured</span></div>
+  <div><span class="label">Supplier share per site</span><span class="value">$0.0135641</span> <span class="tag measured">measured</span></div>
+  <div><span class="label">Split source</span><span class="value">roi.json</span></div>
+</div>
+<h3>Scenario volumes</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>Stores per month</th><th>Monthly saving</th></tr></thead>
+<tbody><tr><td><span class="value">100</span> <span class="tag estimated">estimated</span></td><td><span class="value">$2.71283</span> <span class="tag estimated">estimated</span></td></tr><tr><td><span class="value">1000</span> <span class="tag estimated">estimated</span></td><td><span class="value">$27.1283</span> <span class="tag estimated">estimated</span></td></tr><tr><td><span class="value">10000</span> <span class="tag estimated">estimated</span></td><td><span class="value">$271.283</span> <span class="tag estimated">estimated</span></td></tr></tbody>
+</table></div>
+</section>
+<section class="panel" aria-labelledby="variants-title">
+  <h2 id="variants-title">Variant results</h2>
+  
+<div class="table-scroll"><table class="variants">
+<thead><tr><th>Variant</th><th>Accuracy</th><th>Unsure rate</th><th>Cost per site</th><th>p95 latency</th><th>Model calls per site</th></tr></thead>
+<tbody><tr><th scope="row">A</th><td><span class="value">92.6%</span> <span class="tag measured">measured</span></td><td><span class="value">0.0%</span> <span class="tag measured">measured</span></td><td><span class="value">$0.0274928</span> <span class="tag measured">measured</span></td><td><span class="value">34.5 s</span> <span class="tag measured">measured</span></td><td><span class="value">1</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">A_raw</th><td><span class="value">77.9%</span> <span class="tag measured">measured</span></td><td><span class="value">11.4%</span> <span class="tag measured">measured</span></td><td><span class="value">$0.0529948</span> <span class="tag measured">measured</span></td><td><span class="value">39.5 s</span> <span class="tag measured">measured</span></td><td><span class="value">1</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">B</th><td><span class="value">60.3%</span> <span class="tag measured">measured</span></td><td><span class="value">32.9%</span> <span class="tag measured">measured</span></td><td><span class="value">$0</span> <span class="tag measured">measured</span></td><td><span class="value">0.0156 s</span> <span class="tag measured">measured</span></td><td><span class="value">0</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">C</th><td><span class="value">67.6%</span> <span class="tag measured">measured</span></td><td><span class="value">22.9%</span> <span class="tag measured">measured</span></td><td><span class="value">$0.00233972</span> <span class="tag measured">measured</span></td><td><span class="value">13 s</span> <span class="tag measured">measured</span></td><td><span class="value">2.7</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">F</th><td><span class="value">92.6%</span> <span class="tag measured">measured</span></td><td><span class="value">0.0%</span> <span class="tag measured">measured</span></td><td><span class="value">$0.000364515</span> <span class="tag measured">measured</span></td><td><span class="value">3.03 s</span> <span class="tag measured">measured</span></td><td><span class="value">1.6</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">F_nok</th><td><span class="value">89.7%</span> <span class="tag measured">measured</span></td><td><span class="value">0.0%</span> <span class="tag measured">measured</span></td><td><span class="value">$0</span> <span class="tag measured">measured</span></td><td><span class="value">0.0178 s</span> <span class="tag measured">measured</span></td><td><span class="value">0</span> <span class="tag measured">measured</span></td></tr></tbody>
+</table></div>
+</section>
+<section class="panel" aria-labelledby="rejected-title">
+  <h2 id="rejected-title">Rejected candidate</h2>
+  
+<article class="rejection">
+  <h3>C against A</h3>
+  <ul><li>Accuracy was below the allowed floor.</li><li>It missed a prohibited product that the baseline caught.</li></ul>
+  <ul class="evidence-list"><li><strong>item_accuracy:</strong> Candidate item accuracy is 0.676471. Baseline item accuracy is 0.926471, so the allowed floor is 0.906471. <span class="tag measured">measured</span></li><li><strong>acceptable_product_recall:</strong> The baseline correctly marked 2 unique acceptable_product failing sites. The candidate missed 1 of them. <span class="tag measured">measured</span></li></ul>
+  <p><span class="tag measured">measured</span></p>
+</article>
+<article class="rejection">
+  <h3>F_nok against A</h3>
+  <ul><li>Accuracy was below the allowed floor.</li><li>It missed a prohibited product that the baseline caught.</li></ul>
+  <ul class="evidence-list"><li><strong>item_accuracy:</strong> Candidate item accuracy is 0.897059. Baseline item accuracy is 0.926471, so the allowed floor is 0.906471. <span class="tag measured">measured</span></li><li><strong>acceptable_product_recall:</strong> The baseline correctly marked 2 unique acceptable_product failing sites. The candidate missed 1 of them. <span class="tag measured">measured</span></li></ul>
+  <p><span class="tag measured">measured</span></p>
+</article>
+</section>
+<section class="panel" aria-labelledby="keenable-title">
+  <h2 id="keenable-title">Without Keenable / with Keenable</h2>
+  
+<h3>A against A_raw</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>Measure</th><th>Without Keenable (A_raw)</th><th>With Keenable (A)</th><th>Difference, with minus without</th></tr></thead>
+<tbody><tr><th scope="row">Accuracy</th><td><span class="value">77.9%</span> <span class="tag measured">measured</span></td><td><span class="value">92.6%</span> <span class="tag measured">measured</span></td><td><span class="value">14.7%</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">Cost per site</th><td><span class="value">$0.0529948</span> <span class="tag measured">measured</span></td><td><span class="value">$0.0274928</span> <span class="tag measured">measured</span></td><td><span class="value">$-0.025502</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">p95 latency</th><td><span class="value">39.5 s</span> <span class="tag measured">measured</span></td><td><span class="value">34.5 s</span> <span class="tag measured">measured</span></td><td><span class="value">-4.98 s</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">Failed pages per site</th><td><span class="value">0.1</span> <span class="tag measured">measured</span></td><td><span class="value">0.1</span> <span class="tag measured">measured</span></td><td><span class="value">0</span> <span class="tag measured">measured</span></td></tr></tbody>
+</table></div>
+<h3>F_nok against F</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>Measure</th><th>Without Keenable (F_nok)</th><th>With Keenable (F)</th><th>Difference, with minus without</th></tr></thead>
+<tbody><tr><th scope="row">Accuracy</th><td><span class="value">89.7%</span> <span class="tag measured">measured</span></td><td><span class="value">92.6%</span> <span class="tag measured">measured</span></td><td><span class="value">2.9%</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">Cost per site</th><td><span class="value">$0</span> <span class="tag measured">measured</span></td><td><span class="value">$0.000364515</span> <span class="tag measured">measured</span></td><td><span class="value">$0.000364515</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">p95 latency</th><td><span class="value">0.0178 s</span> <span class="tag measured">measured</span></td><td><span class="value">3.03 s</span> <span class="tag measured">measured</span></td><td><span class="value">3.01 s</span> <span class="tag measured">measured</span></td></tr><tr><th scope="row">Failed pages per site</th><td><span class="value">0.1</span> <span class="tag measured">measured</span></td><td><span class="value">0.1</span> <span class="tag measured">measured</span></td><td><span class="value">0</span> <span class="tag measured">measured</span></td></tr></tbody>
+</table></div>
+</section>
+<section class="panel" aria-labelledby="partners-title">
+  <h2 id="partners-title">Partner strip</h2>
+  <h3>Keenable</h3>
+  <div class="partner-grid"><div><span class="label">Keenable total calls</span><span class="value">0</span> <span class="tag measured">measured</span></div><div><span class="label">Keenable fetch calls</span><span class="value">0</span> <span class="tag measured">measured</span></div><div><span class="label">Keenable search calls</span><span class="value">0</span> <span class="tag measured">measured</span></div><div><span class="label">Keenable monitor calls</span><span class="value">0</span> <span class="tag measured">measured</span></div></div><p>Keenable calls made before this run (not counted above):</p><ul><li>Reading the 30 test sites (site snapshots): 10 fetch requests, 111 pages <span class="tag measured">measured</span> <small>(review/data/keenable_calls.jsonl)</small></li><li>Forge designing F (Creem rules and training sites): 10 fetch requests <span class="tag measured">measured</span> <small>(forge/out/forge-on-1/report.json)</small></li></ul>
+  <h3>Creem</h3>
+  <div class="partner-grid"><div><span class="label">State</span><span class="value">pending</span></div><div><span class="label">Checkout ID</span><span class="value">ch_59t39C98L9gr80BpEXPyNd</span></div><div><span class="label">Created</span><span class="value">unknown</span></div><div><span class="label">Updated</span><span class="value">unknown</span></div><div><span class="label">Paid</span><span class="value">unknown</span></div></div>
+</section>
+<section class="panel" aria-labelledby="reproduce-title">
+  <h2 id="reproduce-title">Reproduce</h2>
+  <div class="partner-grid"><div><span class="label">Run ID</span><span class="value">final-heldout</span></div><div><span class="label">Data manifest hash</span><span class="value hash">6ff92a2b76f00d14ea1bcbb4bb7bc0dba184882e13ff7a897320f3cd2dd8bc43</span></div></div><pre><code>python3 -m bench.run run --variants A,A_raw,B,C,F=forge/out/forge-on-1/spec.json,F_nok=forge/out/forge-off-1/spec.json --split heldout --reps 1 --run-id final-heldout --workers 10</code></pre>
+</section>
+  </main>
+</body>
+</html>

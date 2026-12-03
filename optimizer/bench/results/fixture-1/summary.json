@@ -1,0 +1,56 @@
+[
+  {
+    "all_correct_rate": 1.0,
+    "cost_per_correct_item_usd": 0.007285714285714286,
+    "cost_per_site_usd": 0.051000000000000004,
+    "errors": 0,
+    "failed_pages_per_site": 0.0,
+    "input_tokens_per_site": 15000.0,
+    "item_accuracy": 1.0,
+    "keenable_calls": 30,
+    "keenable_calls_per_site": 3.0,
+    "latency_p50_s": 1.2,
+    "latency_p95_s": 1.2,
+    "model_calls_per_site": 1.0,
+    "output_tokens_per_site": 900.0,
+    "per_item_accuracy": {
+      "acceptable_product": 1.0,
+      "own_domain": 1.0,
+      "pricing_visible": 1.0,
+      "privacy_policy": 1.0,
+      "product_live": 1.0,
+      "support_email": 1.0,
+      "terms_of_service": 1.0
+    },
+    "rows": 10,
+    "unsure_rate": 0.0,
+    "variant": "fake_good"
+  },
+  {
+    "all_correct_rate": 1.0,
+    "cost_per_correct_item_usd": 0.0017357142857142857,
+    "cost_per_site_usd": 0.01215,
+    "errors": 0,
+    "failed_pages_per_site": 0.0,
+    "input_tokens_per_site": 900.0,
+    "item_accuracy": 1.0,
+    "keenable_calls": 30,
+    "keenable_calls_per_site": 3.0,
+    "latency_p50_s": 0.25,
+    "latency_p95_s": 0.25,
+    "model_calls_per_site": 2.0,
+    "output_tokens_per_site": 120.0,
+    "per_item_accuracy": {
+      "acceptable_product": 1.0,
+      "own_domain": 1.0,
+      "pricing_visible": 1.0,
+      "privacy_policy": 1.0,
+      "product_live": 1.0,
+      "support_email": 1.0,
+      "terms_of_service": 1.0
+    },
+    "rows": 10,
+    "unsure_rate": 0.0,
+    "variant": "fake_cheap"
+  }
+]

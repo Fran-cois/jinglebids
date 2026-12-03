@@ -1,0 +1,69 @@
+{
+  "baseline": "fake_good",
+  "break_even": {
+    "basis": "price converted with the supplied scenario USD per EUR rate",
+    "months_by_volume": {
+      "1000": 2.831402831402832,
+      "10000": 0.2831402831402832
+    },
+    "months_by_volume_unconverted_numeric": {
+      "1000": 2.5740025740025745,
+      "10000": 0.25740025740025746
+    },
+    "sites": 2831.402831402832,
+    "sites_unconverted_numeric": 2574.0025740025744
+  },
+  "candidate": "fake_cheap",
+  "currency_note": "Break-even is null unless a scenario USD per EUR rate is supplied. The benchmark does not invent a foreign exchange rate.",
+  "measured": {
+    "baseline_cost_per_site_usd": 0.03899999999999999,
+    "candidate_cost_per_site_usd": 0.00015,
+    "savings_per_site_usd": 0.038849999999999996
+  },
+  "monitoring_scenario": {
+    "approved_stores": 10000,
+    "approved_stores_label": "scenario",
+    "daily_change_rate": 0.02,
+    "daily_change_rate_label": "scenario fraction, for example 0.02 means 2 percent",
+    "days_per_month": 30,
+    "days_per_month_label": "scenario",
+    "full_rereview": {
+      "monthly_cost_usd": 11699.999999999998,
+      "reviews_per_month": 300000,
+      "variant": "fake_good"
+    },
+    "label": "scenario",
+    "monitor_triggered_rereview": {
+      "keenable_monitor_cost_note": "monitor requests are counted but not priced in this benchmark",
+      "keenable_monitor_cost_usd": null,
+      "monthly_cost_usd": 0.8999999999999999,
+      "reviews_per_month": 6000.0,
+      "variant": "fake_cheap"
+    },
+    "monthly_savings_usd": 11699.099999999999
+  },
+  "offer_price": {
+    "price_eur": 100.0,
+    "price_label": "scenario",
+    "usd_per_eur": 1.1,
+    "usd_per_eur_label": "scenario input"
+  },
+  "volume_scenarios": [
+    {
+      "baseline_monthly_cost_usd": 38.99999999999999,
+      "candidate_monthly_cost_usd": 0.15,
+      "label": "scenario",
+      "monthly_savings_usd": 38.849999999999994,
+      "stores_per_month": 1000,
+      "stores_per_month_label": "scenario"
+    },
+    {
+      "baseline_monthly_cost_usd": 389.99999999999994,
+      "candidate_monthly_cost_usd": 1.4999999999999998,
+      "label": "scenario",
+      "monthly_savings_usd": 388.49999999999994,
+      "stores_per_month": 10000,
+      "stores_per_month_label": "scenario"
+    }
+  ]
+}

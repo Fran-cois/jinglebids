@@ -1,0 +1,167 @@
+{
+  "candidates": 84,
+  "candidates_fake": 57,
+  "candidates_legit": 27,
+  "fetched_ok": 57,
+  "fetched_ok_fake": 31,
+  "fetched_ok_legit": 26,
+  "dropped": 27,
+  "dropped_fake": 26,
+  "dropped_legit": 1,
+  "dropped_list": [
+    {
+      "domain": "ginussland.com",
+      "label": "fail",
+      "reason": "only 472 characters"
+    },
+    {
+      "domain": "qpgkzptk.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "gdjgmdms.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "remfpiho.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "sonnwerkshop.de",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "jfwfcrwc.shop",
+      "label": "fail",
+      "reason": "target_blocked The target server denied access to this URL"
+    },
+    {
+      "domain": "gmpdgagv.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "sneakers-center.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "onshoes-de.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "schuhkomfort.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "alpentrailschuhe.myshoplaza.com",
+      "label": "fail",
+      "reason": "target_http_error The target page returned an error (418)"
+    },
+    {
+      "domain": "camper--schuhe.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "sandalwelt.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "styylde.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "bestmodel-shop.com",
+      "label": "fail",
+      "reason": "target_blocked The target server denied access to this URL"
+    },
+    {
+      "domain": "intersport-at.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "mobel-wahls.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "elektrohandel-schmidt.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "heimwerkzeugesde.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "onlinetoolsale.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "home-moebel.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "werkelio.de",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "bauwerkhaus.com",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "magnetwerk.com",
+      "label": "fail",
+      "reason": "target_blocked The target server denied access to this URL"
+    },
+    {
+      "domain": "heimkauf.myshopify.com",
+      "label": "fail",
+      "reason": "target_http_error The target page returned an error (423)"
+    },
+    {
+      "domain": "axdi.shop",
+      "label": "fail",
+      "reason": "target_unreachable The target page could not be reached by the fetcher (upstream"
+    },
+    {
+      "domain": "fanshop.rosenbauer.com",
+      "label": "pass",
+      "reason": "target_wrong_page The fetch returned a different page, not the requested one"
+    }
+  ],
+  "chosen": 40,
+  "dev": 26,
+  "heldout": 14,
+  "min_chars": 500,
+  "seed": 42,
+  "keenable_fetch_requests": 6,
+  "keenable_calls": [
+    {
+      "kind": "fetch",
+      "urls": 84,
+      "requests": 5
+    },
+    {
+      "kind": "fetch",
+      "urls": 8,
+      "requests": 1
+    }
+  ],
+  "built_at": "2026-12-03T13:47:28Z"
+}

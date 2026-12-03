@@ -1,0 +1,33 @@
+{
+  "cost_notes": [
+    "claude-haiku-5-5 is costed at the official up to 100000 prompt token tier",
+    "Keenable fetch and search are costed at the configured official list price; monitors are not priced"
+  ],
+  "data_manifest_sha256": null,
+  "ended_at": "2026-12-03T12:35:48.941696Z",
+  "fake": true,
+  "git_commit": "a944680f44e152122ca44b124a230a7d85a4919b",
+  "limit": null,
+  "models": {
+    "big": "claude-sonnet-5-5",
+    "light": "claude-haiku-5-5"
+  },
+  "prices_file": "/Users/wdore/Projects/Arctic Express Hackathon/project/.worktrees/t3/bench/config/prices.json",
+  "prices_file_sha256": "d4946359a5df0b6f1bd0c0f64723b0ab2c6b0425c96fb851d4fe3dee3ca29b41",
+  "reps": 2,
+  "row_count": 20,
+  "run_id": "fixture-1",
+  "split": "all",
+  "started_at": "2026-12-03T12:35:48.939512Z",
+  "variants": [
+    {
+      "name": "fake_good",
+      "spec_path": null
+    },
+    {
+      "name": "fake_cheap",
+      "spec_path": null
+    }
+  ],
+  "workers": 1
+}

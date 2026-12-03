@@ -1,0 +1,46 @@
+{
+  "cost_notes": [
+    "claude-haiku-5-5 is costed at the official up to 100000 prompt token tier",
+    "Keenable fetch and search are costed at the configured official list price; monitors are not priced"
+  ],
+  "data_manifest_sha256": "6ff92a2b76f00d14ea1bcbb4bb7bc0dba184882e13ff7a897320f3cd2dd8bc43",
+  "ended_at": "2026-12-03T13:07:33.999951Z",
+  "fake": false,
+  "git_commit": "ecf531cb555b41c39b4e00b711a7ca02e04bb43c",
+  "labels_meta": {
+    "agreed_items": 199,
+    "built_at": "2026-12-03T12:58:00Z",
+    "excluded_items": 5,
+    "human": "Wilfred (team)",
+    "human_settled_at": "2026-12-03T13:10:29Z",
+    "human_settled_items": 6,
+    "method": "Two independent labelers (rules plus Devin reading; Claude claude-sonnet-5-5) agreed on 199 of 210 items. A human settled the 11 disagreements: 6 decided, 5 excluded as ambiguous. Excluded items are not scored.",
+    "scored_items": 205,
+    "total_items": 210
+  },
+  "limit": null,
+  "models": {
+    "big": "verda:kimi-k3-1-pro",
+    "forge_agent": "default",
+    "light": "verda:deepseek-4-1-flash-1017"
+  },
+  "prices_file": "/Users/wdore/Projects/Arctic Express Hackathon/project/bench/config/prices.json",
+  "prices_file_sha256": "d4f6ab991a501df5ca7636f515f6debce414728f0f22224445242a8035a7c121",
+  "regraded_at": "2026-12-03T13:10:44.385403Z",
+  "reps": 1,
+  "row_count": 60,
+  "run_id": "real-forge-1",
+  "split": "all",
+  "started_at": "2026-12-03T13:07:24.531061Z",
+  "variants": [
+    {
+      "name": "F",
+      "spec_path": "forge/out/forge-on-1/spec.json"
+    },
+    {
+      "name": "F_nok",
+      "spec_path": "forge/out/forge-off-1/spec.json"
+    }
+  ],
+  "workers": 10
+}

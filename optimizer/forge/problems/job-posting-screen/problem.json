@@ -1,0 +1,18 @@
+{
+  "id": "job-posting-screen",
+  "status": "spec only: not run, no postings collected",
+  "description": "Screen job postings against one candidate's criteria before the candidate reads them. Answer 4 items per posting.",
+  "input": "One job posting per case: its URL and a snapshot of the posting page as Markdown. The candidate's criteria are fixed in the item questions.",
+  "items": [
+    {"id": "remote_allowed", "question": "Does the posting allow fully remote work? Hybrid or on-site only is fail."},
+    {"id": "salary_shown", "question": "Does the posting show a salary or a salary range with a currency?"},
+    {"id": "required_language", "question": "Can the job be done in English, without another language listed as required?"},
+    {"id": "seniority_match", "question": "Is the role at senior level or above (senior, staff, lead, principal)? Junior, mid-level and internships are fail."}
+  ],
+  "verdicts": ["pass", "fail", "unsure"],
+  "label_verdicts": ["pass", "fail"],
+  "scoring": "An unsure answer counts as not correct. Labels must be human-confirmed.",
+  "constraints": {"min_item_accuracy": 0.9, "max_cost_per_case_usd": 0.01, "max_latency_s": 20},
+  "dev_case_source": "none yet: postings must be collected and labeled by humans before a run",
+  "dev_case_ids": []
+}

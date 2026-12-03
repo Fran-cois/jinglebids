@@ -1,0 +1,51 @@
+@startuml
+title Store Review Optimizer components
+
+skinparam componentStyle rectangle
+left to right direction
+
+package "Inputs" {
+  [Public store sites] as Sites
+  [Human labelers] as Humans
+}
+
+package "Optimizer" {
+  [Frozen snapshots] as Snapshots
+  [Confirmed labels] as Labels
+  [Review variants] as Variants
+  [Forge agent] as Forge
+  [RuleSpec] as Spec
+  [Benchmark] as Bench
+  [Quality gate] as Gate
+  [Marketplace client] as Market
+  [Local power capture] as Power
+}
+
+package "Sponsors and marketplace" {
+  [Keenable] as Keen
+  [Anthropic] as Anthropic
+  [Verda] as Verda
+  [Creem TEST] as Creem
+  [Jingle Bids] as Jingle
+}
+
+Sites --> Keen
+Keen --> Snapshots
+Humans --> Labels
+Snapshots --> Variants
+Labels --> Bench
+Variants --> Bench
+Forge --> Spec
+Spec --> Bench
+Keen --> Forge
+Bench --> Gate
+Gate --> Market
+Market --> Jingle
+Market --> Creem
+Variants --> Anthropic
+Variants --> Verda
+Forge --> Anthropic
+Forge --> Verda
+Bench --> Power
+
+@enduml

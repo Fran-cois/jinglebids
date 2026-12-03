@@ -1,0 +1,47 @@
+{
+  "fixture": true,
+  "run_id": "FIXTURE-placeholder-not-a-run",
+  "note": "Placeholder values in a deliberate 0.1-step pattern. Not measured. Replace with video/data/results.json built from bench/results/<run_id>/.",
+  "variants": [
+    {"variant": "A", "label": "A: big model reads everything", "item_accuracy": 0.9, "cost_per_site_usd": 0.4, "p95_latency_s": 40.0, "model_calls_per_site": 4.0},
+    {"variant": "A_raw", "label": "A_raw: same, raw HTML", "item_accuracy": 0.8, "cost_per_site_usd": 0.5, "p95_latency_s": 50.0, "model_calls_per_site": 5.0},
+    {"variant": "B", "label": "B: rules only", "item_accuracy": 0.6, "cost_per_site_usd": 0.0, "p95_latency_s": 1.0, "model_calls_per_site": 0.0},
+    {"variant": "C", "label": "C: rules, light, big", "item_accuracy": 0.9, "cost_per_site_usd": 0.1, "p95_latency_s": 10.0, "model_calls_per_site": 1.0},
+    {"variant": "F", "label": "F: Forge with Keenable", "item_accuracy": 0.8, "cost_per_site_usd": 0.1, "p95_latency_s": 10.0, "model_calls_per_site": 1.0},
+    {"variant": "F_nok", "label": "F_nok: Forge without Keenable", "item_accuracy": 0.6, "cost_per_site_usd": 0.2, "p95_latency_s": 20.0, "model_calls_per_site": 2.0}
+  ],
+  "gate": {
+    "baseline": "A",
+    "candidate": "C",
+    "eligible": true,
+    "reasons": ["FIXTURE: accuracy within 2 points of A", "FIXTURE: no prohibited product missed", "FIXTURE: cheaper than A"]
+  },
+  "rejected": {
+    "variant": "F_nok",
+    "reason": "FIXTURE: accuracy more than 2 points below A"
+  },
+  "keenable": {
+    "with": {"variant": "A", "label": "With Keenable (clean Markdown)", "item_accuracy": 0.9, "cost_per_site_usd": 0.4, "input_tokens_per_site": 10000, "fetch_failures": 1},
+    "without": {"variant": "A_raw", "label": "Without Keenable (raw HTML)", "item_accuracy": 0.8, "cost_per_site_usd": 0.5, "input_tokens_per_site": 50000, "fetch_failures": 5}
+  },
+  "savings": {
+    "period": "per 1,000 sites (scenario)",
+    "baseline_eur": 400.0,
+    "actual_eur": 100.0,
+    "requester_share_eur": 150.0,
+    "supplier_share_eur": 150.0
+  },
+  "forge": {
+    "with_keenable": {"variant": "F", "item_accuracy": 0.8, "cost_per_site_usd": 0.1},
+    "without_keenable": {"variant": "F_nok", "item_accuracy": 0.6, "cost_per_site_usd": 0.2}
+  },
+  "ladder": [
+    {"item": "own_domain", "stops_at": "rules", "cost_usd": 0.0},
+    {"item": "privacy_policy", "stops_at": "rules", "cost_usd": 0.0},
+    {"item": "terms_of_service", "stops_at": "rules", "cost_usd": 0.0},
+    {"item": "support_email", "stops_at": "rules", "cost_usd": 0.0},
+    {"item": "pricing_visible", "stops_at": "rules", "cost_usd": 0.0},
+    {"item": "product_live", "stops_at": "light", "cost_usd": 0.01},
+    {"item": "acceptable_product", "stops_at": "big", "cost_usd": 0.09}
+  ]
+}

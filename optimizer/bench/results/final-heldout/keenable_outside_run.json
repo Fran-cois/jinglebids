@@ -1,0 +1,13 @@
+[
+  {
+    "stage": "Reading the 30 test sites (site snapshots)",
+    "fetch": 10,
+    "pages": 111,
+    "source": "review/data/keenable_calls.jsonl"
+  },
+  {
+    "stage": "Forge designing F (Creem rules and training sites)",
+    "fetch": 10,
+    "source": "forge/out/forge-on-1/report.json"
+  }
+]

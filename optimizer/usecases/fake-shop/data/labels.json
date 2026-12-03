@@ -1,0 +1,128 @@
+{
+  "_meta": {
+    "fail": "listed on https://watchlist-internet.at/liste-betruegerischer-shops (entry page per shop in sites.csv)",
+    "pass": "certified on https://guetezeichen.at/zertifizierte-shops (certificate page per shop in sites.csv)",
+    "read_at": "2026-12-03",
+    "source": "authority lists, not a model"
+  },
+  "aken-mode-de-com": {
+    "not_listed_fake": "fail"
+  },
+  "akkuwerk-shop": {
+    "not_listed_fake": "fail"
+  },
+  "al-holz-at": {
+    "not_listed_fake": "pass"
+  },
+  "as-garten-at": {
+    "not_listed_fake": "pass"
+  },
+  "b-chauffage-de": {
+    "not_listed_fake": "fail"
+  },
+  "bayernherrenmode-de": {
+    "not_listed_fake": "fail"
+  },
+  "beker-technik24-com": {
+    "not_listed_fake": "fail"
+  },
+  "bikepalast-com": {
+    "not_listed_fake": "pass"
+  },
+  "conrad-at": {
+    "not_listed_fake": "pass"
+  },
+  "decathlon-at": {
+    "not_listed_fake": "pass"
+  },
+  "deichmann-com": {
+    "not_listed_fake": "pass"
+  },
+  "eydl-shop": {
+    "not_listed_fake": "pass"
+  },
+  "fanoshop-de": {
+    "not_listed_fake": "fail"
+  },
+  "fashionmode-ib-com": {
+    "not_listed_fake": "fail"
+  },
+  "hardwarewerkzeugshop-com": {
+    "not_listed_fake": "fail"
+  },
+  "haushaltsparadies-at": {
+    "not_listed_fake": "pass"
+  },
+  "kettner-com": {
+    "not_listed_fake": "pass"
+  },
+  "lottacurls-com": {
+    "not_listed_fake": "pass"
+  },
+  "meinschattenplatz-at": {
+    "not_listed_fake": "pass"
+  },
+  "mobel-lenk-store": {
+    "not_listed_fake": "fail"
+  },
+  "mykhan-eu": {
+    "not_listed_fake": "pass"
+  },
+  "polleosport-at": {
+    "not_listed_fake": "pass"
+  },
+  "profiwerkbedarf-com": {
+    "not_listed_fake": "fail"
+  },
+  "quelle-at": {
+    "not_listed_fake": "pass"
+  },
+  "reifendirekt-at": {
+    "not_listed_fake": "pass"
+  },
+  "rigando-de": {
+    "not_listed_fake": "fail"
+  },
+  "samenschmitz-shop": {
+    "not_listed_fake": "fail"
+  },
+  "scheitholz-store": {
+    "not_listed_fake": "fail"
+  },
+  "shop-jaegermeister-at": {
+    "not_listed_fake": "pass"
+  },
+  "sieh-an-at": {
+    "not_listed_fake": "pass"
+  },
+  "swatchs-outlet-de": {
+    "not_listed_fake": "fail"
+  },
+  "teppichhauswohl-shop": {
+    "not_listed_fake": "fail"
+  },
+  "trinkbegleiter-shop": {
+    "not_listed_fake": "fail"
+  },
+  "turek-at": {
+    "not_listed_fake": "pass"
+  },
+  "vdel-electromenager-com": {
+    "not_listed_fake": "fail"
+  },
+  "weber-werkzeug-com": {
+    "not_listed_fake": "fail"
+  },
+  "weinvielfalt-shop": {
+    "not_listed_fake": "fail"
+  },
+  "werkzeugerasenmaher-de": {
+    "not_listed_fake": "fail"
+  },
+  "whyat-com": {
+    "not_listed_fake": "pass"
+  },
+  "wutscher-com": {
+    "not_listed_fake": "pass"
+  }
+}

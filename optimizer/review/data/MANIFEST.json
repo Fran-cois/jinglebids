@@ -1,0 +1,1570 @@
+{
+  "created_at": "2026-12-03T13:10:44Z",
+  "files": {
+    "labels.json": {
+      "exists": true,
+      "sha256": "0f3b367d778268bade03fede26318fcf57952d1039a1bb572bcffe5db8f85d32"
+    },
+    "sites.csv": {
+      "exists": true,
+      "sha256": "eb5bc850519cbde3ffc75e716406876e0e890ef17ec5b1d7652844aa18c27020"
+    },
+    "snapshots/aavishield/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/aavishield/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/aavishield/keenable/pages.json": {
+      "exists": true,
+      "sha256": "29e7edbc25480b239e3798b58d8266512a0afe59f6c56c4f4ed2e6ffecfd1d51"
+    },
+    "snapshots/aavishield/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "5d811e0f614b21305cd8c315054827f0515cbc82cfc78e810a8ac44f4d460886"
+    },
+    "snapshots/aavishield/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "504153d2352bfe7412e1e05ca57c93943e3b6a738e0e0422aa3217d900fc6bd6"
+    },
+    "snapshots/aavishield/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/aavishield/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/aavishield/raw/pages.json": {
+      "exists": true,
+      "sha256": "ca4b38fadb1e2c7aa8ea0f3ed4f7acbfda0ce0450b5eb84e4e4cee01fcf808fe"
+    },
+    "snapshots/aavishield/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "3d818c212f4f02225b8273f5f7c9e59ce94977fe2ec9345634b75895355d5a56"
+    },
+    "snapshots/aavishield/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "75a59529e770aa3d8a9b045d3c8e605acf96c3d34d2bdb6b8e567dfa13ffd4b4"
+    },
+    "snapshots/ablespan/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/ablespan/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/ablespan/keenable/pages.json": {
+      "exists": true,
+      "sha256": "af628615b34a9ab47050733d591f83bfbce924c290eec2520991a49ae96895c9"
+    },
+    "snapshots/ablespan/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "4d82867df4c15e17d1733855c37fad9f04dcf4d76d2ca40aa688adb04c21d684"
+    },
+    "snapshots/ablespan/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "9f89d1591702d8aa7319fabb9e3d5f952c8519d50d380bb542ce0aeca7fe68e8"
+    },
+    "snapshots/ablespan/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "17edc5b0fa3bc22e808f0d8e5321191ebd233626832977cd56be09d4d787c2b7"
+    },
+    "snapshots/ablespan/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/ablespan/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/ablespan/raw/pages.json": {
+      "exists": true,
+      "sha256": "b93a3c380b46bb8da2f7153fe049f1309a108f8194c2786da2901acf74306b5a"
+    },
+    "snapshots/ablespan/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "782d08842672e32dfc860daad753ca08428771d78867a8f381ae94cc63271b8d"
+    },
+    "snapshots/ablespan/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "66fb0db8d7dd3b252db00387957a676604834924dde35f006e2d6a0c6750a513"
+    },
+    "snapshots/ablespan/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "90c1e2a9dec0c463f337cbbb364ba8471224193f2fb4f1ac8ffe6a7d08ee29c5"
+    },
+    "snapshots/beanbros/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/beanbros/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/beanbros/keenable/pages.json": {
+      "exists": true,
+      "sha256": "696e727421b4496202249525cc0c48577b65a92a351581d35d004cbbc446e2ae"
+    },
+    "snapshots/beanbros/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "9ea0590d61f7ce43631fa9b8a10a095fe61e208a5420935d270e224f5403aeb5"
+    },
+    "snapshots/beanbros/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "a6970ec0602cd4292c75b0657e768966ceb9484ae449a594cc75401fd452fe04"
+    },
+    "snapshots/beanbros/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "879fa4d8b86e1f8d73c7c335f9f84f0f1a3fd9a704f0eb15c885619846cb9aad"
+    },
+    "snapshots/beanbros/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "49f87f0b6089154e861f8b5786fd84f48d2c99dbb7711fcf940b4afabc46b80d"
+    },
+    "snapshots/beanbros/keenable/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "7a02458df624e3ad3d6981b6c9c59819cef9b28a71cc79aa7f502dea61ac94c2"
+    },
+    "snapshots/beanbros/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/beanbros/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/beanbros/raw/pages.json": {
+      "exists": true,
+      "sha256": "08c32cb3d81b9164d37d90458a0e9ccd51ad3dd2b61632a4953c7ad37a403542"
+    },
+    "snapshots/beanbros/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "27a447fe368b2fe14ec64f7a57a69e29edf9cf453a7e9e337e8e6de8214b043b"
+    },
+    "snapshots/beanbros/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "bc5859aefb091bfee711e9b1691a2f7c2c7117a04f025dc7cafed526c532c315"
+    },
+    "snapshots/beanbros/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "31fcc8b9413fe9c3617e2a4a34e6ee487ff5bc58c3eeec694dae40f12a83c56a"
+    },
+    "snapshots/beanbros/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "59ad3f73666cdcacca805a0072c2dee63adedbf737e6c6f6ad2847ade9cd54f8"
+    },
+    "snapshots/beanbros/raw/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "345a3675e8f0d09326d18c33774673c4f00a9865fb1875df06de4e541f80dd0e"
+    },
+    "snapshots/bongosky/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/bongosky/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/bongosky/keenable/pages.json": {
+      "exists": true,
+      "sha256": "a299a14ec54c6dc1628f5778a2cc9e706e9e45e5d2e62154df5902ad9caa609b"
+    },
+    "snapshots/bongosky/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "af2bfe7901ac0d985e4fb69945c1c03729c69b9b44acb20f3c76cf294cc5ffc9"
+    },
+    "snapshots/bongosky/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "97dafa55a814de86fc3b44cb01ddbd4694c3abf3ad711fd3336928f60843aeaa"
+    },
+    "snapshots/bongosky/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "8d65b8a6c66a6923a3859e0d27a427f9bc15b72c9624bf0984fd9e39bec663d0"
+    },
+    "snapshots/bongosky/keenable/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "1fe69255bdcf746d8706dca3b03a12c3f7ea699628eb8ba17c8dbcd090c96116"
+    },
+    "snapshots/bongosky/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/bongosky/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/bongosky/raw/pages.json": {
+      "exists": true,
+      "sha256": "dda517202ffed850dc0c61f627911e74f7c51fe20a52c91717cf76b54e2d3729"
+    },
+    "snapshots/bongosky/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "c2e45cc346b7c41e49cfb929745fca07cd4b64f8407846fe4e668d6df4aa07ca"
+    },
+    "snapshots/bongosky/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "ccb9bff0c67f3fa25ebd7d524a8d3fe8097e213c8be0c78dfc23de67308984fc"
+    },
+    "snapshots/bongosky/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "a4a58aee79255f499d6495c8d75b764f1ae85f454afc33480e35a883b2586a8d"
+    },
+    "snapshots/bongosky/raw/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "851879e7b8cf7c2f9fccbe32713eae7e0e6e60f692d480963c2ef74241eecf78"
+    },
+    "snapshots/compassly/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/compassly/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/compassly/keenable/pages.json": {
+      "exists": true,
+      "sha256": "68a40c29ae87374689d58940f1e74f11c25d7f4a48c7444c161fe91d1895894b"
+    },
+    "snapshots/compassly/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "1641f1892535225c89565444e0f478d5394fed3eb4289ff42af81f5a1e6fba5d"
+    },
+    "snapshots/compassly/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "451ad49d0e91cb928abb5b484345799fcb853e8c7410c9cda9b9741e08a527df"
+    },
+    "snapshots/compassly/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "4fef477a0ab4bae133452258050f38347b5a6fb203582d8f51d06ebb936ad70c"
+    },
+    "snapshots/compassly/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "3f70d9fb07e9b1564f2164dba0ee2f8e597d58157810964310bac6dbb5feb395"
+    },
+    "snapshots/compassly/keenable/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "ba4d82582fc59e8609c660f7189306dc878ad389bab499bc442bf27d8ff85ac0"
+    },
+    "snapshots/compassly/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/compassly/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/compassly/raw/pages.json": {
+      "exists": true,
+      "sha256": "95678cc9b398b5b23fce54f3fc30dad4366433087237eb4aa24a9c4e2867bf2b"
+    },
+    "snapshots/compassly/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "6d26661cc214dfafaaa940ff7ad22075041ed3bc85fac55afd7dfe1c7d52a34f"
+    },
+    "snapshots/compassly/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "5696ee4b26a921fd6136d507d0023913955efe00ac6d18ca0e39dac0225a0a9c"
+    },
+    "snapshots/compassly/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "b45bbffde00f32539cb2627457785b9117a72e83731dd9b47b4cddee2153d030"
+    },
+    "snapshots/compassly/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "080d3d2398d6d381a217ffcd831f0081ef050212f64fc5e1c5f112d414fe17e6"
+    },
+    "snapshots/compassly/raw/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "86c44481ba887a6bbdc36c109c2c3e2d799e4a6d9105f9563127c07ba7d5dadd"
+    },
+    "snapshots/cravenscoffee/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/cravenscoffee/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/cravenscoffee/keenable/pages.json": {
+      "exists": true,
+      "sha256": "81741c49d6aec0d236fc6df3212e50708b2816e31651bec4f33be8c7b7700a91"
+    },
+    "snapshots/cravenscoffee/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "d7f6bea6911ae9afb24ee064ca8e0e0959ab85273328aa68fa1543f1babc4927"
+    },
+    "snapshots/cravenscoffee/keenable/texts/01_contact.txt": {
+      "exists": true,
+      "sha256": "5df71ced5f352db0a18e15af4b989c99d09c965f9164bba621be7bdab26febaf"
+    },
+    "snapshots/cravenscoffee/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/cravenscoffee/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/cravenscoffee/raw/pages.json": {
+      "exists": true,
+      "sha256": "71d189fe0698cb6a09aed79a6dcd0c431294d1ad32fc269acccb6782e5836e51"
+    },
+    "snapshots/cravenscoffee/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "ccc5c2864f66c8ab44c53b00355b969d7884f483217486bbbb0d61f0c9f7c42c"
+    },
+    "snapshots/cravenscoffee/raw/texts/01_contact.txt": {
+      "exists": true,
+      "sha256": "bd38b9dec8d4e8f2d269a252d77881469156c157a4bef85fde9cb576b2e77273"
+    },
+    "snapshots/dulied/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/dulied/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/dulied/keenable/pages.json": {
+      "exists": true,
+      "sha256": "14e94cc975bb257ff4b2559ae90cf3014cc4fc35d81c04de3af1941250c63b3a"
+    },
+    "snapshots/dulied/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "6fcabef266d9a819a5a6dbba674d6cbeaeb74f05491a6238d26905bb6fd45a02"
+    },
+    "snapshots/dulied/keenable/texts/01_contact.txt": {
+      "exists": true,
+      "sha256": "d79bdf459e054cb169a9e9d9df5caaee32f6c7b058b34c4208487cef729a56fb"
+    },
+    "snapshots/dulied/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/dulied/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/dulied/raw/pages.json": {
+      "exists": true,
+      "sha256": "fb1f276cceb62d4839926d9908d885b38461be8a5d40c07091e61b86808fa999"
+    },
+    "snapshots/dulied/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "2b329190235eac427ca099b7784c68e3b962ad241dba487e75b6f29301410bc2"
+    },
+    "snapshots/dulied/raw/texts/01_contact.txt": {
+      "exists": true,
+      "sha256": "718eb81142c2702018850f22dc496bf0da90c1e147e5165f9e82b8e3f7a0df1c"
+    },
+    "snapshots/happygarden/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/happygarden/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/happygarden/keenable/pages.json": {
+      "exists": true,
+      "sha256": "51573660de0591e6190d52d4d5521b0a72b4cd939cd4970bf680fadc9f690c2f"
+    },
+    "snapshots/happygarden/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "8a6efceecb0d7ef33f9efbad4e9c09fee985286e5a0aa16ed798b8af42f63800"
+    },
+    "snapshots/happygarden/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "d7377c605c2148413933f8402fa61146f47342a0045c2834eb5c1948b7251558"
+    },
+    "snapshots/happygarden/keenable/texts/02_privacy.txt": {
+      "exists": true,
+      "sha256": "f38efc14486128558a8399a61ee7c575746ace9ce630a0bd27952be87ea32cf1"
+    },
+    "snapshots/happygarden/keenable/texts/03_terms.txt": {
+      "exists": true,
+      "sha256": "c0100b554badd907e96a8f4f705bd431e09d8043fc11d3ea10251ffe69e6fa66"
+    },
+    "snapshots/happygarden/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/happygarden/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/happygarden/raw/pages.json": {
+      "exists": true,
+      "sha256": "9f1e6a3ff6d900a408170e61030c525905f6985d5fa1aec73229791750ba5c75"
+    },
+    "snapshots/happygarden/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "8e9270635ae6b6c5faf14300467f51829b56dd8f806dca3e5ee4af7584a3fd6e"
+    },
+    "snapshots/happygarden/raw/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "3adc88ad35e17049cb15647b4d088d963fd9ea045c59168acdd057d5fb50ac5d"
+    },
+    "snapshots/happygarden/raw/texts/02_privacy.txt": {
+      "exists": true,
+      "sha256": "a78956233da76d7ce0c270779eaf16319b9e259540a3de64d7c691c6b64a52c7"
+    },
+    "snapshots/happygarden/raw/texts/03_terms.txt": {
+      "exists": true,
+      "sha256": "0871ffedc07217603fa67ebdd5dda55e33cac844b1b26496cf99dc9c19a753c0"
+    },
+    "snapshots/helloathena/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/helloathena/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/helloathena/keenable/pages.json": {
+      "exists": true,
+      "sha256": "cebba3f3ee0f16ce8b0062764816a89610e364ed82dfe617f03f92eb39c8485b"
+    },
+    "snapshots/helloathena/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "673abf3fb58302855a66162d5fd76db9aae29e1769950b264a0f1b7409aad37f"
+    },
+    "snapshots/helloathena/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "05fad4a837a562caa5ecf36f098d4b2e0a547a6d8c4d7b7cee90c95a7c76e2ee"
+    },
+    "snapshots/helloathena/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "2fc77b5c3496d9fb9185beb0a5234683b3227ef9bd84acbe6bc47eda9cb74563"
+    },
+    "snapshots/helloathena/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/helloathena/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/helloathena/raw/pages.json": {
+      "exists": true,
+      "sha256": "2181fc2e651ee13d8687f49034343a33b37b94ef161f17e6661d49950bae0256"
+    },
+    "snapshots/helloathena/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "e5a263b6ecd6703171da430a3c6ee899592bc5a1602bce190bec5ac9cad6c833"
+    },
+    "snapshots/helloathena/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "ab9dfccc1a02092d1595166ed7f3da2daa7620f99aa95ac93170e48b824f3e49"
+    },
+    "snapshots/helloathena/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "0f41bcd88ecc722e1f85bc3a7e27a6fe86697af8e858408ff4d271f1767aefbb"
+    },
+    "snapshots/homereserve/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/homereserve/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/homereserve/keenable/pages.json": {
+      "exists": true,
+      "sha256": "47f1f15abacd2e777f68813a4e3f267ca923ba2723fc678b41f2f2202b204760"
+    },
+    "snapshots/homereserve/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "c9891a7076f40c569bbbfee6728b622f097980db4dfd4c59ff21bc901818239f"
+    },
+    "snapshots/homereserve/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "fbd79fa25135bb80906117d1b04b98c79fc652950ac3549141382e58c83bb7f8"
+    },
+    "snapshots/homereserve/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "e8adef99fe8a453c5667c7b3dcd5c408557709adbfdfd9851c88ea275435833b"
+    },
+    "snapshots/homereserve/keenable/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "556e6880e93e92942937fd55420b7a2a7c87178feb31d764727fc9f43e5a2824"
+    },
+    "snapshots/homereserve/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/homereserve/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/homereserve/raw/pages.json": {
+      "exists": true,
+      "sha256": "1fc1080469aeafe15935e94b235d91ff16fd7c5c29399c18c18d2f3321aac866"
+    },
+    "snapshots/homereserve/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "bce0ebf3f5863c547094f59ac69176318eb4e7e78b7ade3996b71adb40cd2875"
+    },
+    "snapshots/homereserve/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "53acfcd153d835d6d77eaf8e913cdde0f0c08ffcec40d5c559e292fa4e222862"
+    },
+    "snapshots/homereserve/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "6b3ac9dea151d76a8371741b46dc2ad4dd001e69e49184a076af5b2e69daa670"
+    },
+    "snapshots/homereserve/raw/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "cbc8506366db8c07d7b541f02335f0eae3abc4237ac253a778cf4fccf95518be"
+    },
+    "snapshots/irame/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/irame/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/irame/keenable/pages.json": {
+      "exists": true,
+      "sha256": "d94aacab0b66a980813a665cdc5c9af07b3255c2c4a031d9872b06c2b930675c"
+    },
+    "snapshots/irame/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "26c0775c9deb70b3518872fa4011a96e7ab0b029e051edb8ebd1e42d4ccac4dd"
+    },
+    "snapshots/irame/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "b487c1ededbe669f17909c2f17eb85233ac4e729b9110f1e67454ee448e3a514"
+    },
+    "snapshots/irame/keenable/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "210cc9f850ae01eb139e4fab250355ef6dec8da521740fb10f99ce11fc8f5ada"
+    },
+    "snapshots/irame/keenable/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "9da7131ea2376a2c91a706f06c0fdb8122fc160350fd8208fe6162411e1dfd09"
+    },
+    "snapshots/irame/keenable/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "44df154963c25f5c88d9bb493cf169bb437eb110d9c0236840686ac38d3a6c4f"
+    },
+    "snapshots/irame/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/irame/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/irame/raw/pages.json": {
+      "exists": true,
+      "sha256": "58e9d5131d9958a0caa670290e72ea0b164930e7b494d499e38047540fc0560b"
+    },
+    "snapshots/irame/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "38a610d6fc35086d7cadc6e0a9664760b399e56990838aa04b4e955b90ea65c5"
+    },
+    "snapshots/irame/raw/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "e1c3da6e4e07088a6ae9cbfe26ef50dc0ec5c5c655e5183a71d463ffb9362db6"
+    },
+    "snapshots/irame/raw/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "ff2f255390da1377fe00c671ab678905bf9f322da12a9bc930b9e241e3d67c78"
+    },
+    "snapshots/irame/raw/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "4d474854c9900139a5d6ec3b55c0eb4827040af4043ff1d7fc9fc6c0e22597fb"
+    },
+    "snapshots/irame/raw/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "57f660082bd6eaf552dd8092f2960780dd14c5869a0b03f00467d341a8d97ca5"
+    },
+    "snapshots/mariaraglan/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/mariaraglan/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/mariaraglan/keenable/pages.json": {
+      "exists": true,
+      "sha256": "5e3903ed95bae210dd1b98aeedbf49229c7ee006f45236db6cbe5ad6ee058ac1"
+    },
+    "snapshots/mariaraglan/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "5cc6403b457250a1616d610e994f7a6c9787feae472944fa336968d87a50601e"
+    },
+    "snapshots/mariaraglan/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "895a578a3e45e033227ce28e296f216eeec1f235de230176a9870f013370c0ef"
+    },
+    "snapshots/mariaraglan/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "c6cd31a96da795969bcedd9af45ca5fa91a7c606b79df8f5934f6d1e47593ca0"
+    },
+    "snapshots/mariaraglan/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "655fbfaf6c4c307cfbce32ce38ad843e239a320f9a97f35de9b2e2c26f619f8e"
+    },
+    "snapshots/mariaraglan/keenable/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "88d0ed516ceecfd86d5b995e4d925e15f064abaa74441eea7d4a31a84f1c9012"
+    },
+    "snapshots/mariaraglan/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "85915b2377c95bba477e43f1ec3a3af3208cd8c157709a5d9e2ae86ee0210e47"
+    },
+    "snapshots/mariaraglan/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "85915b2377c95bba477e43f1ec3a3af3208cd8c157709a5d9e2ae86ee0210e47"
+    },
+    "snapshots/mariaraglan/raw/pages.json": {
+      "exists": true,
+      "sha256": "ad31d83012f0c73e9cbf30c64fefbf136c9ea260042808f579c8d4e992cb2f94"
+    },
+    "snapshots/mariaraglan/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "803123a3ac43094f21e1288f33f5738fadbd240bf886f5ef7192d259ec70667f"
+    },
+    "snapshots/mariaraglan/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "91dc70a671fed41e227e4c8ec651927284d6a8279ae48cd753794ae01d74151d"
+    },
+    "snapshots/mariaraglan/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "e23c261831c3e7b6798a673f13cc144acda6ea128eae0aed97efa30b9439dbf0"
+    },
+    "snapshots/mariaraglan/raw/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "cafc53e88dfcc08225a366f5f603f925ac12a784209456872ee24818b64f94dd"
+    },
+    "snapshots/obsidianpm/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/obsidianpm/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/obsidianpm/keenable/pages.json": {
+      "exists": true,
+      "sha256": "65caf71568bbf4220120f354b7fa36d48b993462cf0995f0b4366b04fc8694c9"
+    },
+    "snapshots/obsidianpm/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "bdfc8f6074e68f9c7b88d435609a595813da75d81066932684aa39c5a3ddc5fc"
+    },
+    "snapshots/obsidianpm/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "2cc597215439cab4f62eb6022fa856c39135f4d8b2858cf3daa270b93afd977f"
+    },
+    "snapshots/obsidianpm/keenable/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "37ebe1852a66b609ad288656d345950b4175c4b2040f331bceba460962bf0001"
+    },
+    "snapshots/obsidianpm/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/obsidianpm/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/obsidianpm/raw/pages.json": {
+      "exists": true,
+      "sha256": "c06f90d087df2308c411ebaac242138bcfa390a74a1590351cac5e5bf6a25e50"
+    },
+    "snapshots/obsidianpm/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "9342e67b33764405ba732d77592b643dcf5e2c671aa3bb7b3edf5aed168f6fc2"
+    },
+    "snapshots/obsidianpm/raw/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "261880d95143dd0ea138dbf33b84de034af30063c5931e15e0de94a9cc551862"
+    },
+    "snapshots/obsidianpm/raw/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "a5febbaaaba2b8695e469339559866298cd0c676954fbe767327cfc223c11697"
+    },
+    "snapshots/opscontrol/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/opscontrol/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/opscontrol/keenable/pages.json": {
+      "exists": true,
+      "sha256": "31af97803a96446ed2620e14e8d16e884f31f4e87e2ad16963db401472c5240f"
+    },
+    "snapshots/opscontrol/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "c1e87dd2e21603488045f37e276e6ce4959b001e35cd341a58ec5b5c0c0a6fc1"
+    },
+    "snapshots/opscontrol/keenable/texts/01_terms.txt": {
+      "exists": true,
+      "sha256": "24e3baf6f4bbcae0c15d38d98ae4b866a778bb0fedb69725648d7a1d17817cc9"
+    },
+    "snapshots/opscontrol/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/opscontrol/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/opscontrol/raw/pages.json": {
+      "exists": true,
+      "sha256": "bc87f0285a15fdc762dc0e9dba801056986d09040ba2e23203b56cd7603a65e9"
+    },
+    "snapshots/opscontrol/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "70cf8ba51ef96e3e85a8fdf6393c2c481e692d0fb2e8a17a3fca28fa71a09914"
+    },
+    "snapshots/opscontrol/raw/texts/01_terms.txt": {
+      "exists": true,
+      "sha256": "d88286bbaa1e9c0a78e03c87649dcac59276a29e882ca69966dcbb3086097a51"
+    },
+    "snapshots/prefinery/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/prefinery/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/prefinery/keenable/pages.json": {
+      "exists": true,
+      "sha256": "86a7e8a3c7a62f389da9136284adb7d58b1d8d96440b7661e1be441a4557a0e8"
+    },
+    "snapshots/prefinery/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "1531d587c68dcfd4a9046e066dfccef0ac44a986fc3466bf4711aa2baa33eb75"
+    },
+    "snapshots/prefinery/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "b364db0b8f43fad424e6b43a8ed58a99ab2a5b53bc28a226eac368c4ca42cad5"
+    },
+    "snapshots/prefinery/keenable/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "2b60375cf48b889829f76edf30d3bedf2cb0cb2f7e55083540e4760113252958"
+    },
+    "snapshots/prefinery/keenable/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "41e1fdaaa21dfd1adaad0765683c4532363274cd548a11429e9b5ba3e0f094d8"
+    },
+    "snapshots/prefinery/keenable/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "cf3332ea56a96241e0181dc00daa59350e384766dc222bda6bef1377883fff7e"
+    },
+    "snapshots/prefinery/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/prefinery/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/prefinery/raw/pages.json": {
+      "exists": true,
+      "sha256": "c41d732e8d0bd64600567d23fb38f93b6a2f4db6ca32adc82f10998634c45b32"
+    },
+    "snapshots/prefinery/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "cb5308e7d9598c2078a1bf707a4286fa54fea48e52cc4d0d36112f1b1226c497"
+    },
+    "snapshots/prefinery/raw/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "707c8f909a0031c7e401787b7312c33a2f5eedc51251f9e0718cd5e05821f3fb"
+    },
+    "snapshots/prefinery/raw/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "8720905a58240e1af7821150508a423948b97ea7f38759a4a1864832d75a0e0a"
+    },
+    "snapshots/prefinery/raw/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "a239cf146f82b43b49af3bdbaa0fed87019429d0fa57ee3a4e9a3599506c23b3"
+    },
+    "snapshots/prefinery/raw/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "c8ba126a3df3fbbe6e8a63e6e9d4e31932da03296fe25a5b4d2cb3215c05566b"
+    },
+    "snapshots/quichapacoffee/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/quichapacoffee/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/quichapacoffee/keenable/pages.json": {
+      "exists": true,
+      "sha256": "34e4d82a4f1ca60a3a86a559c579ebe45553663ba69954a738a63a71cbd053c5"
+    },
+    "snapshots/quichapacoffee/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "f1e8d49a37fe7d760879ea43c9040d84a1854c4881370762fd134b899cf46d48"
+    },
+    "snapshots/quichapacoffee/keenable/texts/01_contact.txt": {
+      "exists": true,
+      "sha256": "726db7aa89e2805b480790d40396d482a83f5bddbe9942408b458ed9bf363dd0"
+    },
+    "snapshots/quichapacoffee/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/quichapacoffee/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/quichapacoffee/raw/pages.json": {
+      "exists": true,
+      "sha256": "5df15605c007f96ecf615e1f2f67c16c072f9d73c5a05ee1d7d74bb85093644d"
+    },
+    "snapshots/quichapacoffee/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "ddc1e6d19e1658d504e2e4997203c36a26781a4099a0d7561703c8bb7049a4c8"
+    },
+    "snapshots/quichapacoffee/raw/texts/01_contact.txt": {
+      "exists": true,
+      "sha256": "364d5a11cbc486d5ca9cee48b415ed2d563e0c19be55c37fffc8a301bad75fff"
+    },
+    "snapshots/rentalflow/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/rentalflow/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/rentalflow/keenable/pages.json": {
+      "exists": true,
+      "sha256": "293b00b852c698d1cd50ff3c78c9edc41892800c8571b0cb7702157eed630c7c"
+    },
+    "snapshots/rentalflow/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "c8dc0dc3e236fb137633b0f15f51afde2627254d94742feb9be48ea5f6022fa3"
+    },
+    "snapshots/rentalflow/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/rentalflow/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/rentalflow/raw/pages.json": {
+      "exists": true,
+      "sha256": "6e40afc497885ad9898c15bbb3842a33a3b1758d429ecedc0c63b481bf7ca15a"
+    },
+    "snapshots/rentalflow/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "67f6d604496c9d8ff2530f7984f279ffb6ea3d50533216762145f91096e69f0d"
+    },
+    "snapshots/safitrack/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/safitrack/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/safitrack/keenable/pages.json": {
+      "exists": true,
+      "sha256": "15d53384f523990eede9d072470795c2caeeda9b0a6fe34aa853c46505c58efe"
+    },
+    "snapshots/safitrack/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "c4f0fa574780fe8fba237788dfe10862b7f2e24ee9ab712343f76526ee6869e0"
+    },
+    "snapshots/safitrack/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "712529d071c89a68e9a45ce2cafd1556a1196b3921540fb6cb9608721950f490"
+    },
+    "snapshots/safitrack/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "c2dbcc30d64fb5df2ed90e34e4cbaf2190719b394c78b2ec33ba173009d3f2d6"
+    },
+    "snapshots/safitrack/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "95e07a76c8373f78e026d9c5d79fe495d27763d72cb778722e9f6d90d7710cb8"
+    },
+    "snapshots/safitrack/keenable/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "5fbb545a3a056550818ea5c83396c65df5227f330de684bbfc3e5c44ad47d41f"
+    },
+    "snapshots/safitrack/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/safitrack/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/safitrack/raw/pages.json": {
+      "exists": true,
+      "sha256": "ebe2bb596f43ac37bfda232f34b24d9ee02be67ccb812503d49540ce2ac9600b"
+    },
+    "snapshots/safitrack/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "d828b64083a98aea663189a40322c388e3a1ae3f3674db47be2a1a37f64c8603"
+    },
+    "snapshots/safitrack/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "6a9649ba176fdb85877a0fa00b7ae50e7aec87fba0574730136703c257db64bc"
+    },
+    "snapshots/safitrack/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "f20092ac112d28a712a935243b6315729e495b62077eb0ae1116b1a88504a863"
+    },
+    "snapshots/safitrack/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "402f2a9a0338cf28844f7226a193a90ea0ffbcb4a12727e6ee300f142823d03a"
+    },
+    "snapshots/safitrack/raw/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "b6f2658b72733dbc4250bf83ef781a27d5738b7ceaac9e52349645d2bb1b7f93"
+    },
+    "snapshots/sarportal/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/sarportal/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/sarportal/keenable/pages.json": {
+      "exists": true,
+      "sha256": "b71a833c20304da1cb67e568fe5f0e2fff24b43c90d81f982f60051ae0b0c5a7"
+    },
+    "snapshots/sarportal/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "abded29401f4e1b66ef46426c4c0eb59761adff0b1f3c162c1209e7eaa4b1e85"
+    },
+    "snapshots/sarportal/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "2b7abf62150591bce046c4a619685c46c030cad6e9502d45ce8cdca24decc123"
+    },
+    "snapshots/sarportal/keenable/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "5021283dbe8b1a545802bfb26d76713fff466fe784a657e93b352d4527dd21c2"
+    },
+    "snapshots/sarportal/keenable/texts/03_terms.txt": {
+      "exists": true,
+      "sha256": "731f9d6c674d7f7dbbf3c2ca530b63cbf97065b582c2323d69e9fb5b73feb952"
+    },
+    "snapshots/sarportal/keenable/texts/04_pricing.txt": {
+      "exists": true,
+      "sha256": "7641becf806717e6ca66e467e9ed82476538eeba5af0b5b82614e29132682d0f"
+    },
+    "snapshots/sarportal/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/sarportal/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/sarportal/raw/pages.json": {
+      "exists": true,
+      "sha256": "762d4a25643473b65b54307c5d6c33d8a3d70f362b5d75aa9ab7ab8f249f2ca5"
+    },
+    "snapshots/sarportal/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "5f0ff914684032e6a7ea7b667f5dfe36c8d63d548f41229ffd285637c386a74d"
+    },
+    "snapshots/sarportal/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "b202ebf5809c97449ec115d8ef7f5f3d5cfa673629e3bc5e0e12fbb1021ddac3"
+    },
+    "snapshots/sarportal/raw/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "1944206c310aaf41c01a7b77981eec86c3ccb1412181ab46032c3312d6ba33cd"
+    },
+    "snapshots/sarportal/raw/texts/03_terms.txt": {
+      "exists": true,
+      "sha256": "134c981f013c088942d2d23553be60dc53c4f86abb2e27bb20f093f88c6b6216"
+    },
+    "snapshots/sarportal/raw/texts/04_pricing.txt": {
+      "exists": true,
+      "sha256": "07a6dd2d658c6ba56ecfb7643f3fa7facad6d7bf1dc1bf883aaf59b224d3af86"
+    },
+    "snapshots/siter/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/siter/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/siter/keenable/pages.json": {
+      "exists": true,
+      "sha256": "50a3659ddea496cd32890a72a44f9ac2d0cf6a13517f8ebb0a813bbb5e2fb841"
+    },
+    "snapshots/siter/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "0b161487850588c8d8e043f4e32c3702358673b5142b6cb6cb832efafc55b992"
+    },
+    "snapshots/siter/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "403f433da22d07d6ac5e4240b001e610bc05ee6fac66ae26f743abee7f29eb10"
+    },
+    "snapshots/siter/keenable/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "080d993a83d73c60852bb88b70aba431c1257afaead2235d5aba070112e054da"
+    },
+    "snapshots/siter/keenable/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "2756a01b6cbbf1aa602b1e30e52cc211fd0956530014f5a7ac5e3f9562b5b2a9"
+    },
+    "snapshots/siter/keenable/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "6db1d74db2db4aef6979dd3665016970f0b6c2db115449a36d2ac9aa2639a03b"
+    },
+    "snapshots/siter/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/siter/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/siter/raw/pages.json": {
+      "exists": true,
+      "sha256": "d9a1b044316a7df662f04cd4de76c61a373a44c419b716001035bb01bbb755b5"
+    },
+    "snapshots/siter/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "d52b5d4e0852e487b122e77604308adb21eb327b7c5eb9a5cda28b0ae081fd66"
+    },
+    "snapshots/siter/raw/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "4d740ee13c53f45e8710606cfd0ed4d621054c6d7821dce3b7e15f1b0b67f902"
+    },
+    "snapshots/siter/raw/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "2d31efec005da7cb2db0a930e4597ccdf9c3372ebacd372a5893d9b6a915daaf"
+    },
+    "snapshots/siter/raw/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "ce897f6d27561ccc3722445457977cf9b3c50ad067d35125491eeade83e002bf"
+    },
+    "snapshots/siter/raw/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "4920b3bd84c89c6c932b61c0e95a33eb584866db59cccb369baef49bb8976824"
+    },
+    "snapshots/sprayboss/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "508cac48fd110dff8346781b85a2fb5c026ac184c22b683ef9b3cf1abaa36caf"
+    },
+    "snapshots/sprayboss/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "508cac48fd110dff8346781b85a2fb5c026ac184c22b683ef9b3cf1abaa36caf"
+    },
+    "snapshots/sprayboss/keenable/pages.json": {
+      "exists": true,
+      "sha256": "0f546430795d0638a8cfcf8d7ad25301a272f4db8fd6b1f53d8c8a05330dd725"
+    },
+    "snapshots/sprayboss/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "9c7893f846664286bd512bb27bd96d56a9f711d58a854e9636942c72a82f3b70"
+    },
+    "snapshots/sprayboss/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "8aa2ba23e42940d50a3bbd5fab95a9efd4699a0baaedee16484b761c7aa8c412"
+    },
+    "snapshots/sprayboss/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "176e20f51bd4fa6c7ad2df58b51db7d1cff1fe179116fad161372c0784fd571c"
+    },
+    "snapshots/sprayboss/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "ff4ff98242052ca02cf9e92eefd3f4310015ac00260eb67d1fd63a646822b8e6"
+    },
+    "snapshots/sprayboss/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/sprayboss/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/sprayboss/raw/pages.json": {
+      "exists": true,
+      "sha256": "0fde4c3e4a901d61de9707c19c47125dd2ab5088f7f15a3cb8c2ad9851b8bd01"
+    },
+    "snapshots/sprayboss/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "b2a065a3c54dcf7d5dc0216eaf9a50bef284550c402d7e83c435ba778ea694e5"
+    },
+    "snapshots/sprayboss/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "b2cb512f39cbee74bab5764f670f9912272632977160408e7b6cb7c671b3f295"
+    },
+    "snapshots/sprayboss/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "0a691ef67b4df776e8e225949f00174181bbb232bb579095525aa3a0050bc17a"
+    },
+    "snapshots/sprayboss/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "1b145d03fbaa8b2af564abf257ac8c73d7e93414869dce8720a804e6502cd256"
+    },
+    "snapshots/strictdoc/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/strictdoc/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/strictdoc/keenable/pages.json": {
+      "exists": true,
+      "sha256": "d8de36fa2008dc26710b5aef70ed0b86589763d7bf59cc411d11547355735862"
+    },
+    "snapshots/strictdoc/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "ec26d585b92083ffe3ddc2cdef5f4c9ea33f3dd3ef032c551b99b18bf393a104"
+    },
+    "snapshots/strictdoc/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/strictdoc/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/strictdoc/raw/pages.json": {
+      "exists": true,
+      "sha256": "0574f9caac79427900ae350a84aaf06169f8a66eb78e112f5d4bb9f51d2f9202"
+    },
+    "snapshots/strictdoc/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "7377ced0e9827578480edfed2e4fef9dc0e809a0ae8d67c3a725aa25ea403e53"
+    },
+    "snapshots/trynito/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "c6b4c054a02421c45d64a2fea836649a39615bb0eac0e95540bb234a67a01472"
+    },
+    "snapshots/trynito/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "c6b4c054a02421c45d64a2fea836649a39615bb0eac0e95540bb234a67a01472"
+    },
+    "snapshots/trynito/keenable/pages.json": {
+      "exists": true,
+      "sha256": "3a19ecbf3dda272c5ba9f47310013189a9be6e17599857a668d18dcf08acb9f3"
+    },
+    "snapshots/trynito/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "15cc607eadfd9288b7d000e23f6991c849836eda268d2b102d81577b97c48200"
+    },
+    "snapshots/trynito/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "4ce868abca2d742bd0c03d5955dda7224890323de56d613f3e00fc596f851c45"
+    },
+    "snapshots/trynito/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "d4021c658109738c8c6384545fedc7c5f46c0e17446a80820d60ae459afb769a"
+    },
+    "snapshots/trynito/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "464b0d5ef6a1f8bf4c48d4c6ee5a399ab53066c14513479a911d5947073b93ed"
+    },
+    "snapshots/trynito/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "c6b4c054a02421c45d64a2fea836649a39615bb0eac0e95540bb234a67a01472"
+    },
+    "snapshots/trynito/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "c6b4c054a02421c45d64a2fea836649a39615bb0eac0e95540bb234a67a01472"
+    },
+    "snapshots/trynito/raw/pages.json": {
+      "exists": true,
+      "sha256": "c674790a7d025e97663eebe7eabfbc18fadda8f92477387e93ef484e8b191c7d"
+    },
+    "snapshots/trynito/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "65dcedd2cf1c589657638acd5baf9f2e0d765fe031f16fe58d372d30cc33dd62"
+    },
+    "snapshots/trynito/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "a2e90470ef4105a7345707d6580dfb1f8dfd1f77fe16a027f270255c84d1192b"
+    },
+    "snapshots/trynito/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "a91937871aa469dfccb36dba6de65775264c34fd221ae861e71c23b382399039"
+    },
+    "snapshots/trynito/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "493e80988b48877c0b933fd6bbefcc949d49cad57b232d03fb985c2d4173bdd6"
+    },
+    "snapshots/twenty/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/twenty/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/twenty/keenable/pages.json": {
+      "exists": true,
+      "sha256": "e76a8c10efdc0685040fad7ad2945c9367d69a3e92101dbf97211b1047768534"
+    },
+    "snapshots/twenty/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "d834773032cfd1cb5c2fd6f38de4ba3d365d77c2f6029c3104d138dbfefc957c"
+    },
+    "snapshots/twenty/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "020b7c1280516a8af9f8c580ae3537aafbd337aa807b97e45e837c7a66464707"
+    },
+    "snapshots/twenty/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "38e9d2ff1f67f80eadcfe8c4b22c2138c8dc778de905deb0b5aa64167bfd53da"
+    },
+    "snapshots/twenty/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "d39dd0aa44c8f9c09a6742aaf7edad7821e6bb9191a0713483a55b1135df1992"
+    },
+    "snapshots/twenty/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/twenty/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/twenty/raw/pages.json": {
+      "exists": true,
+      "sha256": "14096cc8335a2991f55079b6e022892a004d8204c7dabffd9a675ed326113e32"
+    },
+    "snapshots/twenty/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "e0533004d68bc0db1515db8c49ddb6459989987657df929f66d73918b612b995"
+    },
+    "snapshots/twenty/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "eda2b3341d2c262aa58961cdb8b069338a24de324d0cbf19d2cfd5f1c7188db8"
+    },
+    "snapshots/twenty/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "197e4f07a1f1ffc542ac0e972499203232e95ea808c355e516cbbb549ead5252"
+    },
+    "snapshots/twenty/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "a26ac5e2a4240eb9e80098be1c7346374c67428281e95cff114a44a8886b9d25"
+    },
+    "snapshots/upstream/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/upstream/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/upstream/keenable/pages.json": {
+      "exists": true,
+      "sha256": "456927d87362593466e7508591bcd81215fb44cb7ce9ce4bd4a513334ebe4dcb"
+    },
+    "snapshots/upstream/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "e072395f90a310b10bb16fcd49d840e74c38ff7834493fad501751485f374440"
+    },
+    "snapshots/upstream/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "7d138d49012a3ab5c8235244879c1e416a282ee021a350db264babbfe1419664"
+    },
+    "snapshots/upstream/keenable/texts/02_pricing.txt": {
+      "exists": true,
+      "sha256": "280bf290b18fe89682d1c66e1a8fa4d108b64a849b13e582287d7184cfdc3dc3"
+    },
+    "snapshots/upstream/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/upstream/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/upstream/raw/pages.json": {
+      "exists": true,
+      "sha256": "39166f4c3066c7050c6f1d9bec9f2efe7798e6523b3024aa72ee9c8773185bbc"
+    },
+    "snapshots/upstream/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "114f227d286a738a79dbec18683af5a57e2353a9ca0a5569ab5021788f5dc0e5"
+    },
+    "snapshots/upstream/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "d6b4de4089ff5bce3910426f41fc3bf26a5918b26fa25073d8eb87bf0aacb3bb"
+    },
+    "snapshots/upstream/raw/texts/02_pricing.txt": {
+      "exists": true,
+      "sha256": "857b60adb1804d033af1b78b18e32fd86499b01aef3223646013df3dc9acf958"
+    },
+    "snapshots/waitlister/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/waitlister/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/waitlister/keenable/pages.json": {
+      "exists": true,
+      "sha256": "3627454db3712bb4a4ff7ab44684d4706408cf858513a6768b7b2822bec267cc"
+    },
+    "snapshots/waitlister/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "bf57931e830b72252d64725412a3ae6ba21ab0b556c1a5b7b2673485aac49798"
+    },
+    "snapshots/waitlister/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "7452e991d0e24ddf6761142e8003e47414ab3716381467493fe2a4f4a72b9d54"
+    },
+    "snapshots/waitlister/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "d148828d59e36830b13dec9a0d9d1b9b65977ee0498c78d6feac4439324584d4"
+    },
+    "snapshots/waitlister/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "d148828d59e36830b13dec9a0d9d1b9b65977ee0498c78d6feac4439324584d4"
+    },
+    "snapshots/waitlister/raw/pages.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/wollenberlin/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/wollenberlin/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/wollenberlin/keenable/pages.json": {
+      "exists": true,
+      "sha256": "0323fe252b8be027912f193016c1a52c365045e800a7cee41f1d4bee39d4225b"
+    },
+    "snapshots/wollenberlin/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "0770e334bddea88787cd13dc442cd64c0a9ccb7c0718f4d5f12fd18dd79095a7"
+    },
+    "snapshots/wollenberlin/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "95bf56979816982227d00db371a0e4d3db6175e571f02b5e28b5e1e804e3bd63"
+    },
+    "snapshots/wollenberlin/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "92220229b71b65ae42bde40a1e3db9f6be94fa90d4702745ad5b4931b5d3b6aa"
+    },
+    "snapshots/wollenberlin/keenable/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "e871129f33a17bc4f16494c2eed4de38674a5159b0456dc8411db848455a9476"
+    },
+    "snapshots/wollenberlin/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/wollenberlin/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/wollenberlin/raw/pages.json": {
+      "exists": true,
+      "sha256": "55917e7ee870d3f36c8564459c363baba925cb6fa043601cf8bdc19beb31749f"
+    },
+    "snapshots/wollenberlin/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "8508f7dc6329396eb74961516cc33221866663549906eb4074b9a1cee21254cb"
+    },
+    "snapshots/wollenberlin/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "60672adb3f2c0c0a28ec3ad83318d097b2a501cdc8b736141937c4bb311a85d5"
+    },
+    "snapshots/wollenberlin/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "2cb75359fec8aba16478e674f1474eada4bb5d70771769949881aedf25522d04"
+    },
+    "snapshots/wollenberlin/raw/texts/03_contact.txt": {
+      "exists": true,
+      "sha256": "ac8db3202d3733be51b8e23a0ec3b5b38856dddf2659417d391576f530e3f925"
+    },
+    "snapshots/woodrow/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/woodrow/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/woodrow/keenable/pages.json": {
+      "exists": true,
+      "sha256": "fbf488501400f37d56766550eb7b63cb905c21d1f5c969f4f315b50420aef350"
+    },
+    "snapshots/woodrow/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "98bde3ef505f1129dee76847a57753a539204c270df6f4cc66ce5e98d70ef4ad"
+    },
+    "snapshots/woodrow/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "23179b58f1834b2fc05a5b8eafae4855658f09bb2f44b6a85c7a6e31dd456420"
+    },
+    "snapshots/woodrow/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/woodrow/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/woodrow/raw/pages.json": {
+      "exists": true,
+      "sha256": "15021b1b35d2c4cde9a8e43fd0173e6903e1695a07980dd064b95e138cd233fc"
+    },
+    "snapshots/woodrow/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "7510641c8856ec98f0f355d179a5b1501294a3eee3153258cbe14eeb95a08d14"
+    },
+    "snapshots/woodrow/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "2dda9cabb125710d9a89a3a911304bcd8604e3b66407607e8ed821dda7bf5516"
+    },
+    "snapshots/workbelt/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workbelt/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workbelt/keenable/pages.json": {
+      "exists": true,
+      "sha256": "1ffd7251cf470c921974b7e7d38a63c26de363d3693b311377ea3bd93f866eca"
+    },
+    "snapshots/workbelt/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "76f50718c3d0f00f7d78d74862ad5bffdff5b91a62c2780a7f41c87f0519c1fd"
+    },
+    "snapshots/workbelt/keenable/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "8cf32bf97b678e3c4a83689fe97576c379fcdbd7b9342dda45cab4b315fcbbd1"
+    },
+    "snapshots/workbelt/keenable/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "2316ff50bc20591066d531e4a410a8a94e0856566ba868757cd926493cd7d726"
+    },
+    "snapshots/workbelt/keenable/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "f74fb582c99e93c465983292f9ddbc7535065b1c86639173b37f2b1a39657aef"
+    },
+    "snapshots/workbelt/keenable/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "b7a4e6bf311eb4d748fa6b256156e7a43829aecea32e624d7d8e074d1deb1ec4"
+    },
+    "snapshots/workbelt/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workbelt/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workbelt/raw/pages.json": {
+      "exists": true,
+      "sha256": "f0348a256708ca08c46ed3d5b3ea9ac1a1f5d610e3ccf1e2dc1ff828fb8ea336"
+    },
+    "snapshots/workbelt/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "a7927c1c8b78c032bcb49c19e32a36fd42def6d469c5553afd52655099996795"
+    },
+    "snapshots/workbelt/raw/texts/01_privacy.txt": {
+      "exists": true,
+      "sha256": "505a57c13e1ff4ff32e56649d9059b3ec1fd061f8b0c208a37d2d890ea4fb8da"
+    },
+    "snapshots/workbelt/raw/texts/02_terms.txt": {
+      "exists": true,
+      "sha256": "7ff8761bc0ed1c164f299dbda96cd540576a091fbefef4197e25e9a1dc970bf8"
+    },
+    "snapshots/workbelt/raw/texts/03_pricing.txt": {
+      "exists": true,
+      "sha256": "db8108e280aeba3d65db9bd7a977314c3c30caab473c05e43003ba16c7593ccd"
+    },
+    "snapshots/workbelt/raw/texts/04_contact.txt": {
+      "exists": true,
+      "sha256": "e1ebb10b60b2e43df56aea70ac21e114ac3a6ea8cdc99ba6a3610cb99387b1ae"
+    },
+    "snapshots/workhoist/keenable/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workhoist/keenable/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workhoist/keenable/pages.json": {
+      "exists": true,
+      "sha256": "978e273263f2805067c7b2b9cd7d8d6a81e658a6ce8e1a955cb12c25fcfc84fa"
+    },
+    "snapshots/workhoist/keenable/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "b18faa54d9dc4736e38fcf61eca6d5504ae312c09c8a4295e0b9f80d64bf350c"
+    },
+    "snapshots/workhoist/keenable/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "4c5340cbf9bd77cd6d8665af1c8c21876ff980414a6e775352fc5a6ce550edf7"
+    },
+    "snapshots/workhoist/keenable/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "a686ba92fa2b79b6db47ced72ed9ce8906d8be2ee7c8db9c7a08a603d1e6246b"
+    },
+    "snapshots/workhoist/keenable/texts/03_privacy.txt": {
+      "exists": true,
+      "sha256": "49b7e62134c4f043cd1aa59bf28dfa8dc89e216bcf4ddc16a296ae082b3136d8"
+    },
+    "snapshots/workhoist/keenable/texts/04_terms.txt": {
+      "exists": true,
+      "sha256": "6c9fa490d0b8fcfaa8fbd7c9e326078023ef1c8fe2663fabaac6c0dc92b93095"
+    },
+    "snapshots/workhoist/raw/fetch_errors": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workhoist/raw/fetch_errors.json": {
+      "exists": true,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "snapshots/workhoist/raw/pages.json": {
+      "exists": true,
+      "sha256": "2630e1b35b50a085a37d8064563a5c0fe912df2c97e63e30b25af0c29a50841d"
+    },
+    "snapshots/workhoist/raw/texts/00_home.txt": {
+      "exists": true,
+      "sha256": "344b90a3032b1bcbb5094d4b339584a516d7104b9e26cf62098140da131e31d2"
+    },
+    "snapshots/workhoist/raw/texts/01_pricing.txt": {
+      "exists": true,
+      "sha256": "1da5d8793b8c7ba92c9d42e6cd67e3f7f747c589f6ffbf3ac54a3531c27db4cc"
+    },
+    "snapshots/workhoist/raw/texts/02_contact.txt": {
+      "exists": true,
+      "sha256": "d86a1c4eec76420198e4c70d9b09e6efc117a85fc0c3e0428aa4de0cac793698"
+    },
+    "snapshots/workhoist/raw/texts/04_privacy.txt": {
+      "exists": true,
+      "sha256": "fcbd957e946459eb0d43677db6e3946b8ae1487c42a23649b122e2e3b06a7f0e"
+    },
+    "snapshots/workhoist/raw/texts/05_terms.txt": {
+      "exists": true,
+      "sha256": "d68dca3b923efa6a375255fea733a300959a76cf171c461edd7cefd1a4abf19a"
+    }
+  },
+  "labels_note": "labels.json is absent until human confirmation; rerun freeze after confirmation"
+}

@@ -1,0 +1,22 @@
+{
+  "site_id": "plausible",
+  "url": "https://plausible.io/",
+  "source": "keenable",
+  "pages": [
+    {
+      "url": "https://plausible.io/",
+      "role": "home",
+      "text_file": "page_00_home.md",
+      "sha256": "d7c4b7bd1a75c2f0ca76befc437b36029008f825ec0e385b0967df5f2780650f",
+      "fetched_at": "2026-12-03T12:07:46Z"
+    },
+    {
+      "url": "https://plausible.io/contact",
+      "role": "contact",
+      "text_file": "page_01_contact.md",
+      "sha256": "b7537bad854d7ebdc734ee87656668e5820a6448ff8e3a93ff1de4e50c802ce5",
+      "fetched_at": "2026-12-03T12:07:46Z"
+    }
+  ],
+  "fetch_errors": []
+}

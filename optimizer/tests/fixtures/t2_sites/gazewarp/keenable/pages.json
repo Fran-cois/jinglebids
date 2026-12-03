@@ -1,0 +1,15 @@
+{
+  "site_id": "gazewarp",
+  "url": "https://gazewarp-site.vercel.app/",
+  "source": "keenable",
+  "pages": [
+    {
+      "url": "https://gazewarp-site.vercel.app/",
+      "role": "home",
+      "text_file": "page_00_home.md",
+      "sha256": "6d07d352c097760db5b88a7266a0951fc58945ed31d8f374e35dc1afc04cd0c9",
+      "fetched_at": "2026-12-03T12:07:48Z"
+    }
+  ],
+  "fetch_errors": []
+}

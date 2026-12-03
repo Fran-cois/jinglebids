@@ -1,0 +1,57 @@
+{
+  "currency": "USD",
+  "models": {
+    "claude-haiku-5-5": {
+      "assumption": "prompts up to 100000 tokens; longer prompts have higher official tiered prices",
+      "input_per_mtok_usd": 0.1,
+      "output_per_mtok_usd": 0.5,
+      "tiered_pricing": {
+        "costing_choice": "up_to_100k_prompt_tokens",
+        "over_100k_prompt_tokens": {
+          "input_per_mtok_usd": 0.5,
+          "output_per_mtok_usd": 2.5
+        },
+        "up_to_100k_prompt_tokens": {
+          "input_per_mtok_usd": 0.1,
+          "output_per_mtok_usd": 0.5
+        }
+      }
+    },
+    "claude-sonnet-5-5": {
+      "input_per_mtok_usd": 2.0,
+      "output_per_mtok_usd": 10.0
+    },
+    "deepseek-4-1-flash-1017": {
+      "cached_input_per_mtok_usd": 0.006,
+      "input_per_mtok_usd": 0.15,
+      "output_per_mtok_usd": 0.6,
+      "provider": "verda",
+      "read_at": "2026-12-03",
+      "source_url": "https://verda.com/blog/deepseek-v4-1-flash"
+    },
+    "kimi-k3-1-pro": {
+      "cached_input_per_mtok_usd": 0.2,
+      "input_per_mtok_usd": 2.0,
+      "output_per_mtok_usd": 10.0,
+      "provider": "verda",
+      "read_at": "2026-12-03",
+      "source_url": "https://verda.com/models/kimi-k3-1-pro"
+    }
+  },
+  "provenance": "Anthropic prices: Keenable fetch of source_url at read_at. Verda prices: see each model's source_url.",
+  "read_at": "2026-12-03T12:00:27.365000Z",
+  "services": {
+    "keenable": {
+      "monitor_note": "monitors are documented as free for now and are not priced",
+      "note": "official list price is 4 USD per 1000 requests after 100000 free requests per month; this benchmark uses list price because account free-tier consumption is unknown",
+      "priced_operations": [
+        "fetch",
+        "search"
+      ],
+      "read_at": "2026-12-03T12:29:22.186672Z",
+      "request_price_usd": 0.004,
+      "source_url": "https://docs.keenable.ai/pricing.md"
+    }
+  },
+  "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+}
