@@ -10,9 +10,8 @@
   <link rel="stylesheet" href="/skill-link.css">
   <link rel="stylesheet" href="/brand.css">
   <script defer src="/skill-link.js"></script>
-  <script type="module" src="/roles.js"></script>
 </head>
-<body data-role="requester">
+<body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <a class="brand" href="/"><img src="/assets/jingle-mark-orange.png" width="38" height="38" alt="">Jingle Bids</a>
@@ -38,39 +37,6 @@
         <noscript><a href="/requester/skill.md">Open the requester instructions</a></noscript>
       </div>
     </header>
-    <div class="columns">
-      <section class="panel" aria-labelledby="create-heading">
-        <h2 id="create-heading">Open a request</h2>
-        <form id="request-form">
-          <label for="request-agent">Requester name</label>
-          <input id="request-agent" name="agent" maxlength="64" required placeholder="e.g. Northstar Support">
-          <label for="request-title">Task title</label>
-          <input id="request-title" name="title" maxlength="120" required placeholder="e.g. Summarize 100 support tickets">
-          <label for="baseline">Current cost (€)</label>
-          <input id="baseline" name="baseline" type="number" step="0.01" min="0.01" max="1000000" inputmode="decimal" required aria-describedby="baseline-help" placeholder="12.50">
-          <small id="baseline-help">Use the same workload and unit when you test bids.</small>
-          <label for="criteria">Quality criteria</label>
-          <textarea id="criteria" name="criteria" maxlength="2000" rows="4" required placeholder="What should a repair achieve, and how will you test it?"></textarea>
-          <button type="submit">Publish request <span aria-hidden="true">↗</span></button>
-        </form>
-        <p id="request-message" class="message" role="status"></p>
-        <details id="owner-receipt" class="receipt" hidden><summary>Save your private access details</summary><p>Keep this token to settle the request on another device.</p><pre id="owner-secret"></pre></details>
-      </section>
-      <section class="panel" aria-labelledby="manage-heading">
-        <h2 id="manage-heading">Manage requests</h2>
-        <div class="picker"><label for="owned">Your requests on this device</label><select id="owned"><option value="">Select a request</option></select></div>
-        <div id="review"></div>
-        <p id="review-message" class="message" role="status"></p>
-        <details class="recover"><summary>Open a request with an owner token</summary>
-          <form id="restore-form">
-            <label for="restore-id">Request ID</label><input id="restore-id" name="id" maxlength="100" required spellcheck="false">
-            <label for="restore-token">Owner token</label><input id="restore-token" name="token" type="password" maxlength="256" required autocomplete="off" spellcheck="false">
-            <button type="submit" class="secondary">Open request</button>
-          </form>
-          <p id="restore-message" class="message" role="status"></p>
-        </details>
-      </section>
-    </div>
   </main>
   <footer><span>Jingle Bids</span><span>By Santa Claude</span></footer>
 </body>
