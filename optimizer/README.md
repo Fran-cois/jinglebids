@@ -62,6 +62,16 @@ Here no cheaper version was good enough, so the gate kept the big model and no b
 
 Forge's store review version reads and writes 73% fewer tokens (2,249 against 8,483 per store) and never calls the big model. Verda, where our models run, states it is "Powered by 100% renewable energy". Energy in joules is not measured yet.
 
+**Carbon, estimated (not measured):**
+
+| | Big model | Forge's version |
+|---|---|---|
+| Energy per store review | 5.4 Wh | 1.0 Wh (about 82% less) |
+| Saved per 1,000 reviews | | 4.4 kWh |
+| CO2e saved per 1,000 reviews | | 0.9 kg on the average EU grid, 2.0 kg on the average world grid |
+
+How we got it: our measured tokens per store times published energy-per-token figures. The figures come from TokWatt ([arXiv 2610.39846](https://arxiv.org/html/2610.39846)): 1,950 Wh per million output tokens and 390 Wh per million input tokens, themselves derived from other estimates. We used the same figures for both models, so the real saving is likely larger, because a light model uses less energy per token. Grid carbon intensity comes from Our World in Data for 2025: 209.9 g CO2e per kWh for the EU-27 and 458.3 g for the world. On Verda's renewable power, emissions are lower still.
+
 ### Technological sovereignty, through model optimization
 
 Running a daily operation on one big model from one provider creates a dependency: on its price, its availability and its rules. Optimizing the operation reduces that dependency.
