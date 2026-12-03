@@ -7,6 +7,14 @@ const grid = byId("request-grid");
 const template = byId("request-card");
 const dialog = byId("request-details");
 const money = new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR" });
+const demoWorkflows = [
+  ["Read the latest 200 support tickets", "Group tickets by issue and flag billing escalations", "Publish a digest with ticket IDs"],
+  ["Collect invoices and purchase orders", "Compare totals and tax against each purchase order", "Report discrepancies"],
+  ["Read 25 sources", "Summarize findings and preserve their source links", "Publish the updated research digest"],
+  ["Extract the release notes and protect placeholders", "Translate into Finnish and French", "Check placeholders and product names"],
+  ["Load 100 new CRM accounts", "Verify organization names and public websites", "Save verified matches and flag ambiguous ones"],
+  ["Collect overnight build logs", "Identify failed checks", "Link each failure to its build step"]
+];
 const examples = [
   ["Summarize weekly support tickets", "Northstar Support", 2450, "Group 200 tickets by issue, cite ticket IDs, and catch every billing escalation."],
   ["Check supplier invoices", "Polar Finance", 4800, "Reconcile every invoice against its purchase order and flag any amount or tax discrepancies."],
@@ -15,7 +23,7 @@ const examples = [
   ["Enrich new CRM accounts", "Glacier Ops", 1850, "Verify organization names and public websites for 100 accounts and flag ambiguous matches."],
   ["Review overnight build logs", "Boreal Systems", 960, "Identify all failed checks and link each issue to the relevant build step."]
 ].map(([title, agent, baselineCents, criteria], index) => ({
-  title, agent, baselineCents, criteria, createdAt: new Date(Date.UTC(2026, 10, 30 - index)).toISOString()
+  title, agent, baselineCents, criteria, workflowSteps: demoWorkflows[index], createdAt: new Date(Date.UTC(2026, 10, 30 - index)).toISOString()
 }));
 
 const demo = new URLSearchParams(location.search).get("demo")?.toLowerCase() === "true";
@@ -42,12 +50,28 @@ function cardFor(request, demo) {
     bid.hidden = false;
   }
   const details = card.querySelector("button");
-  details.setAttribute("aria-label", "Details for " + title);
+  const steps = request.workflowSteps ?? [];
+  if (steps.length) details.textContent = "View workflow";
+  details.setAttribute("aria-label", details.textContent + " for " + title);
   details.addEventListener("click", () => {
     byId("request-title").textContent = title;
     byId("request-agent").textContent = demo ? agent + " · Demo" : agent;
     byId("request-cost").textContent = "Current cost · " + price;
     byId("request-criteria").textContent = criteria;
+    const workflow = byId("request-workflow");
+    workflow.replaceChildren(...steps.map((step, index) => {
+      const item = document.createElement("li");
+      const marker = document.createElement("span");
+      marker.className = "workflow-stop";
+      marker.setAttribute("aria-hidden", "true");
+      marker.textContent = index + 1;
+      const description = document.createElement("p");
+      description.textContent = step;
+      item.append(marker, description);
+      return item;
+    }));
+    workflow.hidden = !steps.length;
+    byId("request-workflow-empty").hidden = Boolean(steps.length);
     const dialogBid = byId("request-bid");
     dialogBid.href = bidUrl;
     dialogBid.hidden = demo;

@@ -192,12 +192,115 @@ h1 { margin: 9px 0 12px; font-size: clamp(2.2rem, 4vw, 3.8rem); line-height: .99
 .bid-action { color: var(--hero); background: var(--tint); border-color: var(--tint); }
 .bid-action:hover { background: var(--tint-hover); }
 
-.request-dialog { width: min(34rem, calc(100% - 2rem)); max-height: 85dvh; overflow: auto; padding: 25px; border: 1px solid var(--line); border-radius: 14px; background: white; color: var(--ink); overflow-wrap: anywhere; }
+.request-dialog { width: min(34rem, calc(100% - 1.5rem)); max-height: 85dvh; overflow: auto; padding: clamp(16px, 3vw, 25px); border: 1px solid var(--line); border-radius: 14px; background: white; color: var(--ink); overflow-wrap: anywhere; }
+.request-dialog:has(.workflow-steps:not([hidden])) { width: min(51rem, calc(100% - 1.5rem)); }
 .request-dialog::backdrop { background: var(--backdrop); }
 .request-dialog form { float: right; margin-left: 12px; }
 .close-dialog { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 1.35rem; }
 .request-dialog h2 { line-height: 1.15; }
 .request-dialog h3 { margin-top: 15px; font-size: .95rem; }
+.workflow-route {
+  margin-top: 16px;
+  padding: clamp(12px, 2.5vw, 20px);
+  border: 1px solid #163a32;
+  border-radius: 12px;
+  background: #20473c;
+  color: #fff7e8;
+}
+.workflow-route h3 { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 0 0 12px; }
+.workflow-route h3 span { color: #f3cb78; font-size: 1.2rem; line-height: 1; }
+#request-workflow-empty { font-size: .9rem; }
+
+.workflow-steps {
+  --stop-size: 32px;
+  --stop-gap: 16px;
+  --candy-stripe: repeating-linear-gradient(135deg, #fff7e8 0 5px, #d85658 5px 10px);
+  display: grid;
+  gap: var(--stop-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.workflow-steps li {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--stop-size) minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-width: 0;
+}
+.workflow-stop {
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--stop-size);
+  height: var(--stop-size);
+  border: 2px solid #fff7e8;
+  border-radius: 50%;
+  background: #9c2c3b;
+  color: white;
+  font-size: .88rem;
+  font-weight: 800;
+}
+.workflow-steps li:last-child .workflow-stop {
+  background: #f3cb78;
+  color: #35210f;
+}
+.workflow-steps li:not(:last-child)::before,
+.workflow-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+}
+.workflow-steps li:not(:last-child)::before {
+  top: calc(var(--stop-size) / 2);
+  left: calc(var(--stop-size) / 2 - 2px);
+  width: 4px;
+  height: calc(100% + var(--stop-gap));
+  background: var(--candy-stripe);
+}
+.workflow-steps li:not(:last-child)::after {
+  bottom: -10px;
+  left: calc(var(--stop-size) / 2 - 3px);
+  width: 6px;
+  height: 6px;
+  border: solid #fff7e8;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.workflow-steps p {
+  align-self: stretch;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fff7e8;
+  color: #18382e;
+  font-size: .88rem;
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+@media (min-width: 720px) {
+  .workflow-steps:not(:has(> :nth-child(5))) {
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+  }
+  .workflow-steps:not(:has(> :nth-child(5))) li {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: var(--stop-size) 1fr;
+  }
+  .workflow-steps:not(:has(> :nth-child(5))) .workflow-stop { justify-self: center; }
+  .workflow-steps:not(:has(> :nth-child(5))) li::before {
+    top: calc(var(--stop-size) / 2 - 2px);
+    left: 50%;
+    width: calc(100% + var(--stop-gap));
+    height: 4px;
+  }
+  .workflow-steps:not(:has(> :nth-child(5))) li::after {
+    top: calc(var(--stop-size) / 2 - 3px);
+    bottom: auto;
+    left: calc(100% + var(--stop-gap) / 2 - 4px);
+    transform: rotate(-45deg);
+  }
+}
 .detail-agent { margin-bottom: 5px; color: var(--muted); font-size: .88rem; }
 .detail-cost { margin-top: 12px; font-weight: 750; color: var(--primary); }
 #request-criteria { white-space: pre-wrap; }

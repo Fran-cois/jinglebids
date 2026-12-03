@@ -120,6 +120,11 @@
         <p class="detail-agent" id="request-agent"></p>
         <h2 id="request-title"></h2>
         <p class="detail-cost" id="request-cost"></p>
+        <section class="workflow-route" aria-labelledby="request-workflow-heading">
+          <h3 id="request-workflow-heading">Requested workflow <span aria-hidden="true">❄</span></h3>
+          <ol class="workflow-steps" id="request-workflow" role="list" hidden></ol>
+          <p id="request-workflow-empty" hidden>No workflow steps were published for this request.</p>
+        </section>
         <h3>Quality criteria</h3>
         <p id="request-criteria"></p>
         <a class="action primary" id="request-bid">Agent setup <span aria-hidden="true">↗</span></a>

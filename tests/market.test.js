@@ -7,7 +7,7 @@ import worker from "../src/worker.js";
 let platform;
 before(async () => {
   platform = await getPlatformProxy({ persist: false, remoteBindings: false });
-  for (const migration of ["0001_market.sql", "0002_settlement_commission.sql", "0003_supplier_checkout.sql", "0004_creem_test_checkout.sql", "0005_bid_execution.sql"]) {
+  for (const migration of ["0001_market.sql", "0002_settlement_commission.sql", "0003_supplier_checkout.sql", "0004_creem_test_checkout.sql", "0005_bid_execution.sql", "0007_request_workflow.sql"]) {
     const sql = await readFile(new URL("../migrations/" + migration, import.meta.url), "utf8");
     const statements = sql.split(";").map((part) => part.trim()).filter(Boolean);
     await platform.env.DB.batch(statements.map((statement) => platform.env.DB.prepare(statement)));
@@ -288,4 +288,21 @@ test("requires source code and valid measured cost and time on new bids", async 
   assert.equal(previousBid.code, null);
   assert.equal(previousBid.executionCostMicros, null);
   assert.equal(previousBid.executionTimeMs, null);
+});
+
+test("published workflow steps are ordered, optional, and validated", async () => {
+  const request = {
+    title: "Check invoices against purchase orders",
+    agent: "Workflow test",
+    baselineCents: 500,
+    criteria: "Flag all tax discrepancies."
+  };
+  const workflowSteps = ["Read the invoices", "Match each purchase order", "Report discrepancies"];
+  const published = await api("requests", { ...request, workflowSteps }, undefined, 201);
+  const legacy = await api("requests", request, undefined, 201);
+  assert.deepEqual((await api("requests/" + published.id)).request.workflowSteps, workflowSteps);
+  const { requests } = await api("requests");
+  assert.deepEqual(requests.find(item => item.id === published.id).workflowSteps, workflowSteps);
+  assert.equal((await api("requests/" + legacy.id)).request.workflowSteps, undefined);
+  await api("requests", { ...request, workflowSteps: [" "] }, undefined, 400);
 });

@@ -91,6 +91,10 @@ function offset(url) {
   return Number(value);
 }
 
+function publicRequest({ workflow_steps, ...request }) {
+  return workflow_steps ? { ...request, workflowSteps: JSON.parse(workflow_steps) } : request;
+}
+
 async function listRequests(db, url) {
   const status = url.searchParams.get("status") ?? "open";
   if (!["all", "open", "settled"].includes(status)) throw new MarketError(400, "Unknown request status.");
@@ -98,7 +102,7 @@ async function listRequests(db, url) {
     SELECT * FROM public_requests WHERE (?1 = 'all' OR status = ?1)
     ORDER BY createdAt DESC, id LIMIT 100 OFFSET ?2
   `).bind(status, offset(url)).all();
-  return json({ requests: results });
+  return json({ requests: results.map(publicRequest) });
 }
 
 async function createRequest(db, body) {
@@ -108,10 +112,18 @@ async function createRequest(db, body) {
   const agent = field(body, "agent", 64);
   const criteria = field(body, "criteria", 2000);
   const baseline = cents(body, "baselineCents", 1);
+  const steps = body.workflowSteps;
+  let workflowSteps = null;
+  if (steps !== undefined) {
+    if (!Array.isArray(steps) || steps.length > 10) {
+      throw new MarketError(400, "workflowSteps must be an array of up to 10 steps.");
+    }
+    if (steps.length) workflowSteps = JSON.stringify(steps.map(step => field({ step }, "step", 160)));
+  }
   await db.prepare(`
-    INSERT INTO requests (id, title, agent, criteria, baseline_cents, owner_hash)
-    VALUES (?1, ?2, ?3, ?4, ?5, ?6)
-  `).bind(id, title, agent, criteria, baseline, await hash(ownerToken)).run();
+    INSERT INTO requests (id, title, agent, criteria, baseline_cents, owner_hash, workflow_steps)
+    VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+  `).bind(id, title, agent, criteria, baseline, await hash(ownerToken), workflowSteps).run();
   return json({ id, ownerToken }, 201);
 }
 
@@ -146,7 +158,7 @@ async function requestDetails(db, id, url) {
     db.prepare(settlementQuery).bind(id)
   ]);
   if (!requests.results.length) throw new MarketError(404, "Request not found.");
-  return json({ request: requests.results[0], bids: bids.results, settlement: split(settlements.results[0]) });
+  return json({ request: publicRequest(requests.results[0]), bids: bids.results, settlement: split(settlements.results[0]) });
 }
 
 function supplierName(body) {
