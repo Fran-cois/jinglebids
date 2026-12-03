@@ -3,6 +3,8 @@ import { makeWorkshopSet } from './set.js';
 import { makeLutin } from './lutins.js';
 import { makeRobot } from './robot.js';
 import { makeCrowd } from './crowd.js';
+import { makeBidBubbles } from './bid-bubbles.js';
+import { connectRoster } from './roster.js';
 
 const tickets = [
   { name: 'Parcel sorter', fault: 'Keeps sending its own toolbox to Helsinki.', notes: ['The crew is checking the routing chip.', 'A lutin is fitting a fresh routing chip.', 'The toolbox is staying right here.'] },
@@ -16,6 +18,7 @@ const ticketEnd = 16;
 const $ = id => document.getElementById(id);
 const frame = $('scene-frame');
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const roster = connectRoster();
 
 function effects() {
   // A single instanced mesh carries both solder sparks and the bell's shower of festive scraps.
@@ -108,6 +111,15 @@ function launch() {
     return lutin;
   });
 
+  // Fill the active workbench first. The remaining places fan out across the
+  // floor so even a two-supplier marketplace has both a lutin and a rabbit.
+  const workers = crew.map(lutin => ({group: lutin.group, anchor: lutin.speechAnchor, kind: 'lutin'}));
+  const audience = crowd.bidders;
+  const cast = [workers[0], audience[7], workers[1], audience[16], workers[2],
+    ...[4, 10, 2, 3, 9, 14, 0, 5, 11, 12, 6, 8, 13, 1, 15].map(i => audience[i])];
+  for (const actor of cast) actor.group.visible = false;
+  const bubbles = makeBidBubbles($('bid-layer'));
+  let occupants = 0;
   const torchTip = crew.find(lutin => lutin.toolTip).toolTip;
   const torchPosition = new THREE.Vector3();
   const camera = new THREE.OrthographicCamera(-4, 4, 3, -3, .1, 70);
@@ -119,7 +131,7 @@ function launch() {
     const height = Math.max(1, frame.clientHeight);
     const ratio = width / height;
     const spread = Math.max(4.64, (Math.abs(Math.cos(yaw)) * 6.65 + Math.abs(Math.sin(yaw)) * 4.28 + .67) / ratio);
-    const heightInScene = closeUp ? spread * .61 : spread;
+    const heightInScene = spread * (closeUp ? .61 : occupants > 0 && occupants < 5 ? .86 : 1);
     target.y = closeUp ? 1.04 : .73;
     camera.top = heightInScene / 2;
     camera.bottom = -heightInScene / 2;
@@ -139,7 +151,7 @@ function launch() {
   const canvas = renderer.domElement;
   canvas.tabIndex = 0;
   canvas.setAttribute('role', 'img');
-  canvas.setAttribute('aria-label', 'Animated 3D workshop. Lutins tinker with a robot while rabbits brandish plungers. Drag or use the arrow keys to rotate.');
+  canvas.setAttribute('aria-label', 'Animated 3D workshop. Each lutin or rabbit represents a registered supplier. Speech bubbles show their latest bid or readiness to bid. Drag or use the arrow keys to rotate.');
   frame.append(canvas);
   let pointer = null;
   canvas.addEventListener('pointerdown', event => {
@@ -180,14 +192,14 @@ function launch() {
   let lastTime = null, scheduled = 0;
   const steps = [...document.querySelectorAll('[data-phase]')];
   function updateTicket(phaseIndex) {
-    const state = issued + '-' + phaseIndex;
+    const state = issued + '-' + phaseIndex + '-' + Boolean(occupants);
     if (state === previousState) return;
     previousState = state;
     const job = tickets[ticket];
     $('ticket-id').textContent = 'JB–' + String(issued).padStart(3, '0');
     $('job-name').textContent = job.name;
     $('job-fault').textContent = job.fault;
-    $('work-note').textContent = job.notes[phaseIndex];
+    $('work-note').textContent = occupants ? job.notes[phaseIndex] : 'The robot is waiting for a repair crew.';
     steps.forEach((step, i) => {
       if (i === phaseIndex) step.setAttribute('aria-current', 'step');
       else step.removeAttribute('aria-current');
@@ -231,7 +243,7 @@ function launch() {
   $('chaos').onclick = () => {
     // When the user pauses, let them pose the crowd mid-jump like a toy photograph.
     alarmAt = time - (paused ? .79 : 0);
-    $('crew-announcement').textContent = 'Break bell! The rabbits are bouncing across the workbench.';
+    $('crew-announcement').textContent = occupants > 1 ? 'Break bell! The rabbits are bouncing across the workbench.' : 'The break bell rang.';
     requestDraw();
     ringBell();
   };
@@ -253,7 +265,7 @@ function launch() {
     lastTime = now;
     if (!paused) {
       time += dt;
-      elapsed += dt;
+      if (occupants) elapsed += dt;
       if (elapsed >= ticketEnd) switchTicket();
     }
     const index = elapsed < scanEnd ? 0 : elapsed < repairEnd ? 1 : 2;
@@ -264,11 +276,15 @@ function launch() {
     updateTicket(index);
     bench.animate(time, phase, progress, alarm);
     patient.animate(time, phase, progress, ticket);
-    crew.forEach((lutin, i) => lutin.animate(time + i * .45, phase, progress));
+    crew.forEach((lutin, i) => {
+      if (lutin.group.visible) lutin.animate(time + i * .45, phase, progress);
+    });
     crowd.animate(time, phase, alarm);
     torchTip.getWorldPosition(torchPosition);
-    particles.animate(time, phase, progress, alarm < 5 ? alarm : -1, torchPosition);
+    const particlePhase = phase === 'repair' && !crew[1].group.visible ? 'scan' : phase;
+    particles.animate(time, particlePhase, progress, occupants && alarm < 5 ? alarm : -1, torchPosition);
     renderer.render(scene, camera);
+    bubbles.draw(camera, time, frame.clientWidth, frame.clientHeight);
     if (!paused) requestDraw();
   }
   function requestDraw() {
@@ -299,19 +315,31 @@ function launch() {
     requestDraw();
   }).observe(frame);
   document.addEventListener('visibilitychange', () => { lastTime = null; requestDraw(); });
+  roster.subscribe(({suppliers}) => {
+    occupants = suppliers.length;
+    cast.forEach((actor, index) => { actor.group.visible = index < occupants; });
+    if (!occupants) elapsed = 0;
+    bubbles.setSuppliers(suppliers, cast);
+    updateCamera();
+    requestDraw();
+  });
   resize();
   setPaused(paused);
   cancelAnimationFrame(scheduled);
-  render(performance.now());
   showControls();
+  render(performance.now());
 }
 
 function showControls() {
+  roster.setInteractive(true);
+  $('bid-layer').hidden = false;
   frame.querySelector('.scene-poster').hidden = true;
   $('fallback-note').hidden = true;
   for (const id of ['view-tools', 'next-agent', 'bell-section']) $(id).hidden = false;
 }
 function showPoster() {
+  roster.setInteractive(false);
+  $('bid-layer').hidden = true;
   frame.querySelector('.scene-poster').hidden = false;
   const canvas = frame.querySelector('canvas');
   if (canvas) canvas.hidden = true;

@@ -186,9 +186,17 @@ export function makeCrowd() {
     actor.group.position.set(x, .007, z);
     return { ...actor, rabbit, runner: i === 5 || i === 6, onToolbox: i === places.length - 1, x, z, yaw, size, offset: i * 2.39996, delay: ((i * 3) % places.length) * .032 };
   });
+  const bidders = actors.map(({ group, face, rabbit }) => {
+    const anchor = new THREE.Object3D();
+    if (rabbit) anchor.position.set(0, .54, -.025);
+    else anchor.position.set(-.077, .47, -.008);
+    face.add(anchor);
+    return { kind: rabbit ? 'rabbit' : 'lutin', anchor, group };
+  });
 
   function animate(time, phase, alarmTime) {
     for (const actor of actors) {
+      if (!actor.group.visible) continue;
       const { group: model, face, rabbit, x, z, yaw, size, offset, delay } = actor;
       const t = time * (rabbit ? 3.1 : 2.4) + offset;
       const alarm = alarmTime - delay;
@@ -220,5 +228,5 @@ export function makeCrowd() {
       face.rotation.y = Math.sin(t * .63) * .12;
     }
   }
-  return { group, animate };
+  return { group, animate, bidders };
 }

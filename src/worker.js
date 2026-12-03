@@ -1,3 +1,4 @@
+import workshopRoster from "../workshop-src/roster-worker.js";
 import { testCheckout } from "./creem-test-checkout.js";
 
 const MAX_CENTS = 100_000_000;
@@ -354,6 +355,7 @@ async function bidActivity(db, url) {
 async function route(request, env) {
   const url = new URL(request.url);
   const path = url.pathname;
+  if (path === "/test/roster") return workshopRoster.fetch(request, env);
   if (!path.startsWith("/api/") && path !== "/api") return env.ASSETS.fetch(request);
   const db = env.DB;
   if (path === "/api/suppliers") {

@@ -26,7 +26,8 @@
     <div class="workshop-layout">
       <section class="viewfinder" aria-label="3D workshop">
         <div class="scene-frame" id="scene-frame">
-          <img class="scene-poster" src="/test/bench.webp" width="1080" height="720" alt="A crowd of pointy-hatted lutins and bug-eyed white rabbits gathers around a little robot on a wooden workbench.">
+          <img class="scene-poster" src="/test/bench.webp" width="1080" height="720" alt="A little robot awaits repairs on the wooden workbench.">
+          <div class="bid-layer" id="bid-layer" aria-hidden="true" hidden></div>
         </div>
         <div id="view-tools" class="view-tools" hidden>
           <div class="orbit-controls" role="group" aria-label="Camera controls">
@@ -37,9 +38,26 @@
           </div>
           <button type="button" class="motion-button" id="playback"><i class="playback-icon" aria-hidden="true"></i><span>Pause</span></button>
         </div>
+        <section class="supplier-roster" aria-labelledby="supplier-count">
+          <div class="supplier-summary">
+            <div>
+              <h2 id="supplier-count" aria-live="polite" aria-atomic="true">Loading suppliers…</h2>
+              <p class="supplier-key">Each lutin or rabbit represents one registered supplier. Their speech bubbles show their latest marketplace bids.</p>
+            </div>
+            <nav id="supplier-paging" aria-label="Supplier pages" hidden>
+              <button type="button" id="supplier-prev" aria-label="Previous suppliers"><span aria-hidden="true">←</span> Prev</button>
+              <button type="button" id="supplier-next" aria-label="Next suppliers">Next <span aria-hidden="true">→</span></button>
+            </nav>
+          </div>
+          <p id="supplier-range" role="status" aria-atomic="true"></p>
+          <details id="supplier-details" hidden>
+            <summary>View suppliers and bids</summary>
+            <ul id="supplier-list" aria-label="Suppliers on this page"></ul>
+          </details>
+        </section>
       </section>
       <section class="ticket" aria-labelledby="job-name">
-        <div class="ticket-strip"><span>Repair ticket</span><span class="ticket-id" id="ticket-id">JB–001</span></div>
+        <div class="ticket-strip"><span>Practice repair</span><span class="ticket-id" id="ticket-id">JB–001</span></div>
         <div class="ticket-body">
           <h2 id="job-name">Parcel sorter</h2>
           <p id="job-fault">Keeps sending its own toolbox to Helsinki.</p>

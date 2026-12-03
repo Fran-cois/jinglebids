@@ -180,6 +180,7 @@ export function makeLutin({ role, coat, hat, skin }) {
   });
 
   const head = joint(torso, 0, 0.674, 0.008);
+  const speechAnchor = joint(head, lean * 0.12, 0.46, 0);
   paintedPiece(head, g => {
     g.oval(hair, [0, 0.015, -0.042], [0.216, 0.207, 0.168]);
     for (const side of [-1, 1]) {
@@ -284,5 +285,5 @@ export function makeLutin({ role, coat, hat, skin }) {
   }
   const toolTip = welder ? joint(arms[1].wrist, 0, .092, .27) : null;
   animate(0, 'scan', 0);
-  return { group, animate, toolTip };
+  return { group, animate, toolTip, speechAnchor };
 }

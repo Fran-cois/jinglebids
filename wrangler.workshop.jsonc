@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "jinglebids-lutin-workshop",
+  "main": "./workshop-src/roster-worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "preview_urls": false,
@@ -14,6 +15,15 @@
   },
   "assets": {
     "directory": "./.wrangler/workshop-route",
+    "binding": "ASSETS",
+    "run_worker_first": ["/test/roster"],
     "html_handling": "drop-trailing-slash"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jinglebids-market",
+      "database_id": "ef829fce-043d-47ce-bf2c-40f43227993a"
+    }
+  ]
 }

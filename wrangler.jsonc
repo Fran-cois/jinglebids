@@ -13,7 +13,7 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"],
+    "run_worker_first": ["/api/*", "/test/roster"],
     "html_handling": "force-trailing-slash"
   },
   "d1_databases": [
