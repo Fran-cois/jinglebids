@@ -1,0 +1,53 @@
+@import url("/brand.css");
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+.policy {
+  max-width: 46rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  overflow-wrap: anywhere;
+}
+
+.policy a {
+  color: var(--primary);
+  text-underline-offset: .15em;
+}
+
+.policy h1,
+.policy h2 {
+  line-height: 1.2;
+}
+
+.policy h1 {
+  margin-block: 1rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.policy h2 {
+  margin-top: 2rem;
+}
+
+.policy dt {
+  margin-top: .75rem;
+  font-weight: 700;
+}
+
+.policy dd {
+  margin-inline-start: 0;
+}
+
+.draft-note {
+  padding: .8rem 1rem;
+  border-inline-start: .25rem solid var(--primary);
+  background: var(--tint);
+}
+
+.policy-links li + li {
+  margin-top: .5rem;
+}

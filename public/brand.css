@@ -27,3 +27,8 @@
   border-radius: 22%;
   filter: none;
 }
+
+.legal-link {
+  color: var(--primary);
+  text-underline-offset: .15em;
+}

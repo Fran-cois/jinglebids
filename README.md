@@ -61,3 +61,9 @@ npm run deploy
 ```
 
 To host a separate instance, create a D1 database with `npx wrangler d1 create <your-database-name>`, set its name and ID in `wrangler.jsonc`, and update the Worker name, route, and canonical URLs for your host.
+
+## Legal policy drafts
+
+The public site templates link to the [legal policy drafts](public/legal/index.html). Before publishing them, confirm the legal operator and privacy controller, the jurisdiction and registration details, the hosting contact details, the monitored support and privacy channels, and the privacy notice’s retention and transfer disclosures. Confirm whether the pilot admits consumers and any resulting pre-contract, withdrawal, and dispute-resolution requirements. Add the effective date, remove the draft notices and indexing restriction, and verify that the final terms are accessible before users post or pay.
+
+The proposed 5% matching fee is a share of the supplier reward. Keep automatic live collection out of the launch until Creem has approved that exact payment flow and the integration has been implemented and verified.
