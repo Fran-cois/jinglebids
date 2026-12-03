@@ -1,0 +1,74 @@
+.revenue-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+[data-revenue-example] {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  gap: 1.25rem clamp(1.5rem, 5vw, 4rem);
+  margin-top: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-revenue-example] p { margin: 0; }
+.revenue-assumptions p { max-width: 56ch; }
+.revenue-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  margin-top: 1rem;
+}
+.revenue-controls label {
+  display: grid;
+  gap: .3rem;
+  margin: 0;
+  color: var(--hero);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.revenue-controls select {
+  width: auto;
+  min-height: 2.5rem;
+  padding: .3rem .6rem;
+  border: 1px solid var(--field-border);
+  border-radius: 6px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+.revenue-breakdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .93rem;
+  text-align: left;
+}
+.revenue-breakdown th, .revenue-breakdown td { padding: .4rem .45rem; }
+.revenue-breakdown caption {
+  margin-bottom: .45rem;
+  color: var(--hero);
+  font-weight: 700;
+  text-align: left;
+}
+.revenue-breakdown tbody small {
+  display: block;
+  margin: 0;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 450;
+}
+.revenue-breakdown thead th {
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 650;
+  border-bottom: 1px solid var(--line);
+}
+.revenue-breakdown tbody th { font-weight: 550; }
+.revenue-breakdown tr > :nth-child(n+2) { text-align: right; }
+.revenue-breakdown td { white-space: nowrap; }
+.revenue-breakdown tr > :last-child { background: var(--tint); color: var(--hero); font-weight: 750; }
+.revenue-breakdown .revenue-note { margin-top: .7rem; color: var(--muted); font-size: .82rem; }
+@media (max-width: 700px) {
+  [data-revenue-example] { grid-template-columns: 1fr; }
+}
