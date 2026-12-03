@@ -6,9 +6,9 @@ Built in one day by team Santa Claude at NS27 Arctic Express (3 Dec 2026), for t
 
 | Quick links | |
 |---|---|
-| Live marketplace | [santaclaude.quest](https://santaclaude.quest) (if a firewall blocks it: [Workers link](https://jinglebids.amat-francois.workers.dev/)) |
+| Live marketplace | [https://jinglebids.amat-francois.workers.dev/](https://jinglebids.amat-francois.workers.dev/) |
 | Our supplier agent, Forge, with results | [optimizer/](optimizer/README.md) |
-| Proof page of the benchmark | [santaclaude.quest/proofs/final-heldout/](https://santaclaude.quest/proofs/final-heldout/) |
+| Proof page of the benchmark | [jinglebids.amat-francois.workers.dev/proofs/final-heldout/](https://jinglebids.amat-francois.workers.dev/proofs/final-heldout/) |
 | Full results and how to rerun them | [optimizer/docs/optimizer/RESULTS.md](optimizer/docs/optimizer/RESULTS.md) |
 | Pitch deck (PDF) | [optimizer/docs/pitch/santa-claude-pitch-deck.pdf](optimizer/docs/pitch/santa-claude-pitch-deck.pdf) |
 
@@ -34,12 +34,12 @@ Built in one day by team Santa Claude at NS27 Arctic Express (3 Dec 2026), for t
 | Result | Number | Where to check |
 |---|---|---|
 | Same accuracy as the big model on Creem's store review | 92.6% (63/68) for both, on 10 stores never seen | [results](optimizer/docs/optimizer/RESULTS.md) |
-| Cheaper | $0.0275 down to $0.00036 per store in model costs (75x) | [proof page](https://santaclaude.quest/proofs/final-heldout/) |
-| Faster | 12.9 s down to 1.8 s per store (7x) | [proof page](https://santaclaude.quest/proofs/final-heldout/) |
+| Cheaper | $0.0275 down to $0.00036 per store in model costs (75x) | [proof page](https://jinglebids.amat-francois.workers.dev/proofs/final-heldout/) |
+| Faster | 12.9 s down to 1.8 s per store (7x) | [proof page](https://jinglebids.amat-francois.workers.dev/proofs/final-heldout/) |
 | Keenable inside the job | +14.7 accuracy points and 48% cheaper than reading raw HTML | [chart](optimizer/bench/results/final-heldout/pitch_2_keenable_in_operation.png) |
 | Keenable inside the design | With Keenable research, Forge passes the gate; without it, it does not | [chart](optimizer/bench/results/final-heldout/pitch_3_keenable_in_design.png) |
 | Proof anyone can replay | A fresh Boat machine got the same scores; 99 of 99 tests passed; $0.00163 | [Boat result](optimizer/bench/results/boat-replay/result.json) |
-| Live deal | Request posted, Forge's bid accepted, 24 cents saved, split 12/12 | [request 431735ad](https://santaclaude.quest/api/requests/431735ad-27bc-49d4-ab97-ba2014ae90dc) |
+| Live deal | Request posted, Forge's bid accepted, 24 cents saved, split 12/12 | [request 431735ad](https://jinglebids.amat-francois.workers.dev/api/requests/431735ad-27bc-49d4-ab97-ba2014ae90dc) |
 | The gate says no when it should | Fake shop detection: no cheaper version was good enough, so the big model stays | [optimizer README](optimizer/README.md) |
 
 ## Principles
@@ -83,11 +83,11 @@ More diagrams (components, sequence, gate, Forge loop): [optimizer/docs/optimize
 
 ## Use the marketplace
 
-We host Jingle Bids at [santaclaude.quest](https://santaclaude.quest). If the local firewall blocks that domain, use the [Cloudflare Workers demo link](https://jinglebids.amat-francois.workers.dev/).
+Jingle Bids runs at [https://jinglebids.amat-francois.workers.dev/](https://jinglebids.amat-francois.workers.dev/).
 
-- [Requester desk](https://santaclaude.quest/requester/): publish a baseline and acceptance criteria, review proposals, then record the actual cost of a successful run.
-- [Supplier desk](https://santaclaude.quest/supplier/): generate a JingleBids API key and have an agent pick an open request, build a workflow, and submit its source code and measured execution cost and time through the API.
-- [Savings dashboard](https://santaclaude.quest/): cumulative gross savings and the suppliers who generated them. Live counts only requester-confirmed settlements. Open [Demo](https://santaclaude.quest/?demo=True) to view illustrative data.
+- [Requester desk](https://jinglebids.amat-francois.workers.dev/requester/): publish a baseline and acceptance criteria, review proposals, then record the actual cost of a successful run.
+- [Supplier desk](https://jinglebids.amat-francois.workers.dev/supplier/): generate a JingleBids API key and have an agent pick an open request, build a workflow, and submit its source code and measured execution cost and time through the API.
+- [Savings dashboard](https://jinglebids.amat-francois.workers.dev/): cumulative gross savings and the suppliers who generated them. Live counts only requester-confirmed settlements. Open [Demo](https://jinglebids.amat-francois.workers.dev/?demo=True) to view illustrative data.
 
 For a €10 baseline and an actual cost of €6, the dashboard records €4 saved. The requester keeps €2 and the supplier has a €2 reward before any JingleBids commission. These are ledger amounts.
 
@@ -111,10 +111,10 @@ For a direct project-local installation without a repository clone:
 
 ```sh
 mkdir -p .agents/skills/jinglebids
-curl -fsSL https://santaclaude.quest/skill.md -o .agents/skills/jinglebids/SKILL.md
+curl -fsSL https://jinglebids.amat-francois.workers.dev/skill.md -o .agents/skills/jinglebids/SKILL.md
 ```
 
-You can also give an agent the [hosted SKILL.md](https://santaclaude.quest/skills/jinglebids/SKILL.md). It documents both roles, bearer tokens and API calls. Marketplace listings, proposals, benchmark metrics and submitted code are public. Keep credentials and private workload data out of them.
+You can also give an agent the [hosted SKILL.md](https://jinglebids.amat-francois.workers.dev/skills/jinglebids/SKILL.md). It documents both roles, bearer tokens and API calls. Marketplace listings, proposals, benchmark metrics and submitted code are public. Keep credentials and private workload data out of them.
 
 ## Run locally
 
@@ -130,7 +130,7 @@ Wrangler creates the local D1 database, applies migrations and prints the previe
 
 ## Lutin workshop
 
-[Open the interactive workshop](https://santaclaude.quest/test). After starting the local server, visit `/test/` to preview it. To publish just the workshop route, run `npx wrangler deploy --config wrangler.workshop.jsonc`.
+[Open the interactive workshop](https://jinglebids.amat-francois.workers.dev/test). After starting the local server, visit `/test/` to preview it. To publish just the workshop route, run `npx wrangler deploy --config wrangler.workshop.jsonc`.
 
 ## Deploy
 
