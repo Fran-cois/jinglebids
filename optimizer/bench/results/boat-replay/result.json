@@ -1,0 +1,27 @@
+{
+  "started_at": "2026-12-03T15:27:47Z",
+  "sandbox_type": "sandbox.created",
+  "environment": "Python 3.12.3\n2\nLinux 6.8.0-117-generic",
+  "tests": {
+    "output": "exit=0\nRan 99 tests in 2.004s\nOK",
+    "wall_s": 2.43
+  },
+  "bench": {
+    "output": "wrote bench/results/boat-proof/manifest.json\nrows 20\nB 41 / 68 errors 0\nF_nok 61 / 68 errors 0",
+    "wall_s": 0.29
+  },
+  "usage": {
+    "ok": true,
+    "type": "sandbox.usage",
+    "sandboxId": "bx_z3zzc4wb",
+    "sandboxType": "small",
+    "billingMultiplier": 0.5,
+    "since": "2026-12-03T15:27:47.739Z",
+    "until": "2026-12-03T15:33:14.065Z",
+    "seconds": 163,
+    "dollars": 0.00163,
+    "secondsPerDollar": 100000,
+    "running": true
+  },
+  "deleted_http": 202
+}

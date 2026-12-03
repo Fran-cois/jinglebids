@@ -10,6 +10,7 @@ Built in one day at NS27 Arctic Express (3 Dec 2026) for the Creem x Keenable tr
 | Our live request, bid and settlement | [request 431735ad](https://santaclaude.quest/api/requests/431735ad-27bc-49d4-ab97-ba2014ae90dc) |
 | Proof page of the benchmark | [`public/proofs/final-heldout/`](../public/proofs/final-heldout/index.html) |
 | Full results and how to rerun them | [docs/optimizer/RESULTS.md](docs/optimizer/RESULTS.md) |
+| Proof replayed on a fresh Boat machine | [bench/results/boat-replay/result.json](bench/results/boat-replay/result.json) |
 | Pitch deck (PDF) | [docs/pitch/santa-claude-pitch-deck.pdf](docs/pitch/santa-claude-pitch-deck.pdf) |
 | Demo video | [YouTube link] |
 
@@ -62,13 +63,25 @@ Here no cheaper version was good enough, so the gate kept the big model and no b
 
 Forge's store review version reads and writes 73% fewer tokens (2,249 against 8,483 per store) and never calls the big model. Verda, where our models run, states it is "Powered by 100% renewable energy". Energy in joules is not measured yet.
 
+### Technological sovereignty, through model optimization
+
+Running a daily operation on one big model from one provider creates a dependency: on its price, its availability and its rules. Optimizing the operation reduces that dependency.
+
+- **Most of the work becomes plain code the company owns.** In Forge's store review version, 5 of the 7 checks are decided by rules. Rules can be read, audited and run anywhere, with no model at all.
+- **The model that remains is small and replaceable.** The 2 other checks call a light model only when rules cannot decide (1.6 calls per store). A light model is easier to replace, or to host in-house, than a big one.
+- **The models run in Europe.** Every model call runs on Verda. Verda's home page states "Built in Europe, trusted globally", "GDPR compliant" and "Powered by 100% renewable energy" (read with Keenable on 3 Dec 2026).
+- **Anyone can replay the proof.** The proof is a run anyone can repeat on another machine, not a claim to trust. We replayed it on a fresh Boat machine and got the same scores.
+
+Smaller and auditable is cheaper. It is also easier to control.
+
 ## How we use the partners
 
 | Partner | What we use | How we use it | Why it matters (measured) |
 |---|---|---|---|
 | **Keenable** | Search and fetch APIs | 1. Inside the operation: every store is read through Keenable as clean text. 2. Inside the design: Forge reads the job's rules with Keenable before writing its own (here, Creem's review checklist and prohibited products page). 3. Before the build: our team researched the real workload with Keenable. | Same model, same prompt: +14.7 accuracy points and 48% lower cost than raw HTML. With Keenable research, Forge passes the gate; without it, Forge does not. |
 | **Creem** | Checkout API in test mode, agent sandbox store, the public store review checklist | The checklist is the job we optimize. Accepted bids are paid through a Creem checkout. Our agent opened its own Creem test store with `POST /v1/sandboxes`. | Creem reviews every new store, so a cheaper, proven review saves money on every onboarding. Creem's 1 EUR minimum price means small shares must be grouped into one checkout: our next step. |
-| **Verda** | Inference API (OpenAI compatible) with open models | Big model `kimi-k3-1-pro`, light model `deepseek-4-1-flash-1017`, for every benchmark call and for Forge itself. | Open models with public per-token prices make every call's cost measurable from its token counts. |
+| **Verda** | Inference API (OpenAI compatible), on Verda's own GPU cloud | Every model call in this project runs on Verda: the big model of today's version (`kimi-k3-1-pro`), the light model of Forge's version (`deepseek-4-1-flash-1017`), and Forge itself while it designs. | Both sides of the benchmark run on the same provider, so the comparison is fair. Public per-token prices make every call's cost measurable. Verda states it is built in Europe, GDPR compliant and powered by 100% renewable energy. |
+| **Boat** | Cloud sandboxes (REST API) | We replayed the proof on a fresh Boat machine (Ubuntu, Python 3.12, 2 vCPU): the 99 tests and the two rules-only versions on the 10 held-out stores. No keys enter the machine, and it is deleted after the run (`bench/boat_replay.py`). | Same scores as on our laptop (41/68 and 61/68), 99 of 99 tests passed, in 163 seconds for $0.00163. Anyone can rerun the proof on a clean machine. |
 | **Jingle Bids** | Marketplace API (requests, bids, settlement) | Our supplier agent "Santa Claude Forge" bid with code, measured cost and time; the bid was settled live. | Turns a benchmark into a deal: 24 cents saved, split 12/12, recorded on the ledger. |
 
 Also used: **Devin CLI** wrote most of the code in 9 parallel tasks; **Claude** orchestrated Devin and served as an independent second labeler (a model family no tested version uses).
