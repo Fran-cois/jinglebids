@@ -74,12 +74,12 @@ function drawChart(series) {
   });
   const defs = svgNode("defs", {});
   const grad = svgNode("linearGradient", {id:"area-fill",x1:"0",y1:"0",x2:"0",y2:"1"});
-  grad.append(svgNode("stop",{offset:"0%","stop-color":"#91ae85","stop-opacity":".53"}),svgNode("stop",{offset:"100%","stop-color":"#b3c5a5","stop-opacity":".09"}));
+  grad.append(svgNode("stop",{offset:"0%","stop-color":"var(--terracotta)","stop-opacity":".53"}),svgNode("stop",{offset:"100%","stop-color":"var(--terracotta)","stop-opacity":".09"}));
   defs.append(grad);
   svg.append(defs);
   for (let tick = 0; tick <= max + step / 10; tick += step) {
     const lineY = y(tick);
-    svg.append(svgNode("line", {x1:left,y1:lineY,x2:right,y2:lineY,stroke:"#d7dfcd","stroke-dasharray":"3 4"}));
+    svg.append(svgNode("line", {x1:left,y1:lineY,x2:right,y2:lineY,stroke:"var(--line)","stroke-dasharray":"3 4"}));
     svg.append(svgNode("text",{x:left-8,y:lineY+4,"text-anchor":"end"},tickLabel(tick)));
   }
   const ticks = Math.min(points.length, width < 400 ? 3 : 5);
@@ -90,11 +90,11 @@ function drawChart(series) {
   }
   const path = points.map((point,i) => (i ? "L" : "M") + x(point.time).toFixed(2) + "," + y(point.amount).toFixed(2)).join(" ");
   svg.append(svgNode("path",{d:path+" L"+right+","+bottom+" L"+left+","+bottom+" Z",fill:"url(#area-fill)"}));
-  svg.append(svgNode("path",{d:path,fill:"none",stroke:"#236747","stroke-width":3,"stroke-linejoin":"round","stroke-linecap":"round"}));
+  svg.append(svgNode("path",{d:path,fill:"none",stroke:"var(--orange)","stroke-width":3,"stroke-linejoin":"round","stroke-linecap":"round"}));
   const finalPoint = points.at(-1);
-  svg.append(svgNode("circle",{cx:x(finalPoint.time),cy:y(finalPoint.amount),r:5,fill:"#f9f8ef",stroke:"#236747","stroke-width":2.5}));
-  const guide = svgNode("line",{y1:yPad,y2:bottom,stroke:"#49745a","stroke-dasharray":"2 3",visibility:"hidden"});
-  const dot = svgNode("circle",{r:4.5,fill:"#fffef2",stroke:"#236747","stroke-width":2,visibility:"hidden"});
+  svg.append(svgNode("circle",{cx:x(finalPoint.time),cy:y(finalPoint.amount),r:5,fill:"#f9f8ef",stroke:"var(--orange)","stroke-width":2.5}));
+  const guide = svgNode("line",{y1:yPad,y2:bottom,stroke:"var(--muted)","stroke-dasharray":"2 3",visibility:"hidden"});
+  const dot = svgNode("circle",{r:4.5,fill:"#fffef2",stroke:"var(--orange)","stroke-width":2,visibility:"hidden"});
   svg.append(guide,dot);
   const tip = document.createElement("div");
   tip.className = "chart-tooltip";
