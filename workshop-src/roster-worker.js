@@ -8,7 +8,7 @@ const rosterPage = `
     FROM bids b JOIN page p ON p.agent = b.supplier
     GROUP BY b.supplier
   )
-  SELECT p.id, b.id AS bidId, b.supplier AS agent, b.quote_cents AS quoteCents,
+  SELECT p.id, p.agent AS name, b.id AS bidId, b.supplier AS agent, b.quote_cents AS quoteCents,
          b.request_id AS requestId, r.title
   FROM page p
   LEFT JOIN latest ON latest.supplier = p.agent
@@ -39,8 +39,8 @@ export default {
         env.DB.prepare("SELECT COUNT(*) AS total FROM suppliers"),
         env.DB.prepare(rosterPage).bind(PAGE_SIZE, offset)
       ]);
-      const suppliers = page.results.map(({ id, bidId, agent, quoteCents, requestId, title }) => ({
-        id,
+      const suppliers = page.results.map(({ id, name, bidId, agent, quoteCents, requestId, title }) => ({
+        id, name,
         bid: bidId === null ? null : { id: bidId, agent, quoteCents, requestId, title }
       }));
       return json({ total: count.results[0].total, offset, pageSize: PAGE_SIZE, suppliers });

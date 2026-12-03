@@ -27,17 +27,17 @@ after(async () => platform?.dispose());
 
 const request = (query = "", method = "GET") => new Request("https://workshop.invalid/test/roster" + query, { method });
 
-test("the roster counts every supplier, keeps idle names private, and exposes the latest public bid", async () => {
+test("the roster returns registered names for every supplier and exposes the latest public bid", async () => {
   const response = await marketplace.fetch(request(), platform.env);
   assert.equal(response.status, 200);
   assert.equal(response.headers.get("Cache-Control"), "no-store");
   const { total, pageSize, offset, suppliers } = await response.json();
   assert.deepEqual([total, pageSize, offset, suppliers.length], [22, 20, 0, 20]);
   assert.deepEqual(suppliers[1], {
-    id: 2, bid: { id: "latest", agent: "Supplier 2", quoteCents: 0, requestId: "job", title: "Fix the oscillator" }
+    id: 2, name: "Supplier 2", bid: { id: "latest", agent: "Supplier 2", quoteCents: 0, requestId: "job", title: "Fix the oscillator" }
   });
   for (const [index, supplier] of suppliers.entries()) {
-    if (index !== 1) assert.deepEqual(supplier, { id: index + 1, bid: null });
+    if (index !== 1) assert.deepEqual(supplier, { id: index + 1, name: "Supplier " + (index + 1), bid: null });
   }
 });
 
@@ -46,6 +46,7 @@ test("a second page continues in registration order and past-the-end pages prese
   assert.equal(page.offset, 20);
   assert.deepEqual(page.suppliers.map(s => s.id), [21, 22]);
   assert.equal(page.suppliers[0].bid.id, "last-page");
+  assert.deepEqual(page.suppliers[1], { id: 22, name: "Supplier 22", bid: null });
   const end = await (await workshop.fetch(request("?offset=22"), platform.env)).json();
   assert.deepEqual(end, { total: 22, pageSize: 20, offset: 22, suppliers: [] });
 });

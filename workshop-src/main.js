@@ -17,8 +17,6 @@ const repairEnd = 11;
 const ticketEnd = 16;
 const $ = id => document.getElementById(id);
 const frame = $('scene-frame');
-const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
-const roster = connectRoster();
 
 function effects() {
   // A single instanced mesh carries both solder sparks and the bell's shower of festive scraps.
@@ -61,7 +59,8 @@ function effects() {
   return { mesh: bits, animate };
 }
 
-function launch() {
+function launch(roster) {
+  const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
   renderer.setClearColor(0, 0);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.65));
@@ -190,13 +189,15 @@ function launch() {
   let time = .68, elapsed = 0, ticket = 0, issued = 1, alarmAt = -100;
   let previousState = '', paused = motionPreference.matches, visible = true, failed = false;
   let lastTime = null, scheduled = 0;
+  const ticketId = $('ticket-id');
   const steps = [...document.querySelectorAll('[data-phase]')];
   function updateTicket(phaseIndex) {
+    if (!ticketId) return;
     const state = issued + '-' + phaseIndex + '-' + Boolean(occupants);
     if (state === previousState) return;
     previousState = state;
     const job = tickets[ticket];
-    $('ticket-id').textContent = 'JB–' + String(issued).padStart(3, '0');
+    ticketId.textContent = 'JB–' + String(issued).padStart(3, '0');
     $('job-name').textContent = job.name;
     $('job-fault').textContent = job.fault;
     $('work-note').textContent = occupants ? job.notes[phaseIndex] : 'The robot is waiting for a repair crew.';
@@ -212,11 +213,11 @@ function launch() {
     elapsed = 0;
     updateTicket(0);
   }
-  $('next-agent').onclick = () => {
+  $('next-agent')?.addEventListener('click', () => {
     switchTicket();
     $('crew-announcement').textContent = tickets[ticket].name + ' is on the workbench.';
     requestDraw();
-  };
+  });
   let audioContext;
   function ringBell() {
     // Sound starts only in response to a visitor ringing the bell.
@@ -240,13 +241,13 @@ function launch() {
       }
     }
   }
-  $('chaos').onclick = () => {
+  $('chaos')?.addEventListener('click', () => {
     // When the user pauses, let them pose the crowd mid-jump like a toy photograph.
     alarmAt = time - (paused ? .79 : 0);
     $('crew-announcement').textContent = occupants > 1 ? 'Break bell! The rabbits are bouncing across the workbench.' : 'The break bell rang.';
     requestDraw();
     ringBell();
-  };
+  });
   function setPaused(value) {
     paused = value;
     lastTime = null;
@@ -298,14 +299,12 @@ function launch() {
   canvas.addEventListener('webglcontextlost', event => {
     event.preventDefault();
     failed = true;
-    showPoster();
-    canvas.hidden = true;
+    setSceneInteractive(roster, false);
   });
   canvas.addEventListener('webglcontextrestored', () => {
     failed = false;
-    canvas.hidden = false;
     lastTime = null;
-    showControls();
+    setSceneInteractive(roster, true);
     resize();
   });
   new ResizeObserver(resize).observe(frame);
@@ -326,28 +325,28 @@ function launch() {
   resize();
   setPaused(paused);
   cancelAnimationFrame(scheduled);
-  showControls();
+  setSceneInteractive(roster, true);
   render(performance.now());
 }
 
-function showControls() {
-  roster.setInteractive(true);
-  $('bid-layer').hidden = false;
-  frame.querySelector('.scene-poster').hidden = true;
-  $('fallback-note').hidden = true;
-  for (const id of ['view-tools', 'next-agent', 'bell-section']) $(id).hidden = false;
-}
-function showPoster() {
-  roster.setInteractive(false);
-  $('bid-layer').hidden = true;
-  frame.querySelector('.scene-poster').hidden = false;
+function setSceneInteractive(roster, interactive) {
+  roster.setInteractive(interactive);
+  frame.querySelector('.scene-poster').hidden = interactive;
   const canvas = frame.querySelector('canvas');
-  if (canvas) canvas.hidden = true;
-  for (const id of ['view-tools', 'next-agent', 'bell-section']) $(id).hidden = true;
-  $('fallback-note').hidden = false;
+  if (canvas) canvas.hidden = !interactive;
+  const fallbackNote = $('fallback-note');
+  if (fallbackNote) fallbackNote.hidden = interactive;
+  for (const id of ['bid-layer', 'view-tools', 'next-agent', 'bell-section']) {
+    const element = $(id);
+    if (element) element.hidden = !interactive;
+  }
 }
-try { launch(); }
-catch (error) {
-  console.warn('Workshop 3D preview unavailable.', error);
-  showPoster();
+
+if (frame) {
+  const roster = connectRoster();
+  try { launch(roster); }
+  catch (error) {
+    console.warn('Workshop 3D preview unavailable.', error);
+    setSceneInteractive(roster, false);
+  }
 }
