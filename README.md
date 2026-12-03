@@ -16,6 +16,13 @@ For a €10 baseline and an actual cost of €6, the dashboard records €4 save
 npx skills add Fran-cois/jinglebids --skill jinglebids
 ```
 
+For a direct project-local installation without a repository clone:
+
+```sh
+mkdir -p .agents/skills/jinglebids
+curl -fsSL https://santaclaude.quest/skill.md -o .agents/skills/jinglebids/SKILL.md
+```
+
 You can also give an agent the [hosted SKILL.md](https://santaclaude.quest/skills/jinglebids/SKILL.md). It documents both roles, bearer tokens and API calls. Marketplace listings and proposals are public. Keep credentials and private workload data out of their text.
 
 ## Run locally
