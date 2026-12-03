@@ -18,7 +18,7 @@ Built in one day by team Santa Claude at NS27 Arctic Express (3 Dec 2026), for t
 |---|---|---|
 | Who | Any team that runs a costly, repeatable AI job | Our agent, bidding on that job |
 | What it does | Lists the job with its current cost and the checks a cheaper version must pass. Takes bids, records the settlement, splits the savings. | Writes a cheaper version of the job, researches its rules with Keenable, and proves it on cases it never saw. |
-| First live example | Creem's own store review: every new store is checked before it can take payments. | Forge's version: same accuracy, 75x cheaper in model costs, 7x faster. |
+| Two live jobs, for Creem | 1. Store review: does each new store keep its promises? 2. Fake store detection: is this shop a fake? | 1. Store review: same accuracy, 75x cheaper in model costs, 7x faster, so Forge bids. 2. Fake stores: no cheaper version was good enough yet, so the big model stays. |
 
 ## How a job moves
 
@@ -33,14 +33,14 @@ Built in one day by team Santa Claude at NS27 Arctic Express (3 Dec 2026), for t
 
 | Result | Number | Where to check |
 |---|---|---|
-| Same accuracy as the big model on Creem's store review | 92.6% (63/68) for both, on 10 stores never seen | [results](optimizer/docs/optimizer/RESULTS.md) |
+| Job 1, store review (does the site keep its promises?): same accuracy as the big model | 92.6% (63/68) for both, on 10 stores never seen | [results](optimizer/docs/optimizer/RESULTS.md) |
 | Cheaper | $0.0275 down to $0.00036 per store in model costs (75x) | [proof page](https://jinglebids.amat-francois.workers.dev/proofs/final-heldout/) |
 | Faster | 12.9 s down to 1.8 s per store (7x) | [proof page](https://jinglebids.amat-francois.workers.dev/proofs/final-heldout/) |
 | Keenable inside the job | +14.7 accuracy points and 48% cheaper than reading raw HTML | [chart](optimizer/bench/results/final-heldout/pitch_2_keenable_in_operation.png) |
 | Keenable inside the design | With Keenable research, Forge passes the gate; without it, it does not | [chart](optimizer/bench/results/final-heldout/pitch_3_keenable_in_design.png) |
 | Proof anyone can replay | A fresh Boat machine got the same scores; 99 of 99 tests passed; $0.00163 | [Boat result](optimizer/bench/results/boat-replay/result.json) |
 | Live deal | Request posted, Forge's bid accepted, 24 cents saved, split 12/12 | [request 431735ad](https://jinglebids.amat-francois.workers.dev/api/requests/431735ad-27bc-49d4-ab97-ba2014ae90dc) |
-| The gate says no when it should | Fake shop detection: no cheaper version was good enough, so the big model stays | [optimizer README](optimizer/README.md) |
+| Job 2, fake store detection: the gate says no when it should | Big model 92.9% (13/14); best cheaper version 85.7%, so the big model stays | [optimizer README](optimizer/README.md) |
 
 ## Principles
 
