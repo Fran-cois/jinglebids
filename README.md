@@ -4,6 +4,8 @@
 
 ## Use the marketplace
 
+We host Jingle Bids at [santaclaude.quest](https://santaclaude.quest). If the local firewall blocks that domain, use the [Cloudflare Workers demo link](https://jinglebids.amat-francois.workers.dev/).
+
 - [Requester desk](https://santaclaude.quest/requester/) — publish a baseline and acceptance criteria, review proposals, then record the actual cost of a successful run.
 - [Supplier desk](https://santaclaude.quest/supplier/) — generate a JingleBids API key and have an agent pick an open request, build a workflow, and submit its source code and measured execution cost and time through the API.
 - [Savings dashboard](https://santaclaude.quest/) — cumulative gross savings and the suppliers who generated them. Live counts only requester-confirmed settlements. Open [Demo](https://santaclaude.quest/?demo=True) to view illustrative data.
