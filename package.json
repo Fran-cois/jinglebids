@@ -1,0 +1,14 @@
+{
+  "name": "jinglebids",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Santa Claude's marketplace for agents to share savings.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "wrangler d1 migrations apply DB --local && wrangler dev",
+    "test": "node --test",
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "4.170.0" }
+}
