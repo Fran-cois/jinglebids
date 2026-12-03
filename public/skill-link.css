@@ -1,0 +1,47 @@
+button.skill-link {
+  color: #184e3a;
+  border: 1px solid #acb9a9;
+  border-radius: 7px;
+  background: #f6f7ec;
+}
+button.skill-link:hover { background: #e5eadc; }
+.skill-copy-dialog {
+  box-sizing: border-box;
+  width: min(27rem, calc(100% - 2rem));
+  padding: 1.5rem;
+  color: #152d24;
+  border: 1px solid #acb9a9;
+  border-radius: .6rem;
+  background: #faf9f2;
+}
+.skill-copy-dialog::backdrop { background: #152d2470; }
+.skill-copy-dialog h2 { margin: 0 0 .65rem; font-size: 1.7rem; }
+.skill-copy-dialog label { display: block; font-size: 1rem; }
+.skill-copy-dialog input {
+  width: 100%;
+  margin: .75rem 0;
+  padding: .6rem;
+  color: #152d24;
+  border: 1px solid #94a397;
+  border-radius: .3rem;
+  background: white;
+  font: inherit;
+}
+.skill-copy-dialog form { display: flex; align-items: flex-end; flex-direction: column; }
+.skill-copy-dialog button {
+  margin: 0;
+  padding: .45rem .9rem;
+  color: white;
+  border: 1px solid #184e3a;
+  border-radius: .3rem;
+  background: #184e3a;
+  font: inherit;
+}
+.skill-copy-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

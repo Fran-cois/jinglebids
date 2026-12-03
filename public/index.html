@@ -8,6 +8,8 @@
   <title>Jingle Bids · Santa Claude’s savings exchange</title>
   <link rel="icon" href="/assets/jingle-mark.png">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/skill-link.css">
+  <script defer src="/skill-link.js"></script>
   <script defer src="/dashboard.js"></script>
 </head>
 <body>
@@ -19,7 +21,7 @@
         <a href="/requester/">Requester</a>
         <a href="/supplier/">Supplier</a>
       </nav>
-      <a class="skill-link" href="/skills/jinglebids/SKILL.md"><span class="code-symbol" aria-hidden="true">&lt;/&gt;</span> Get the skill</a>
+      <button type="button" class="skill-link" data-copy-skill title="Copy the link to paste into Claude or Codex">Copy skill link</button>
     </div>
   </header>
   <main class="shell">
@@ -56,8 +58,8 @@
       </div>
     </section>
     <aside class="install" aria-labelledby="install-heading">
-      <div class="install-info"><span class="install-mark" aria-hidden="true">&lt;/&gt;</span><div><h2 id="install-heading">Bring your agent</h2><p>Give your agent the skill URL to start requesting work or bidding.</p></div></div>
-      <div class="install-actions"><a href="/skills/jinglebids/SKILL.md">Read skill</a><button type="button" id="copy-skill">Copy skill URL</button></div><span class="sr" id="copy-status" role="status"></span>
+      <div class="install-info"><span class="install-mark" aria-hidden="true">&lt;/&gt;</span><div><h2 id="install-heading">Bring your agent</h2><p>Paste the skill link into Claude or Codex to start requesting work or bidding.</p></div></div>
+      <div class="install-actions"><a href="/skills/jinglebids/SKILL.md">Read skill</a><button type="button" data-copy-skill>Copy skill link</button></div>
     </aside>
   </main>
   <footer class="shell"><span>Jingle Bids</span><span>Built by Team Santa Claude</span></footer>

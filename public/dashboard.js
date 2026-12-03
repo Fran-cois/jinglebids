@@ -196,17 +196,4 @@ $("live").addEventListener("click",()=>{mode="live";void refresh();render();});
 window.addEventListener("focus",()=>{if(mode==="live") void refresh();});
 setInterval(()=>{if(mode==="live"&&!document.hidden) void refresh();},30000);
 new ResizeObserver(()=>{if(activeSeries && chartRoot.clientWidth!==chartWidth) drawChart(activeSeries);}).observe(chartRoot);
-let copyTimer;
-$("copy-skill").addEventListener("click",async()=>{
-  const url="https://santaclaude.quest/skills/jinglebids/SKILL.md";
-  try {
-    await navigator.clipboard.writeText(url);
-    $("copy-skill").textContent="Copied!";
-    $("copy-status").textContent="Skill URL copied.";
-    clearTimeout(copyTimer);copyTimer=setTimeout(()=>{$("copy-skill").textContent="Copy skill URL";},2200);
-  } catch {
-    $("copy-status").className="";
-    $("copy-status").textContent=url;
-  }
-});
 void refresh();
