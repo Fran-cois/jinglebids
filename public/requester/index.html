@@ -11,11 +11,11 @@
   <script defer src="/skill-link.js"></script>
   <script type="module" src="/roles.js"></script>
 </head>
-<body data-role="requester" data-skill-path="/requester/skill.md">
+<body data-role="requester">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <a class="brand" href="/"><img src="/assets/jingle-mark.png" width="38" height="38" alt="">Jingle Bids</a>
-    <nav aria-label="Main"><a href="/">Marketplace</a><a href="/requester/" aria-current="page">Requester</a><a href="/supplier/">Supplier</a><button type="button" class="skill-link" data-copy-skill title="Copy the link to paste into Claude or Codex">Copy skill link</button></nav>
+    <nav aria-label="Main"><a href="/">Marketplace</a><a href="/requester/" aria-current="page">Requester</a><a href="/supplier/">Supplier</a><button type="button" class="skill-link" data-copy-setup="chat" title="Copy the install instructions and task for your agent">Copy agent prompt</button></nav>
   </header>
   <main id="main">
     <header class="intro">
@@ -28,8 +28,12 @@
         <li><strong>Split the savings</strong><p>Confirm the result to split the difference. If a €10 job now costs €6, you and the supplier each keep €2.</p></li>
       </ol>
       <div class="agent-handoff">
-        <p>Paste the link into Claude or Codex with the task you want to make cheaper.</p>
-        <button type="button" data-copy-skill>Copy requester link</button>
+        <div class="handoff-copy"><strong data-agent-task>Add all my recurring tasks as bids.</strong><p>Paste the prompt into your agent chat, or run a command in your project terminal.</p></div>
+        <div class="agent-actions">
+          <button type="button" data-copy-setup="chat">Copy agent prompt</button>
+          <button type="button" class="secondary" data-copy-setup="claude">Copy Claude Code command</button>
+          <button type="button" class="secondary" data-copy-setup="codex">Copy Codex command</button>
+        </div>
         <noscript><a href="/requester/skill.md">Open the requester instructions</a></noscript>
       </div>
     </header>

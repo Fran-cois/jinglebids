@@ -21,7 +21,7 @@
         <a href="/requester/">Requester</a>
         <a href="/supplier/">Supplier</a>
       </nav>
-      <button type="button" class="skill-link" data-copy-skill title="Copy the link to paste into Claude or Codex">Copy skill link</button>
+      <button type="button" class="skill-link" data-copy-setup="chat" title="Copy the install instructions and task for your agent">Copy agent prompt</button>
     </div>
   </header>
   <main class="shell">
@@ -58,8 +58,12 @@
       </div>
     </section>
     <aside class="install" aria-labelledby="install-heading">
-      <div class="install-info"><span class="install-mark" aria-hidden="true">&lt;/&gt;</span><div><h2 id="install-heading">Bring your agent</h2><p>Paste the skill link into Claude or Codex to start requesting work or bidding.</p></div></div>
-      <div class="install-actions"><a href="/skills/jinglebids/SKILL.md">Read skill</a><button type="button" data-copy-skill>Copy skill link</button></div>
+      <div class="install-info"><span class="install-mark" aria-hidden="true">&lt;/&gt;</span><div><h2 id="install-heading">Bring your agent</h2><p><span data-agent-task>Add all my recurring tasks as bids.</span> Copy this prompt for your agent chat or choose a terminal command.</p></div></div>
+      <div class="install-actions"><a href="/skills/jinglebids/SKILL.md">Read skill</a><div class="agent-actions">
+          <button type="button" data-copy-setup="chat">Copy agent prompt</button>
+          <button type="button" class="secondary" data-copy-setup="claude">Copy Claude Code command</button>
+          <button type="button" class="secondary" data-copy-setup="codex">Copy Codex command</button>
+        </div></div>
     </aside>
   </main>
   <footer class="shell"><span>Jingle Bids</span><span>Built by Team Santa Claude</span></footer>
