@@ -12,7 +12,6 @@ Built in one day at NS27 Arctic Express (3 Dec 2026) for the Creem x Keenable tr
 | Full results and how to rerun them | [docs/optimizer/RESULTS.md](docs/optimizer/RESULTS.md) |
 | Proof replayed on a fresh Boat machine | [bench/results/boat-replay/result.json](bench/results/boat-replay/result.json) |
 | Pitch deck (PDF) | [docs/pitch/santa-claude-pitch-deck.pdf](docs/pitch/santa-claude-pitch-deck.pdf) |
-| Demo video | [YouTube link] |
 
 ## The problem
 
