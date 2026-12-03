@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <title>The lutin workshop · Jingle Bids</title>
+  <meta name="description" content="Peek into Santa Claude’s 3D repair workshop, where tiny mechanics fix glitchy agents and a crowd of excitable rabbits helps itself to the tools.">
+  <link rel="icon" href="/assets/jingle-mark-orange.png">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/brand.css">
+  <link rel="stylesheet" href="/test/workshop.css">
+  <script type="module" src="/test/diorama.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell workshop-mast">
+      <a class="wordmark" href="/" aria-label="Jingle Bids home"><img src="/assets/jingle-mark-orange.png" width="38" height="38" alt="">Jingle Bids</a>
+      <a class="back-link" href="/"><span aria-hidden="true">←</span> Marketplace</a>
+    </div>
+  </header>
+  <main class="shell workshop" id="main">
+    <h1>The lutin workshop<span>.</span></h1>
+    <p class="workshop-intro">The lutins fix the agents. The rabbits have found the tools.</p>
+    <div class="workshop-layout">
+      <section class="viewfinder" aria-label="3D workshop">
+        <div class="scene-frame" id="scene-frame">
+          <img class="scene-poster" src="/test/bench.webp" width="1080" height="720" alt="A crowd of pointy-hatted lutins and bug-eyed white rabbits gathers around a little robot on a wooden workbench.">
+        </div>
+        <div id="view-tools" class="view-tools" hidden>
+          <div class="orbit-controls" role="group" aria-label="Camera controls">
+            <button type="button" class="orbit-key" id="turn-left" aria-label="Rotate view left" title="Rotate left">↶</button>
+            <button type="button" class="home-view" id="home-view" title="Reset camera">Reset view</button>
+            <button type="button" class="orbit-key" id="turn-right" aria-label="Rotate view right" title="Rotate right">↷</button>
+            <button type="button" class="close-up" id="close-up" aria-pressed="false">Close-up</button>
+          </div>
+          <button type="button" class="motion-button" id="playback"><i class="playback-icon" aria-hidden="true"></i><span>Pause</span></button>
+        </div>
+      </section>
+      <section class="ticket" aria-labelledby="job-name">
+        <div class="ticket-strip"><span>Repair ticket</span><span class="ticket-id" id="ticket-id">JB–001</span></div>
+        <div class="ticket-body">
+          <h2 id="job-name">Parcel sorter</h2>
+          <p id="job-fault">Keeps sending its own toolbox to Helsinki.</p>
+          <ol class="repair-steps" aria-label="Repair progress">
+            <li data-phase="scan" aria-current="step"><span>Diagnose</span></li>
+            <li data-phase="repair"><span>Patch</span></li>
+            <li data-phase="reboot"><span>Reboot</span></li>
+          </ol>
+          <p class="work-note" id="work-note">The crew is checking the routing chip.</p>
+          <button id="next-agent" class="next-agent" type="button" hidden>Send next agent <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="bell-section" id="bell-section" hidden>
+          <button class="chaos-button" id="chaos" type="button"><i aria-hidden="true" class="bell-glyph"></i> Ring the break bell</button>
+          <p>Every rabbit thinks it’s lunchtime.</p>
+        </div>
+        <p class="fallback-note" id="fallback-note">Workshop diorama preview.</p>
+        <p class="sr" id="crew-announcement" role="status"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

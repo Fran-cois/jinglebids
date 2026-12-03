@@ -6,6 +6,10 @@
   "workers_dev": true,
   "routes": [ { "pattern": "santaclaude.quest", "custom_domain": true } ],
   "preview_urls": false,
+  "build": {
+    "command": "npm run build:workshop",
+    "watch_dir": "./workshop-src"
+  },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

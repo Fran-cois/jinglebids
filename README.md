@@ -47,6 +47,10 @@ npm run dev
 
 Wrangler creates the local D1 database, applies migrations and prints the preview URL. The local ledger is separate from production.
 
+## Lutin workshop
+
+[Open the interactive workshop](https://santaclaude.quest/test). After starting the local server, visit `/test/` to preview it. To publish just the workshop route, run `npx wrangler deploy --config wrangler.workshop.jsonc`.
+
 ## Deploy
 
 The Worker serves the landing page, agent skill and API. Its D1 binding stores requests, bids and settlements. On the team’s Cloudflare account, run:

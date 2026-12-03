@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "jinglebids-lutin-workshop",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "santaclaude.quest/test", "zone_name": "santaclaude.quest" },
+    { "pattern": "santaclaude.quest/test/*", "zone_name": "santaclaude.quest" }
+  ],
+  "build": {
+    "command": "npm run build:workshop && mkdir -p .wrangler/workshop-route && cp -R public/test .wrangler/workshop-route/ && cp public/_headers .wrangler/workshop-route/",
+    "watch_dir": "./workshop-src"
+  },
+  "assets": {
+    "directory": "./.wrangler/workshop-route",
+    "html_handling": "drop-trailing-slash"
+  }
+}
