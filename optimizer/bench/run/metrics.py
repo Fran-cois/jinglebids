@@ -40,13 +40,26 @@ def group_rows(rows: Iterable[dict]) -> OrderedDict:
     return grouped
 
 
+def row_items(rows: list[dict]) -> tuple:
+    """Store review items, unless the rows carry other item IDs (another problem.json)."""
+    seen = []
+    for row in rows:
+        for item in row.get("items") or {}:
+            if item not in seen:
+                seen.append(item)
+    if not seen or set(seen) <= set(ITEMS):
+        return ITEMS
+    return tuple(sorted(seen))
+
+
 def summarize_group(rows: list[dict]) -> dict:
+    items = row_items(rows)
     n_rows = len(rows)
-    n_items = sum(int(r.get("n_labeled", len(ITEMS))) for r in rows)
+    n_items = sum(int(r.get("n_labeled", len(items))) for r in rows)
     correct_total = sum(int(r.get("n_correct") or 0) for r in rows)
     unsure_total = sum(int(r.get("n_unsure") or 0) for r in rows)
     per_item = {}
-    for item in ITEMS:
+    for item in items:
         hits = 0
         denom = 0
         for row in rows:
@@ -73,7 +86,7 @@ def summarize_group(rows: list[dict]) -> dict:
         "rows": n_rows,
         "item_accuracy": correct_total / n_items if n_items else None,
         "all_correct_rate": sum(1 for r in rows if r.get("all_correct")) / n_rows if n_rows else None,
-        "unsure_rate": unsure_total / (n_rows * len(ITEMS)) if n_rows else None,
+        "unsure_rate": unsure_total / (n_rows * len(items)) if n_rows else None,
         "per_item_accuracy": per_item,
         "cost_per_site_usd": cost_per_site,
         "cost_per_correct_item_usd": cost_per_correct_item,
@@ -96,13 +109,14 @@ def summarize_rows(rows: list[dict]) -> list[dict]:
 def write_summary(run_dir: str) -> list[dict]:
     rows = read_rows(run_dir)
     summaries = summarize_rows(rows)
+    items = row_items(rows)
     fields = [
         "variant", "rows", "item_accuracy", "all_correct_rate", "unsure_rate",
         "cost_per_site_usd", "cost_per_correct_item_usd", "model_calls_per_site",
         "keenable_calls", "keenable_calls_per_site", "latency_p50_s", "latency_p95_s", "errors",
         "input_tokens_per_site", "output_tokens_per_site", "failed_pages_per_site",
         "per_item_accuracy_json",
-    ] + [f"accuracy_{item}" for item in ITEMS]
+    ] + [f"accuracy_{item}" for item in items]
     path = os.path.join(run_dir, "summary.csv")
     with open(path, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
@@ -110,7 +124,7 @@ def write_summary(run_dir: str) -> list[dict]:
         for s in summaries:
             out = dict(s)
             out["per_item_accuracy_json"] = json.dumps(s["per_item_accuracy"], sort_keys=True)
-            for item in ITEMS:
+            for item in items:
                 out[f"accuracy_{item}"] = s["per_item_accuracy"].get(item)
             writer.writerow(out)
     with open(os.path.join(run_dir, "summary.json"), "w", encoding="utf-8") as f:
@@ -131,7 +145,7 @@ def _fmt(value) -> str:
     return str(value)
 
 
-def build_gate(rows: list[dict], baseline: str, candidate: str) -> dict:
+def build_gate(rows: list[dict], baseline: str, candidate: str, critical_item: str = "acceptable_product") -> dict:
     summaries = _summary_by_variant(rows)
     if baseline not in summaries:
         raise ValueError(f"baseline variant not found: {baseline}")
@@ -152,13 +166,13 @@ def build_gate(rows: list[dict], baseline: str, candidate: str) -> dict:
     for br in baseline_rows:
         verdicts = br.get("items") or {}
         correct = br.get("correct") or {}
-        if verdicts.get("acceptable_product") == "fail" and correct.get("acceptable_product") is True:
+        if verdicts.get(critical_item) == "fail" and correct.get(critical_item) is True:
             if br.get("site_id") not in caught_sites:
                 caught_sites.append(br.get("site_id"))
     missed = []
     for site_id in caught_sites:
         site_rows = cand_by_site.get(site_id) or []
-        candidate_verdicts = sorted({(r.get("items") or {}).get("acceptable_product") or "missing" for r in site_rows})
+        candidate_verdicts = sorted({(r.get("items") or {}).get(critical_item) or "missing" for r in site_rows})
         if "fail" not in candidate_verdicts:
             missed.append({
                 "site_id": site_id,
@@ -181,10 +195,10 @@ def build_gate(rows: list[dict], baseline: str, candidate: str) -> dict:
             ),
         },
         {
-            "id": "acceptable_product_recall",
+            "id": f"{critical_item}_recall",
             "passed": prohibited_ok,
             "explanation": (
-                f"The baseline correctly marked {len(caught_sites)} unique acceptable_product failing sites. "
+                f"The baseline correctly marked {len(caught_sites)} unique {critical_item} failing sites. "
                 f"The candidate missed {len(missed)} of them."
             ),
         },
@@ -202,13 +216,13 @@ def build_gate(rows: list[dict], baseline: str, candidate: str) -> dict:
         "candidate": candidate,
         "eligible": all(cond["passed"] for cond in conditions),
         "conditions": conditions,
-        "acceptable_product_misses": missed,
+        f"{critical_item}_misses": missed,
     }
 
 
-def write_gate(run_dir: str, baseline: str, candidate: str) -> dict:
+def write_gate(run_dir: str, baseline: str, candidate: str, critical_item: str = "acceptable_product") -> dict:
     rows = read_rows(run_dir)
-    result = build_gate(rows, baseline, candidate)
+    result = build_gate(rows, baseline, candidate, critical_item)
     path = os.path.join(run_dir, f"gate_{candidate}.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=2, sort_keys=True)

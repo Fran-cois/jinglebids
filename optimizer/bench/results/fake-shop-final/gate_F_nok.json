@@ -1,0 +1,31 @@
+{
+  "baseline": "A",
+  "candidate": "F_nok",
+  "conditions": [
+    {
+      "explanation": "Candidate item accuracy is 0.857143. Baseline item accuracy is 0.928571, so the allowed floor is 0.908571.",
+      "id": "item_accuracy",
+      "passed": false
+    },
+    {
+      "explanation": "The baseline correctly marked 6 unique not_listed_fake failing sites. The candidate missed 1 of them.",
+      "id": "not_listed_fake_recall",
+      "passed": false
+    },
+    {
+      "explanation": "Candidate cost per site is 0.00357529 USD. Baseline cost per site is 0.0213227 USD. The candidate must be lower.",
+      "id": "cost_per_site",
+      "passed": true
+    }
+  ],
+  "eligible": false,
+  "not_listed_fake_misses": [
+    {
+      "baseline_verdict": "fail",
+      "candidate_verdicts": [
+        "pass"
+      ],
+      "site_id": "weber-werkzeug-com"
+    }
+  ]
+}

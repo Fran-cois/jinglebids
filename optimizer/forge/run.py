@@ -75,9 +75,9 @@ def default_call(model_ref, prompt, excerpt):
     return (verda_call if provider == "verda" else anthropic_call)(model, prompt, excerpt)
 
 
-def load_spec(spec_path):
+def load_spec(spec_path, item_ids=ITEMS):
     with open(spec_path) as f:
-        return validate_spec(json.load(f), set(ITEMS))
+        return validate_spec(json.load(f), set(item_ids))
 
 
 def review(site, spec_path, variant="F", call=None, spec=None, item_ids=ITEMS):
@@ -103,7 +103,7 @@ def review(site, spec_path, variant="F", call=None, spec=None, item_ids=ITEMS):
         return v, ev, model
 
     try:
-        spec = spec if spec is not None else load_spec(spec_path)
+        spec = spec if spec is not None else load_spec(spec_path, item_ids)
         out = interpret(spec, site, item_ids, model_fn)
         items = {i: ItemResult(item=i, verdict=v, evidence=ev[:300], decided_by=by) for i, (v, ev, by) in out.items()}
         err = ""

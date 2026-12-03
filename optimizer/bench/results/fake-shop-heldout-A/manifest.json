@@ -1,0 +1,31 @@
+{
+  "cost_notes": [
+    "claude-haiku-5-5 is costed at the official up to 100000 prompt token tier",
+    "Keenable fetch and search are costed at the configured official list price; monitors are not priced"
+  ],
+  "data_manifest_sha256": "e3347971c26216649d2936c0b9035d3d0c5ae516b4112fbca6cab7dc22864c41",
+  "ended_at": "2026-12-03T13:51:28.359644Z",
+  "fake": false,
+  "git_commit": "a51a177e1c6c18fab1ec9fc7a56f339be8f686b3",
+  "limit": null,
+  "models": {
+    "big": "verda:kimi-k3-1-pro",
+    "forge_agent": "default",
+    "light": "verda:deepseek-4-1-flash-1017"
+  },
+  "prices_file": "/Users/wdore/Projects/Arctic Express Hackathon/project/.claude/worktrees/agent-a207b305ae5da1844/bench/config/prices.json",
+  "prices_file_sha256": "d4f6ab991a501df5ca7636f515f6debce414728f0f22224445242a8035a7c121",
+  "problem": "forge/problems/fake-shop/problem.json",
+  "reps": 1,
+  "row_count": 14,
+  "run_id": "fake-shop-heldout-A",
+  "split": "heldout",
+  "started_at": "2026-12-03T13:50:49.371087Z",
+  "variants": [
+    {
+      "name": "A",
+      "spec_path": null
+    }
+  ],
+  "workers": 7
+}

@@ -10,8 +10,10 @@ def _verdict(value):
     return "unsure"
 
 
-def grade(result, labels):
+def grade(result, labels, items=ITEMS):
     """Return per-item correctness and summary counts for one reviewed site.
+
+    items defaults to the store review items; another problem passes its own item IDs.
 
     An unsure checker answer is never correct. Missing or malformed labels are
     also not correct; the grader does not guess.
@@ -19,7 +21,7 @@ def grade(result, labels):
     site_labels = labels.get(result.site_id, {}) if isinstance(labels, dict) else {}
     correct = {}
     n_unsure = 0
-    for item in ITEMS:
+    for item in items:
         verdict = _verdict(result.items.get(item, {}))
         if verdict == "unsure":
             n_unsure += 1

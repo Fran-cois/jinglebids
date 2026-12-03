@@ -1,0 +1,15 @@
+{
+  "id": "fake-shop",
+  "description": "A payment provider must not onboard fraudulent online shops. For each new shop, decide from the shop's own pages whether it is a fake shop of the kind a consumer protection authority lists. Labels come from authorities, never from a model: fail means the shop is listed on the Watchlist Internet fake shop list (https://watchlist-internet.at/liste-betruegerischer-shops, read 3 Dec 2026); pass means the shop holds the Austrian E-Commerce trust mark (https://guetezeichen.at/zertifizierte-shops, read 3 Dec 2026). The authority lists are the label source: rules must judge from the shop's pages and must not copy shop domains from those lists.",
+  "input": "One online shop per case: its URL and a frozen snapshot of its home page as Markdown fetched with Keenable. Some cases also have an imprint or contact page (role imprint or contact). Most pages are in German.",
+  "items": [
+    {"id": "not_listed_fake", "question": "Is this shop free of the signs of a fake shop, so that it would not be listed by a fraud authority? pass means a legitimate shop; fail means a fake shop."}
+  ],
+  "verdicts": ["pass", "fail", "unsure"],
+  "label_verdicts": ["pass", "fail"],
+  "scoring": "An unsure answer counts as not correct. Labels come from the two authority lists named in the description.",
+  "constraints": {"min_item_accuracy": 0.9, "max_cost_per_case_usd": 0.01, "max_latency_s": 20},
+  "data_dir": "usecases/fake-shop/data",
+  "dev_case_source": "usecases/fake-shop/data/sites.csv split=dev (read at run time)",
+  "dev_case_ids": []
+}

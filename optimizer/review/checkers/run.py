@@ -194,3 +194,47 @@ def review(site, variant, callers=None):
                             items={i: ItemResult(item=i, verdict="unsure") for i in ITEMS},
                             usage=usage.list(), latency_s=round(time.monotonic() - t0, 3),
                             error=f"{type(e).__name__}: {e}"[:500])
+
+
+# ---------- any problem.json (second use case and later) ----------
+
+def problem_system(problem):
+    return ("You answer a checklist for one case. Task: " + problem["description"] +
+            " Judge only from the page text given. Answer with JSON only, no prose.")
+
+
+def run_a_problem(site, problem, callers, usage, raw=False):
+    """Baseline A for any problem: the big model reads all pages and answers every item."""
+    ids = [it["id"] for it in problem["items"]]
+    defs = "\n".join(f"- {it['id']}: {it['question']}" for it in problem["items"])
+    prompt = (f"Case URL: {site.url}\n\nChecklist items:\n{defs}\n\n"
+              "For each item answer pass, fail or unsure (only if the pages do not let you decide), "
+              "with a short evidence quote (at most 300 characters).\n"
+              'Answer exactly: {"items": {"<item_id>": {"verdict": "...", "evidence": "..."}, ...}}\n\n'
+              f"Pages:\n{pages_block(site, raw=raw)}")
+    provider, model = models.big()
+    text, tin, tout = callers[provider](model, problem_system(problem), prompt, A_MAX_TOKENS[provider])
+    usage.add(provider, model, tin, tout)
+    data = llm.parse_json(text)
+    data = data.get("items", data)
+    return {i: _clean(i, data.get(i), model) for i in ids}
+
+
+def review_problem(site, variant, problem, callers=None):
+    """review() for any problem.json: variants A and A_raw. Never raises."""
+    callers = dict(DEFAULT_CALLERS, **(callers or {}))
+    ids = [it["id"] for it in problem["items"]]
+    usage = _Usage()
+    t0 = time.monotonic()
+    site_id = getattr(site, "site_id", "")
+    try:
+        if variant not in ("A", "A_raw"):
+            raise ValueError(f"variant {variant!r} is not available for problem {problem['id']}")
+        items = run_a_problem(site, problem, callers, usage, raw=variant == "A_raw")
+        return ReviewResult(site_id=site_id, variant=variant, items=items, usage=usage.list(),
+                            latency_s=round(time.monotonic() - t0, 3))
+    except Exception as e:  # review_problem() never raises
+        return ReviewResult(site_id=site_id, variant=variant,
+                            items={i: ItemResult(item=i, verdict="unsure") for i in ids},
+                            usage=usage.list(), latency_s=round(time.monotonic() - t0, 3),
+                            error=f"{type(e).__name__}: {e}"[:500])

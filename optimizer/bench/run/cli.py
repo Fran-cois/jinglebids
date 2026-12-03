@@ -102,7 +102,18 @@ def _fake_sites_for(split: str, limit: int | None) -> list:
     return sites
 
 
-def _load_sites_by_source(entries: list[dict], split: str, limit: int | None, fake: bool) -> dict:
+def _load_problem(path):
+    """Problem JSON plus its item IDs and data folder (from the "data_dir" key, relative to the repo)."""
+    with open(path, encoding="utf-8") as f:
+        problem = json.load(f)
+    items = tuple(it["id"] for it in problem["items"])
+    data_dir = problem.get("data_dir")
+    if not data_dir:
+        raise ValueError(f"{path} has no data_dir key")
+    return problem, items, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), data_dir)
+
+
+def _load_sites_by_source(entries: list[dict], split: str, limit: int | None, fake: bool, data_dir=None) -> dict:
     if fake:
         return {"keenable": _fake_sites_for(split, limit)}
     loader, _, _ = _load_real_dependencies()
@@ -116,16 +127,16 @@ def _load_sites_by_source(entries: list[dict], split: str, limit: int | None, fa
             sources.append(source)
     by_source = {}
     for source in sources:
-        sites = loader.load_sites(split, source=source)
+        sites = loader.load_sites(split, source=source, data_dir=data_dir) if data_dir else loader.load_sites(split, source=source)
         if limit is not None:
             sites = sites[:limit]
         by_source[source] = sites
     return by_source
 
 
-def _items_verdicts(result: ReviewResult) -> dict:
+def _items_verdicts(result: ReviewResult, items=ITEMS) -> dict:
     verdicts = {}
-    for item in ITEMS:
+    for item in items:
         value = (result.items or {}).get(item)
         if isinstance(value, dict):
             verdicts[item] = value.get("verdict") or "unsure"
@@ -136,11 +147,11 @@ def _items_verdicts(result: ReviewResult) -> dict:
     return verdicts
 
 
-def _fallback_result(site_id: str, variant: str, message: str) -> ReviewResult:
+def _fallback_result(site_id: str, variant: str, message: str, items=ITEMS) -> ReviewResult:
     return ReviewResult(
         site_id=site_id,
         variant=variant,
-        items={item: ItemResult(item=item, verdict="unsure", evidence="", decided_by="") for item in ITEMS},
+        items={item: ItemResult(item=item, verdict="unsure", evidence="", decided_by="") for item in items},
         usage=[],
         latency_s=0.0,
         error=message,
@@ -151,6 +162,8 @@ def _run_one(task: dict) -> dict:
     entry = task["entry"]
     site = task["site"]
     variant = entry["name"]
+    problem = task.get("problem")
+    items = task.get("items") or ITEMS
     started_at = utc_now()
     start = time.perf_counter()
     try:
@@ -160,7 +173,9 @@ def _run_one(task: dict) -> dict:
             if not entry.get("spec_path"):
                 raise ValueError(f"{variant} requires a spec path such as {variant}=PATH")
             forge_run = importlib.import_module("forge.run")
-            result = forge_run.review(site, entry["spec_path"], variant=variant)
+            result = forge_run.review(site, entry["spec_path"], variant=variant, item_ids=items)
+        elif problem is not None:
+            result = task["checkers"].review_problem(site, variant, problem)
         else:
             if task["checkers"] is None:
                 raise RuntimeError("review.checkers.run is required for non-Forge real variants")
@@ -168,17 +183,19 @@ def _run_one(task: dict) -> dict:
         elapsed = time.perf_counter() - start
     except Exception as exc:
         elapsed = time.perf_counter() - start
-        result = _fallback_result(site.site_id, variant, f"{type(exc).__name__}: {exc}")
+        result = _fallback_result(site.site_id, variant, f"{type(exc).__name__}: {exc}", items)
 
-    verdicts = _items_verdicts(result)
+    verdicts = _items_verdicts(result, items)
     try:
         if task["fake"]:
             graded = fake_grade(result, task["labels"])
+        elif problem is not None:
+            graded = task["grader"].grade(result, task["labels"], items=items)
         else:
             graded = task["grader"].grade(result, task["labels"])
     except Exception as exc:
         graded = {
-            "correct": {item: False for item in ITEMS},
+            "correct": {item: False for item in items},
             "n_correct": 0,
             "n_unsure": sum(1 for v in verdicts.values() if v == "unsure"),
             "all_correct": False,
@@ -204,7 +221,7 @@ def _run_one(task: dict) -> dict:
         "items": verdicts,
         "correct": graded.get("correct") or {},
         "n_correct": int(graded.get("n_correct") or 0),
-        "n_labeled": int(graded.get("n_labeled", len(ITEMS))),
+        "n_labeled": int(graded.get("n_labeled", len(items))),
         "n_unsure": int(graded.get("n_unsure") or 0),
         "all_correct": bool(graded.get("all_correct")),
         "usage": usage,
@@ -232,15 +249,18 @@ def command_run(args) -> int:
             raise ValueError("--fake accepts only variants whose names start with fake_: " + ",".join(bad))
     started = utc_now()
     loader = grader = checkers = None
+    problem = items = data_dir = None
+    if getattr(args, "problem", None):
+        problem, items, data_dir = _load_problem(args.problem)
     labels = {}
     if args.fake:
         labels = fake_labels()
     else:
         loader, grader, checkers = _load_real_dependencies()
-        labels = loader.load_labels()
+        labels = loader.load_labels(data_dir) if data_dir else loader.load_labels()
     prices = load_prices(PRICES_PATH)
-    sites_by_source = _load_sites_by_source(entries, args.split, args.limit, args.fake)
-    split_map = fake_splits() if args.fake else _split_map(getattr(loader, "DATA_DIR", None))
+    sites_by_source = _load_sites_by_source(entries, args.split, args.limit, args.fake, data_dir)
+    split_map = fake_splits() if args.fake else _split_map(data_dir or getattr(loader, "DATA_DIR", None))
     tasks = []
     lookups = {
         source: {site.site_id: site for site in sites}
@@ -270,6 +290,8 @@ def command_run(args) -> int:
                     "split_map": split_map,
                     "requested_split": args.split,
                     "run_id": args.run_id,
+                    "problem": problem,
+                    "items": items,
                 })
     if not tasks:
         raise ValueError("no sites matched the requested split and limit")
@@ -295,7 +317,9 @@ def command_run(args) -> int:
         "limit": args.limit,
         "workers": args.workers,
         "git_commit": _git_commit(),
-        "data_manifest_sha256": None if args.fake else _data_manifest_hash(),
+        "data_manifest_sha256": None if args.fake else (
+            sha256_file(os.path.join(data_dir, "sites.csv")) if data_dir else _data_manifest_hash()),
+        "problem": getattr(args, "problem", None),
         "models": _model_names(args.fake),
         "prices_file": PRICES_PATH,
         "prices_file_sha256": sha256_file(PRICES_PATH),
@@ -370,7 +394,7 @@ def command_summarize(args) -> int:
 
 def command_gate(args) -> int:
     _safe_file_part(args.candidate, "candidate")
-    result = write_gate(args.run_dir, args.baseline, args.candidate)
+    result = write_gate(args.run_dir, args.baseline, args.candidate, args.critical_item)
     path = os.path.join(args.run_dir, f"gate_{args.candidate}.json")
     print(f"wrote {path}")
     print(f"eligible {str(result['eligible']).lower()}")
@@ -436,6 +460,7 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--workers", type=int, default=1)
     run.add_argument("--run-id", required=True)
     run.add_argument("--fake", action="store_true")
+    run.add_argument("--problem", help="problem.json with a data_dir key: items, cases and labels come from it")
     run.set_defaults(func=command_run)
 
     regrade = sub.add_parser("regrade")
@@ -450,6 +475,8 @@ def build_parser() -> argparse.ArgumentParser:
     gate.add_argument("--run-dir", required=True)
     gate.add_argument("--baseline", required=True)
     gate.add_argument("--candidate", required=True)
+    gate.add_argument("--critical-item", default="acceptable_product",
+                      help="item whose fail verdicts the candidate must keep (default acceptable_product)")
     gate.set_defaults(func=command_gate)
 
     roi = sub.add_parser("roi")

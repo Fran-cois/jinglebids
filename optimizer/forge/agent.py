@@ -24,10 +24,22 @@ def now():
 
 # ---------- problem and development data ----------
 
+def data_dir(problem):
+    """Folder with sites.csv, labels.json and snapshots/ for this problem (None means review/data)."""
+    return REPO / problem["data_dir"] if problem.get("data_dir") else None
+
+
 def load_problem(path, fixture=False):
     problem = json.loads(Path(path).read_text())
     sites_csv = REPO / "review" / "data" / "sites.csv"
-    if not fixture and problem.get("dev_case_source", "").startswith("review/data/sites.csv") and sites_csv.exists():
+    if data_dir(problem) is not None:
+        sites_csv = data_dir(problem) / "sites.csv"
+    if not fixture and data_dir(problem) is not None and sites_csv.exists():
+        with sites_csv.open() as f:
+            ids = [r["site_id"] for r in csv.DictReader(f) if r.get("split") == "dev"]
+        if ids:
+            problem["dev_case_ids"] = ids
+    elif not fixture and problem.get("dev_case_source", "").startswith("review/data/sites.csv") and sites_csv.exists():
         with sites_csv.open() as f:
             ids = [r["site_id"] for r in csv.DictReader(f) if r.get("split") == "dev"]
         if ids:
@@ -54,6 +66,12 @@ def load_dev(problem, fixture=False):
     except ImportError:
         grade = local_grade
     ids = set(problem["dev_case_ids"])
+    folder = data_dir(problem)
+    if folder is not None:
+        from functools import partial
+        item_ids = tuple(it["id"] for it in problem["items"])
+        cases = [s for s in load_sites("dev", "keenable", folder) if s.site_id in ids]
+        return cases, load_labels(folder), partial(grade, items=item_ids), problem["data_dir"]
     cases = [s for s in load_sites("dev", "keenable") if s.site_id in ids]
     return cases, load_labels(), grade, "review.data"
 

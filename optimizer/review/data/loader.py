@@ -12,23 +12,26 @@ def _read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def load_sites(split="all", source="keenable"):
+def load_sites(split="all", source="keenable", data_dir=None):
     """Return frozen site snapshots in sites.csv order.
 
     split is "all", "dev" or "heldout"; source is "keenable" or "raw".
+    data_dir defaults to review/data; another use case passes its own folder
+    (same layout: sites.csv, labels.json, snapshots/).
     """
+    base = Path(data_dir) if data_dir else DATA_DIR
     if split not in ("all", "dev", "heldout"):
         raise ValueError("split must be all, dev or heldout")
     if source not in ("keenable", "raw"):
         raise ValueError("source must be keenable or raw")
     rows = []
-    with (DATA_DIR / "sites.csv").open(newline="", encoding="utf-8") as handle:
+    with (base / "sites.csv").open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
     snapshots = []
     for row in rows:
         if split != "all" and row["split"] != split:
             continue
-        site_dir = DATA_DIR / "snapshots" / row["site_id"] / source
+        site_dir = base / "snapshots" / row["site_id"] / source
         metadata = _read_json(site_dir / "pages.json")
         pages = []
         for item in metadata:
@@ -52,9 +55,9 @@ def load_sites(split="all", source="keenable"):
     return snapshots
 
 
-def load_labels():
+def load_labels(data_dir=None):
     """Load human-confirmed labels; raise FileNotFoundError until they exist."""
-    path = DATA_DIR / "labels.json"
+    path = (Path(data_dir) if data_dir else DATA_DIR) / "labels.json"
     if not path.exists():
-        raise FileNotFoundError("review/data/labels.json is missing; labels need human confirmation")
+        raise FileNotFoundError(f"{path} is missing; labels need human confirmation")
     return _read_json(path)
